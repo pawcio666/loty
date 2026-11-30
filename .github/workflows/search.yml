@@ -1,0 +1,96 @@
+name: Wyszukiwanie
+
+# Uruchamiane z panelu (zakładka Szukaj) albo ręcznie z zakładki Actions.
+# Dwa tryby:
+#   • konkretne miejsce: do = kod lotniska (np. BCN), data = dzień wylotu
+#   • dokądkolwiek:      do = *  , data = wylot najwcześniej, data_do = wylot najpóźniej
+on:
+  workflow_dispatch:
+    inputs:
+      id:
+        description: "Identyfikator wyszukiwania (nadaje panel; puste = wyniki przyjdą na telefon)"
+        required: false
+        default: ""
+      z:
+        description: "Skąd: kod lotniska, kilka po przecinku albo PL (cała Polska)"
+        required: true
+        default: "PL"
+      do:
+        description: "Dokąd: kod lotniska (np. BCN) albo * = dokądkolwiek"
+        required: true
+        default: "*"
+      data:
+        description: "Data wylotu (dokądkolwiek: najwcześniej) RRRR-MM-DD"
+        required: true
+      data_do:
+        description: "Dokądkolwiek: wylot najpóźniej RRRR-MM-DD"
+        required: false
+        default: ""
+      powrot:
+        description: "Konkretne miejsce: data powrotu RRRR-MM-DD (opcjonalnie)"
+        required: false
+        default: ""
+      pobyt:
+        description: "Dokądkolwiek: dni pobytu, np. 2-4 (puste = w jedną stronę)"
+        required: false
+        default: ""
+      max_cena:
+        description: "Dokądkolwiek: maks. cena w zł (opcjonalnie)"
+        required: false
+        default: ""
+      elastycznie:
+        description: "Konkretne miejsce: ± ile dni"
+        required: false
+        default: "0"
+      max_przesiadek:
+        description: "Konkretne miejsce: maks. przesiadek (puste = dowolnie, 0 = bezpośrednie)"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+jobs:
+  search:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      TZ: Europe/Warsaw
+      VAPID_PRIVATE_KEY: ${{ secrets.VAPID_PRIVATE_KEY }}
+      PUSH_SUBSCRIPTIONS: ${{ vars.PUSH_SUBSCRIPTIONS }}
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+      NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+      TRAVELPAYOUTS_TOKEN: ${{ secrets.TRAVELPAYOUTS_TOKEN }}
+      # Dane z formularza przekazujemy przez zmienne środowiskowe (bezpieczniej niż wklejanie w skrypt)
+      IN_ID: ${{ inputs.id }}
+      IN_Z: ${{ inputs.z }}
+      IN_DO: ${{ inputs.do }}
+      IN_DATA: ${{ inputs.data }}
+      IN_DATA_DO: ${{ inputs.data_do }}
+      IN_POWROT: ${{ inputs.powrot }}
+      IN_POBYT: ${{ inputs.pobyt }}
+      IN_MAXCENA: ${{ inputs.max_cena }}
+      IN_ELAST: ${{ inputs.elastycznie }}
+      IN_MAXP: ${{ inputs.max_przesiadek }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Szukaj
+        run: |
+          ID="${IN_ID:-r${GITHUB_RUN_ID}}"
+          if [ "$IN_DO" = "*" ] || [ -z "$IN_DO" ]; then
+            ARGS=(dokadkolwiek "$IN_Z" "$IN_DATA" "${IN_DATA_DO:-$IN_DATA}" --pobyt "$IN_POBYT" --max-cena "$IN_MAXCENA" --zapisz "$ID")
+          else
+            ARGS=(szukaj "$IN_Z" "$IN_DO" "$IN_DATA" --elastycznie "${IN_ELAST:-0}" --max-przesiadek "$IN_MAXP" --zapisz "$ID")
+            if [ -n "$IN_POWROT" ]; then ARGS+=(--powrot "$IN_POWROT"); fi
+          fi
+          # bez id (uruchomione ręcznie) – wyślij wyniki na telefon
+          if [ -z "$IN_ID" ]; then ARGS+=(--powiadom); fi
+          python -m loty "${ARGS[@]}"
+      - name: Zapisz wyniki
+        run: bash .github/commit-data.sh "wyszukiwanie"

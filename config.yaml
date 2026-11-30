@@ -1,0 +1,114 @@
+# ============================================================
+#  LOTY – konfiguracja łowcy tanich lotów
+#  Zmieniaj śmiało; po zmianie wystarczy commit do repozytorium.
+# ============================================================
+
+waluta: PLN
+
+# Wszystkie polskie lotniska z ruchem pasażerskim
+lotniska_pl: [WAW, WMI, KRK, KTW, GDN, WRO, POZ, RZE, LUZ, SZZ, BZG, LCJ, SZY, RDO, IEG]
+
+# Jak daleko w przyszłość skanować (miesiące)
+horyzont_miesiecy: 6
+
+# Loty w obie strony: ile dni pobytu brać pod uwagę
+pobyt_dni: {od: 2, do: 10}
+
+# ------------------------------------------------------------
+#  CO UZNAJEMY ZA OKAZJĘ
+# ------------------------------------------------------------
+okazje:
+  # Progi cenowe (za JEDEN kierunek) wg odległości lotu.
+  # Lot w obie strony liczy się jako cena/2.
+  #   dobra = powiadomienie, super = głośne powiadomienie nawet w nocy
+  # Skalibrowane na danych: zwykła "podłoga" Ryanaira to ~65 zł, więc
+  # okazją jest dopiero cena wyraźnie poniżej (promocje) albo tania daleka trasa.
+  progi_km:
+    - {do_km: 1200,  dobra: 45,  super: 25}
+    - {do_km: 2500,  dobra: 55,  super: 35}
+    - {do_km: 4500,  dobra: 95,  super: 65}
+    - {do_km: 8000,  dobra: 649, super: 449}    # np. Nowy Jork ~1300 zł w obie strony
+    - {do_km: 99999, dobra: 899, super: 649}    # np. Azja ~1800 zł w obie strony
+
+  # Względem historii cen tej trasy (wymaga kilku dni zbierania danych)
+  spadek_dobra: 0.40      # cena o 40% niższa niż mediana = okazja
+  spadek_super: 0.60      # o 60% niższa = super okazja
+  min_obserwacji: 4       # ile dni historii potrzeba do porównań
+
+  # Nie powtarzaj powiadomienia o tej samej okazji przez X dni,
+  # chyba że cena spadnie o kolejne 10%
+  cooldown_dni: 4
+
+  # Maksymalnie tyle powiadomień z jednego skanowania (reszta w panelu)
+  max_powiadomien_na_skan: 8
+
+# W tych godzinach zwykłe okazje przychodzą po cichu (bez dźwięku),
+# super okazje i błędy cenowe zawsze z dźwiękiem.
+cisza_nocna: {od: 23, do: 7}
+
+# ------------------------------------------------------------
+#  OBSERWOWANE TRASY (np. dalekie kierunki) – sprawdzane przez
+#  Google Flights (wszystkie linie: LOT, Emirates, Wizz, itd.)
+#  max_cena = cena łączna (dla obu stron, jeśli powrot_dni podane)
+# ------------------------------------------------------------
+obserwowane:
+  - {z: WAW, do: JFK, max_cena: 1800, powrot_dni: 10}
+  - {z: WAW, do: BKK, max_cena: 2400, powrot_dni: 14}
+  - {z: WAW, do: TFS, max_cena: 500,  powrot_dni: 7}
+  - {z: KRK, do: TFS, max_cena: 500,  powrot_dni: 7}
+  - {z: WAW, do: DXB, max_cena: 900,  powrot_dni: 7}
+  - {z: WAW, do: NRT, max_cena: 2800, powrot_dni: 14}
+
+# Ile terminów próbkować dla każdej obserwowanej trasy na skan
+probki_terminow: 4
+
+# ------------------------------------------------------------
+#  WŁASNE PRZESIADKI (łączenie tanich biletów, styl Kiwi)
+# ------------------------------------------------------------
+przesiadki:
+  huby: [BGY, STN, CRL, BVA, BCN, MAD, DUB, CIA, ATH, VIE, BUD, MLA, AGP, PMO, TSF]
+  min_przesiadka_h: 3     # bezpieczny zapas na osobnych biletach
+  max_przesiadka_h: 20
+
+# ------------------------------------------------------------
+#  PORTALE Z OKAZJAMI (RSS) – sprawdzane co 30 min
+# ------------------------------------------------------------
+kanaly_rss:
+  - {nazwa: Fly4free, url: "https://www.fly4free.pl/feed/", polski: true}
+  - {nazwa: Wakacyjni Piraci, url: "https://www.wakacyjnipiraci.pl/feed", polski: true}
+  - {nazwa: Pepper – Podróże, url: "https://www.pepper.pl/rss/grupa/podroze", polski: true}
+  - {nazwa: Travelfree, url: "https://travelfree.info/feed/", polski: false}
+
+# Reddit: działa najpewniej z darmowym kluczem API (sekrety REDDIT_CLIENT_ID/SECRET),
+# bez klucza próbujemy RSS (Reddit często go blokuje).
+reddit:
+  suby: [ErrorFares, Shoestring, travel, flights, Polska]
+  # z ogólnych subów bierzemy tylko wątki z tymi słowami
+  wymagane_slowa: ["error fare", "mistake fare", "cheap flight", "tanie loty", "tani lot", "deal"]
+
+slowa_priorytet: ["błąd cenowy", "bład cenowy", "error fare", "mistake fare", "pomyłka", "cena błędu", "fat finger", "hit cenowy", "rekordowo tani", "🚨"]
+slowa_polska: ["polsk", "poland", "warszaw", "warsaw", "krak", "katowic", "gdańsk", "gdansk", "wrocław", "wroclaw", "poznań", "poznan", "rzesz", "lublin", "szczecin", "bydgoszcz", "łódź", "lodz", "modlin", "olsztyn", "radom", "WAW", "KRK", "KTW", "GDN", "WRO", "POZ"]
+
+# Agent AI (Claude) czyta każdy nowy wpis z portali i robi z niego "gotowiec":
+# dokąd, skąd, za ile, kiedy, do kiedy, link. Wymaga sekretu ANTHROPIC_API_KEY.
+# Koszt (szacunek przy ~30–40 wpisach z ceną dziennie, płatne w console.anthropic.com):
+#   claude-haiku-5-5  – ≈ 0,10 zł dziennie (~3 zł/mies.); do streszczania zwykle wystarcza  ← ustawiony
+#   claude-sonnet-5-5 – ≈ 2 zł dziennie (~60 zł/mies.); lepiej ocenia, czy cena to okazja
+#   claude-opus-5-5   – najdokładniejszy, ≈ 4 zł dziennie (~120 zł/mies.)
+# Wpisy bez ceny (wiadomości, poradniki) są pomijane, żeby nie płacić za nie.
+agent_ai:
+  wlaczony: true
+  model: claude-haiku-5-5   # gdyby gotowce były niedokładne: claude-sonnet-5-5 (~2 zł/dzień) albo claude-opus-5-5
+  max_na_przebieg: 12      # ile wpisów maksymalnie streszczać w jednym przebiegu (co 30 min)
+
+# Powiadomienie z RSS wysyłamy, gdy: jest słowo priorytetowe
+# LUB znaleziona w tekście cena jest <= tej kwoty
+rss_max_cena: 199
+
+# ------------------------------------------------------------
+#  CZARTERY (Rainbow – sprzedaż samych biletów)
+# ------------------------------------------------------------
+czartery:
+  rainbow: true
+  spadek_powiadomienie: 0.15   # powiadom, gdy cena "od" spadnie o 15%
+  max_cena: 399                # albo gdy jest <= tej kwoty
