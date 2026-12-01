@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T14:10:33+01:00",
+ "updated": "2026-12-01T16:40:08+01:00",
  "items": [
   {
    "source": "rainbow",
@@ -18,32 +18,10 @@
    "name": "Madera",
    "country": "Portugalia",
    "type": "w obie strony za osobę",
-   "price": 499.0,
+   "price": 399.0,
    "url": "https://r.pl/bilety-czarterowe/portugalia/funchal",
    "prev_price": 499.0,
-   "drop": 0.0
-  },
-  {
-   "source": "rainbow",
-   "slug": "tunezja/djerba",
-   "name": "Djerba",
-   "country": "Tunezja",
-   "type": "w obie strony za osobę",
-   "price": 549.0,
-   "url": "https://r.pl/bilety-czarterowe/tunezja/djerba",
-   "prev_price": 549.0,
-   "drop": 0.0
-  },
-  {
-   "source": "rainbow",
-   "slug": "tunezja/monastyr",
-   "name": "Monastyr",
-   "country": "Tunezja",
-   "type": "w obie strony za osobę",
-   "price": 599.0,
-   "url": "https://r.pl/bilety-czarterowe/tunezja/monastyr",
-   "prev_price": 550.0,
-   "drop": -0.089
+   "drop": 0.2
   },
   {
    "source": "rainbow",
@@ -58,13 +36,24 @@
   },
   {
    "source": "rainbow",
-   "slug": "turcja/istambul",
-   "name": "Stambuł",
-   "country": "Turcja",
+   "slug": "tunezja/djerba",
+   "name": "Djerba",
+   "country": "Tunezja",
    "type": "w obie strony za osobę",
-   "price": 799.0,
-   "url": "https://r.pl/bilety-czarterowe/turcja/istambul",
-   "prev_price": 799.0,
+   "price": 599.0,
+   "url": "https://r.pl/bilety-czarterowe/tunezja/djerba",
+   "prev_price": 549.0,
+   "drop": -0.091
+  },
+  {
+   "source": "rainbow",
+   "slug": "tunezja/monastyr",
+   "name": "Monastyr",
+   "country": "Tunezja",
+   "type": "w obie strony za osobę",
+   "price": 599.0,
+   "url": "https://r.pl/bilety-czarterowe/tunezja/monastyr",
+   "prev_price": 599.0,
    "drop": 0.0
   },
   {
@@ -75,6 +64,17 @@
    "type": "w obie strony za osobę",
    "price": 799.0,
    "url": "https://r.pl/bilety-czarterowe/maroko/agadir",
+   "prev_price": 799.0,
+   "drop": 0.0
+  },
+  {
+   "source": "rainbow",
+   "slug": "turcja/istambul",
+   "name": "Stambuł",
+   "country": "Turcja",
+   "type": "w obie strony za osobę",
+   "price": 799.0,
+   "url": "https://r.pl/bilety-czarterowe/turcja/istambul",
    "prev_price": 799.0,
    "drop": 0.0
   },
@@ -130,8 +130,8 @@
    "type": "w obie strony za osobę",
    "price": 999.0,
    "url": "https://r.pl/bilety-czarterowe/wyspy-zielonego-przyladka/espargos",
-   "prev_price": 1199.0,
-   "drop": 0.167
+   "prev_price": 999.0,
+   "drop": 0.0
   },
   {
    "source": "rainbow",
@@ -157,23 +157,12 @@
   },
   {
    "source": "rainbow",
-   "slug": "wlochy/werona",
-   "name": "Werona",
-   "country": "Włochy",
+   "slug": "bulgaria/burgas",
+   "name": "Burgas",
+   "country": "Bułgaria",
    "type": "w obie strony za osobę",
    "price": 1299.0,
-   "url": "https://r.pl/bilety-czarterowe/wlochy/werona",
-   "prev_price": 1299.0,
-   "drop": 0.0
-  },
-  {
-   "source": "rainbow",
-   "slug": "egipt/marsa-alam",
-   "name": "Marsa Alam",
-   "country": "Egipt",
-   "type": "w obie strony za osobę",
-   "price": 1299.0,
-   "url": "https://r.pl/bilety-czarterowe/egipt/marsa-alam",
+   "url": "https://r.pl/bilety-czarterowe/bulgaria/burgas",
    "prev_price": 1299.0,
    "drop": 0.0
   },
@@ -190,45 +179,34 @@
   },
   {
    "source": "rainbow",
-   "slug": "bulgaria/burgas",
-   "name": "Burgas",
-   "country": "Bułgaria",
+   "slug": "egipt/marsa-alam",
+   "name": "Marsa Alam",
+   "country": "Egipt",
    "type": "w obie strony za osobę",
    "price": 1299.0,
-   "url": "https://r.pl/bilety-czarterowe/bulgaria/burgas",
+   "url": "https://r.pl/bilety-czarterowe/egipt/marsa-alam",
    "prev_price": 1299.0,
    "drop": 0.0
   },
   {
    "source": "rainbow",
-   "slug": "portugalia/faro",
-   "name": "Faro",
-   "country": "Portugalia",
+   "slug": "wlochy/werona",
+   "name": "Werona",
+   "country": "Włochy",
    "type": "w obie strony za osobę",
-   "price": 1399.0,
-   "url": "https://r.pl/bilety-czarterowe/portugalia/faro",
-   "prev_price": 1399.0,
+   "price": 1299.0,
+   "url": "https://r.pl/bilety-czarterowe/wlochy/werona",
+   "prev_price": 1299.0,
    "drop": 0.0
   },
   {
    "source": "rainbow",
-   "slug": "hiszpania/malaga",
-   "name": "Malaga",
-   "country": "Hiszpania",
+   "slug": "grecja/chania",
+   "name": "Kreta - Chania",
+   "country": "Grecja",
    "type": "w obie strony za osobę",
    "price": 1399.0,
-   "url": "https://r.pl/bilety-czarterowe/hiszpania/malaga",
-   "prev_price": 1399.0,
-   "drop": 0.0
-  },
-  {
-   "source": "rainbow",
-   "slug": "hiszpania/almeria",
-   "name": "Almeria",
-   "country": "Hiszpania",
-   "type": "w obie strony za osobę",
-   "price": 1399.0,
-   "url": "https://r.pl/bilety-czarterowe/hiszpania/almeria",
+   "url": "https://r.pl/bilety-czarterowe/grecja/chania",
    "prev_price": 1399.0,
    "drop": 0.0
   },
@@ -245,23 +223,45 @@
   },
   {
    "source": "rainbow",
-   "slug": "grecja/heraklion",
-   "name": "Kreta - Heraklion",
-   "country": "Grecja",
+   "slug": "hiszpania/almeria",
+   "name": "Almeria",
+   "country": "Hiszpania",
    "type": "w obie strony za osobę",
    "price": 1399.0,
-   "url": "https://r.pl/bilety-czarterowe/grecja/heraklion",
+   "url": "https://r.pl/bilety-czarterowe/hiszpania/almeria",
    "prev_price": 1399.0,
    "drop": 0.0
   },
   {
    "source": "rainbow",
-   "slug": "grecja/chania",
-   "name": "Kreta - Chania",
+   "slug": "hiszpania/malaga",
+   "name": "Malaga",
+   "country": "Hiszpania",
+   "type": "w obie strony za osobę",
+   "price": 1399.0,
+   "url": "https://r.pl/bilety-czarterowe/hiszpania/malaga",
+   "prev_price": 1399.0,
+   "drop": 0.0
+  },
+  {
+   "source": "rainbow",
+   "slug": "grecja/kos",
+   "name": "Kos",
    "country": "Grecja",
    "type": "w obie strony za osobę",
    "price": 1399.0,
-   "url": "https://r.pl/bilety-czarterowe/grecja/chania",
+   "url": "https://r.pl/bilety-czarterowe/grecja/kos",
+   "prev_price": 1399.0,
+   "drop": 0.0
+  },
+  {
+   "source": "rainbow",
+   "slug": "grecja/rodos",
+   "name": "Rodos",
+   "country": "Grecja",
+   "type": "w obie strony za osobę",
+   "price": 1399.0,
+   "url": "https://r.pl/bilety-czarterowe/grecja/rodos",
    "prev_price": 1399.0,
    "drop": 0.0
   }
