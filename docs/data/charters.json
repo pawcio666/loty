@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T14:50:03+01:00",
+ "updated": "2026-12-02T17:06:25+01:00",
  "items": [
   {
    "source": "rainbow",
@@ -20,8 +20,8 @@
    "type": "w obie strony za osobę",
    "price": 499.0,
    "url": "https://r.pl/bilety-czarterowe/hiszpania/teneryfa",
-   "prev_price": 949.0,
-   "drop": 0.474
+   "prev_price": 499.0,
+   "drop": 0.0
   },
   {
    "source": "rainbow",
@@ -33,6 +33,17 @@
    "url": "https://r.pl/bilety-czarterowe/portugalia/funchal",
    "prev_price": 499.0,
    "drop": 0.0
+  },
+  {
+   "source": "rainbow",
+   "slug": "egipt/hurghada",
+   "name": "Hurghada",
+   "country": "Egipt",
+   "type": "w obie strony za osobę",
+   "price": 499.0,
+   "url": "https://r.pl/bilety-czarterowe/egipt/hurghada",
+   "prev_price": 849.0,
+   "drop": 0.412
   },
   {
    "source": "rainbow",
@@ -69,17 +80,6 @@
   },
   {
    "source": "rainbow",
-   "slug": "turcja/istambul",
-   "name": "Stambuł",
-   "country": "Turcja",
-   "type": "w obie strony za osobę",
-   "price": 799.0,
-   "url": "https://r.pl/bilety-czarterowe/turcja/istambul",
-   "prev_price": 799.0,
-   "drop": 0.0
-  },
-  {
-   "source": "rainbow",
    "slug": "maroko/agadir",
    "name": "Agadir",
    "country": "Maroko",
@@ -91,13 +91,13 @@
   },
   {
    "source": "rainbow",
-   "slug": "egipt/hurghada",
-   "name": "Hurghada",
-   "country": "Egipt",
+   "slug": "turcja/istambul",
+   "name": "Stambuł",
+   "country": "Turcja",
    "type": "w obie strony za osobę",
-   "price": 849.0,
-   "url": "https://r.pl/bilety-czarterowe/egipt/hurghada",
-   "prev_price": 849.0,
+   "price": 799.0,
+   "url": "https://r.pl/bilety-czarterowe/turcja/istambul",
+   "prev_price": 799.0,
    "drop": 0.0
   },
   {
@@ -157,12 +157,12 @@
   },
   {
    "source": "rainbow",
-   "slug": "wlochy/werona",
-   "name": "Werona",
-   "country": "Włochy",
+   "slug": "egipt/marsa-alam",
+   "name": "Marsa Alam",
+   "country": "Egipt",
    "type": "w obie strony za osobę",
    "price": 1299.0,
-   "url": "https://r.pl/bilety-czarterowe/wlochy/werona",
+   "url": "https://r.pl/bilety-czarterowe/egipt/marsa-alam",
    "prev_price": 1299.0,
    "drop": 0.0
   },
@@ -190,35 +190,13 @@
   },
   {
    "source": "rainbow",
-   "slug": "egipt/marsa-alam",
-   "name": "Marsa Alam",
-   "country": "Egipt",
+   "slug": "wlochy/werona",
+   "name": "Werona",
+   "country": "Włochy",
    "type": "w obie strony za osobę",
    "price": 1299.0,
-   "url": "https://r.pl/bilety-czarterowe/egipt/marsa-alam",
+   "url": "https://r.pl/bilety-czarterowe/wlochy/werona",
    "prev_price": 1299.0,
-   "drop": 0.0
-  },
-  {
-   "source": "rainbow",
-   "slug": "grecja/heraklion",
-   "name": "Kreta - Heraklion",
-   "country": "Grecja",
-   "type": "w obie strony za osobę",
-   "price": 1399.0,
-   "url": "https://r.pl/bilety-czarterowe/grecja/heraklion",
-   "prev_price": 1399.0,
-   "drop": 0.0
-  },
-  {
-   "source": "rainbow",
-   "slug": "grecja/kos",
-   "name": "Kos",
-   "country": "Grecja",
-   "type": "w obie strony za osobę",
-   "price": 1399.0,
-   "url": "https://r.pl/bilety-czarterowe/grecja/kos",
-   "prev_price": 1399.0,
    "drop": 0.0
   },
   {
@@ -234,12 +212,34 @@
   },
   {
    "source": "rainbow",
-   "slug": "hiszpania/malaga",
-   "name": "Malaga",
-   "country": "Hiszpania",
+   "slug": "grecja/chania",
+   "name": "Kreta - Chania",
+   "country": "Grecja",
    "type": "w obie strony za osobę",
    "price": 1399.0,
-   "url": "https://r.pl/bilety-czarterowe/hiszpania/malaga",
+   "url": "https://r.pl/bilety-czarterowe/grecja/chania",
+   "prev_price": 1399.0,
+   "drop": 0.0
+  },
+  {
+   "source": "rainbow",
+   "slug": "grecja/rodos",
+   "name": "Rodos",
+   "country": "Grecja",
+   "type": "w obie strony za osobę",
+   "price": 1399.0,
+   "url": "https://r.pl/bilety-czarterowe/grecja/rodos",
+   "prev_price": 1399.0,
+   "drop": 0.0
+  },
+  {
+   "source": "rainbow",
+   "slug": "maroko/wadzda",
+   "name": "Wadżda",
+   "country": "Maroko",
+   "type": "w obie strony za osobę",
+   "price": 1399.0,
+   "url": "https://r.pl/bilety-czarterowe/maroko/wadzda",
    "prev_price": 1399.0,
    "drop": 0.0
   },
@@ -256,12 +256,12 @@
   },
   {
    "source": "rainbow",
-   "slug": "maroko/wadzda",
-   "name": "Wadżda",
-   "country": "Maroko",
+   "slug": "hiszpania/malaga",
+   "name": "Malaga",
+   "country": "Hiszpania",
    "type": "w obie strony za osobę",
    "price": 1399.0,
-   "url": "https://r.pl/bilety-czarterowe/maroko/wadzda",
+   "url": "https://r.pl/bilety-czarterowe/hiszpania/malaga",
    "prev_price": 1399.0,
    "drop": 0.0
   }
