@@ -1,39 +1,6 @@
 {
- "updated": "2026-12-01T20:15:16+01:00",
+ "updated": "2026-12-02T01:46:26+01:00",
  "deals": [
-  {
-   "source": "ryanair",
-   "origin": "KRK",
-   "destination": "RBA",
-   "price": 93.58,
-   "depart": "2026-12-15T12:10",
-   "return_date": null,
-   "currency": "PLN",
-   "dest_name": "Rabat",
-   "dest_country": "Maroko",
-   "stops": 0,
-   "airlines": [
-    "Ryanair"
-   ],
-   "legs": [
-    {
-     "origin": "KRK",
-     "destination": "RBA",
-     "depart": "2026-12-15T12:10",
-     "arrive": "2026-12-15T15:10",
-     "carrier": "Ryanair",
-     "flight_no": "FR6384"
-    }
-   ],
-   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2026-12-15&originIata=KRK&destinationIata=RBA&isReturn=false",
-   "note": "",
-   "level": "dobra",
-   "reasons": [
-    "≤ 95 zł/kierunek na 2797 km"
-   ],
-   "distance_km": 2797,
-   "kind": "ow"
-  },
   {
    "source": "ryanair",
    "origin": "KRK",
@@ -102,39 +69,6 @@
   }
  ],
  "cheapest": [
-  {
-   "source": "ryanair",
-   "origin": "KRK",
-   "destination": "RBA",
-   "price": 93.58,
-   "depart": "2026-12-15T12:10",
-   "return_date": null,
-   "currency": "PLN",
-   "dest_name": "Rabat",
-   "dest_country": "Maroko",
-   "stops": 0,
-   "airlines": [
-    "Ryanair"
-   ],
-   "legs": [
-    {
-     "origin": "KRK",
-     "destination": "RBA",
-     "depart": "2026-12-15T12:10",
-     "arrive": "2026-12-15T15:10",
-     "carrier": "Ryanair",
-     "flight_no": "FR6384"
-    }
-   ],
-   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2026-12-15&originIata=KRK&destinationIata=RBA&isReturn=false",
-   "note": "",
-   "level": "dobra",
-   "reasons": [
-    "≤ 95 zł/kierunek na 2797 km"
-   ],
-   "distance_km": 2797,
-   "kind": "ow"
-  },
   {
    "source": "ryanair",
    "origin": "KTW",
@@ -230,6 +164,37 @@
   },
   {
    "source": "ryanair",
+   "origin": "GDN",
+   "destination": "AGA",
+   "price": 124.78,
+   "depart": "2026-12-09T11:30",
+   "return_date": null,
+   "currency": "PLN",
+   "dest_name": "Agadir",
+   "dest_country": "Maroko",
+   "stops": 0,
+   "airlines": [
+    "Ryanair"
+   ],
+   "legs": [
+    {
+     "origin": "GDN",
+     "destination": "AGA",
+     "depart": "2026-12-09T11:30",
+     "arrive": "2026-12-09T15:30",
+     "carrier": "Ryanair",
+     "flight_no": "FR3580"
+    }
+   ],
+   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2026-12-09&originIata=GDN&destinationIata=AGA&isReturn=false",
+   "note": "",
+   "level": "",
+   "reasons": [],
+   "distance_km": 3476,
+   "kind": "ow"
+  },
+  {
+   "source": "ryanair",
    "origin": "WMI",
    "destination": "PMI",
    "price": 71.29,
@@ -292,13 +257,83 @@
   },
   {
    "source": "ryanair",
-   "origin": "GDN",
-   "destination": "AGA",
-   "price": 129.24,
-   "depart": "2026-12-09T11:30",
+   "origin": "KTW",
+   "destination": "PFO",
+   "price": 155.95,
+   "depart": "2026-12-12T15:15",
+   "return_date": "2026-12-22T10:55",
+   "currency": "PLN",
+   "dest_name": "Pafos",
+   "dest_country": "Cypr",
+   "stops": 0,
+   "airlines": [
+    "Ryanair"
+   ],
+   "legs": [
+    {
+     "origin": "KTW",
+     "destination": "PFO",
+     "depart": "2026-12-12T15:15",
+     "arrive": "2026-12-12T19:25",
+     "carrier": "Ryanair",
+     "flight_no": "FR6393"
+    },
+    {
+     "origin": "PFO",
+     "destination": "KTW",
+     "depart": "2026-12-22T10:55",
+     "arrive": "2026-12-22T13:15",
+     "carrier": "Ryanair",
+     "flight_no": "FR6392"
+    }
+   ],
+   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2026-12-12&originIata=KTW&destinationIata=PFO&dateIn=2026-12-22&isReturn=true",
+   "note": "",
+   "level": "",
+   "reasons": [],
+   "distance_km": 2060,
+   "kind": "rt"
+  },
+  {
+   "source": "ryanair",
+   "origin": "RZE",
+   "destination": "MAN",
+   "price": 65.0,
+   "depart": "2026-12-10T12:35",
    "return_date": null,
    "currency": "PLN",
-   "dest_name": "Agadir",
+   "dest_name": "Manchester",
+   "dest_country": "Wielka Brytania",
+   "stops": 0,
+   "airlines": [
+    "Ryanair"
+   ],
+   "legs": [
+    {
+     "origin": "RZE",
+     "destination": "MAN",
+     "depart": "2026-12-10T12:35",
+     "arrive": "2026-12-10T14:30",
+     "carrier": "Ryanair",
+     "flight_no": "FR3203"
+    }
+   ],
+   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2026-12-10&originIata=RZE&destinationIata=MAN&isReturn=false",
+   "note": "",
+   "level": "",
+   "reasons": [],
+   "distance_km": 1703,
+   "kind": "ow"
+  },
+  {
+   "source": "ryanair",
+   "origin": "KRK",
+   "destination": "RBA",
+   "price": 108.0,
+   "depart": "2026-12-08T12:10",
+   "return_date": null,
+   "currency": "PLN",
+   "dest_name": "Rabat",
    "dest_country": "Maroko",
    "stops": 0,
    "airlines": [
@@ -306,19 +341,19 @@
    ],
    "legs": [
     {
-     "origin": "GDN",
-     "destination": "AGA",
-     "depart": "2026-12-09T11:30",
-     "arrive": "2026-12-09T15:30",
+     "origin": "KRK",
+     "destination": "RBA",
+     "depart": "2026-12-08T12:10",
+     "arrive": "2026-12-08T15:10",
      "carrier": "Ryanair",
-     "flight_no": "FR3580"
+     "flight_no": "FR6384"
     }
    ],
-   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2026-12-09&originIata=GDN&destinationIata=AGA&isReturn=false",
+   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2026-12-08&originIata=KRK&destinationIata=RBA&isReturn=false",
    "note": "",
    "level": "",
    "reasons": [],
-   "distance_km": 3476,
+   "distance_km": 2797,
    "kind": "ow"
   },
   {
@@ -351,76 +386,6 @@
    "reasons": [],
    "distance_km": 2174,
    "kind": "ow"
-  },
-  {
-   "source": "ryanair",
-   "origin": "KTW",
-   "destination": "AGP",
-   "price": 95.0,
-   "depart": "2026-12-14T07:15",
-   "return_date": null,
-   "currency": "PLN",
-   "dest_name": "Malaga",
-   "dest_country": "Hiszpania",
-   "stops": 0,
-   "airlines": [
-    "Ryanair"
-   ],
-   "legs": [
-    {
-     "origin": "KTW",
-     "destination": "AGP",
-     "depart": "2026-12-14T07:15",
-     "arrive": "2026-12-14T11:05",
-     "carrier": "Ryanair",
-     "flight_no": "FR7012"
-    }
-   ],
-   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2026-12-14&originIata=KTW&destinationIata=AGP&isReturn=false",
-   "note": "",
-   "level": "",
-   "reasons": [],
-   "distance_km": 2423,
-   "kind": "ow"
-  },
-  {
-   "source": "ryanair",
-   "origin": "KTW",
-   "destination": "PFO",
-   "price": 161.83,
-   "depart": "2026-12-12T15:15",
-   "return_date": "2026-12-21T10:55",
-   "currency": "PLN",
-   "dest_name": "Pafos",
-   "dest_country": "Cypr",
-   "stops": 0,
-   "airlines": [
-    "Ryanair"
-   ],
-   "legs": [
-    {
-     "origin": "KTW",
-     "destination": "PFO",
-     "depart": "2026-12-12T15:15",
-     "arrive": "2026-12-12T19:25",
-     "carrier": "Ryanair",
-     "flight_no": "FR6393"
-    },
-    {
-     "origin": "PFO",
-     "destination": "KTW",
-     "depart": "2026-12-21T10:55",
-     "arrive": "2026-12-21T13:15",
-     "carrier": "Ryanair",
-     "flight_no": "FR6392"
-    }
-   ],
-   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2026-12-12&originIata=KTW&destinationIata=PFO&dateIn=2026-12-21&isReturn=true",
-   "note": "",
-   "level": "",
-   "reasons": [],
-   "distance_km": 2060,
-   "kind": "rt"
   },
   {
    "source": "ryanair",
@@ -486,13 +451,13 @@
   },
   {
    "source": "ryanair",
-   "origin": "RZE",
-   "destination": "MAN",
-   "price": 69.99,
-   "depart": "2026-12-10T12:35",
+   "origin": "LUZ",
+   "destination": "LTN",
+   "price": 65.0,
+   "depart": "2026-12-17T13:40",
    "return_date": null,
    "currency": "PLN",
-   "dest_name": "Manchester",
+   "dest_name": "Londyn",
    "dest_country": "Wielka Brytania",
    "stops": 0,
    "airlines": [
@@ -500,57 +465,26 @@
    ],
    "legs": [
     {
-     "origin": "RZE",
-     "destination": "MAN",
-     "depart": "2026-12-10T12:35",
-     "arrive": "2026-12-10T14:30",
+     "origin": "LUZ",
+     "destination": "LTN",
+     "depart": "2026-12-17T13:40",
+     "arrive": "2026-12-17T15:25",
      "carrier": "Ryanair",
-     "flight_no": "FR3203"
+     "flight_no": "FR491"
     }
    ],
-   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2026-12-10&originIata=RZE&destinationIata=MAN&isReturn=false",
+   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2026-12-17&originIata=LUZ&destinationIata=LTN&isReturn=false",
    "note": "",
    "level": "",
    "reasons": [],
-   "distance_km": 1703,
-   "kind": "ow"
-  },
-  {
-   "source": "ryanair",
-   "origin": "POZ",
-   "destination": "OPO",
-   "price": 95.0,
-   "depart": "2026-12-16T08:35",
-   "return_date": null,
-   "currency": "PLN",
-   "dest_name": "Porto",
-   "dest_country": "Portugalia",
-   "stops": 0,
-   "airlines": [
-    "Ryanair"
-   ],
-   "legs": [
-    {
-     "origin": "POZ",
-     "destination": "OPO",
-     "depart": "2026-12-16T08:35",
-     "arrive": "2026-12-16T11:05",
-     "carrier": "Ryanair",
-     "flight_no": "FR3720"
-    }
-   ],
-   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2026-12-16&originIata=POZ&destinationIata=OPO&isReturn=false",
-   "note": "",
-   "level": "",
-   "reasons": [],
-   "distance_km": 2285,
+   "distance_km": 1590,
    "kind": "ow"
   },
   {
    "source": "ryanair",
    "origin": "GDN",
    "destination": "AGA",
-   "price": 289.69,
+   "price": 285.23,
    "depart": "2026-12-09T11:30",
    "return_date": "2026-12-19T10:40",
    "currency": "PLN",
@@ -584,6 +518,37 @@
    "reasons": [],
    "distance_km": 3476,
    "kind": "rt"
+  },
+  {
+   "source": "ryanair",
+   "origin": "POZ",
+   "destination": "OPO",
+   "price": 95.0,
+   "depart": "2026-12-16T08:35",
+   "return_date": null,
+   "currency": "PLN",
+   "dest_name": "Porto",
+   "dest_country": "Portugalia",
+   "stops": 0,
+   "airlines": [
+    "Ryanair"
+   ],
+   "legs": [
+    {
+     "origin": "POZ",
+     "destination": "OPO",
+     "depart": "2026-12-16T08:35",
+     "arrive": "2026-12-16T11:05",
+     "carrier": "Ryanair",
+     "flight_no": "FR3720"
+    }
+   ],
+   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2026-12-16&originIata=POZ&destinationIata=OPO&isReturn=false",
+   "note": "",
+   "level": "",
+   "reasons": [],
+   "distance_km": 2285,
+   "kind": "ow"
   },
   {
    "source": "ryanair",
@@ -680,37 +645,6 @@
   },
   {
    "source": "ryanair",
-   "origin": "KRK",
-   "destination": "AGA",
-   "price": 138.29,
-   "depart": "2026-12-06T13:55",
-   "return_date": null,
-   "currency": "PLN",
-   "dest_name": "Agadir",
-   "dest_country": "Maroko",
-   "stops": 0,
-   "airlines": [
-    "Ryanair"
-   ],
-   "legs": [
-    {
-     "origin": "KRK",
-     "destination": "AGA",
-     "depart": "2026-12-06T13:55",
-     "arrive": "2026-12-06T17:45",
-     "carrier": "Ryanair",
-     "flight_no": "FR9278"
-    }
-   ],
-   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2026-12-06&originIata=KRK&destinationIata=AGA&isReturn=false",
-   "note": "",
-   "level": "",
-   "reasons": [],
-   "distance_km": 3275,
-   "kind": "ow"
-  },
-  {
-   "source": "ryanair",
    "origin": "WMI",
    "destination": "SNN",
    "price": 84.66,
@@ -742,42 +676,34 @@
   },
   {
    "source": "ryanair",
-   "origin": "KTW",
-   "destination": "AGP",
-   "price": 207.31,
-   "depart": "2026-12-14T07:15",
-   "return_date": "2026-12-21T11:40",
+   "origin": "KRK",
+   "destination": "AGA",
+   "price": 139.81,
+   "depart": "2026-12-06T13:55",
+   "return_date": null,
    "currency": "PLN",
-   "dest_name": "Malaga",
-   "dest_country": "Hiszpania",
+   "dest_name": "Agadir",
+   "dest_country": "Maroko",
    "stops": 0,
    "airlines": [
     "Ryanair"
    ],
    "legs": [
     {
-     "origin": "KTW",
-     "destination": "AGP",
-     "depart": "2026-12-14T07:15",
-     "arrive": "2026-12-14T11:05",
+     "origin": "KRK",
+     "destination": "AGA",
+     "depart": "2026-12-06T13:55",
+     "arrive": "2026-12-06T17:45",
      "carrier": "Ryanair",
-     "flight_no": "FR7012"
-    },
-    {
-     "origin": "AGP",
-     "destination": "KTW",
-     "depart": "2026-12-21T11:40",
-     "arrive": "2026-12-21T15:25",
-     "carrier": "Ryanair",
-     "flight_no": "FR7011"
+     "flight_no": "FR9278"
     }
    ],
-   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2026-12-14&originIata=KTW&destinationIata=AGP&dateIn=2026-12-21&isReturn=true",
+   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2026-12-06&originIata=KRK&destinationIata=AGA&isReturn=false",
    "note": "",
    "level": "",
    "reasons": [],
-   "distance_km": 2423,
-   "kind": "rt"
+   "distance_km": 3275,
+   "kind": "ow"
   },
   {
    "source": "ryanair",
@@ -808,37 +734,6 @@
    "level": "",
    "reasons": [],
    "distance_km": 1518,
-   "kind": "ow"
-  },
-  {
-   "source": "ryanair",
-   "origin": "WRO",
-   "destination": "ALC",
-   "price": 84.66,
-   "depart": "2026-12-12T17:40",
-   "return_date": null,
-   "currency": "PLN",
-   "dest_name": "Alicante",
-   "dest_country": "Hiszpania",
-   "stops": 0,
-   "airlines": [
-    "Ryanair"
-   ],
-   "legs": [
-    {
-     "origin": "WRO",
-     "destination": "ALC",
-     "depart": "2026-12-12T17:40",
-     "arrive": "2026-12-12T20:55",
-     "carrier": "Ryanair",
-     "flight_no": "FR9876"
-    }
-   ],
-   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2026-12-12&originIata=WRO&destinationIata=ALC&isReturn=false",
-   "note": "",
-   "level": "",
-   "reasons": [],
-   "distance_km": 1973,
    "kind": "ow"
   },
   {
@@ -945,37 +840,6 @@
   {
    "source": "ryanair",
    "origin": "WRO",
-   "destination": "AGA",
-   "price": 138.16,
-   "depart": "2026-12-08T06:55",
-   "return_date": null,
-   "currency": "PLN",
-   "dest_name": "Agadir",
-   "dest_country": "Maroko",
-   "stops": 0,
-   "airlines": [
-    "Ryanair"
-   ],
-   "legs": [
-    {
-     "origin": "WRO",
-     "destination": "AGA",
-     "depart": "2026-12-08T06:55",
-     "arrive": "2026-12-08T10:40",
-     "carrier": "Ryanair",
-     "flight_no": "FR8177"
-    }
-   ],
-   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2026-12-08&originIata=WRO&destinationIata=AGA&isReturn=false",
-   "note": "",
-   "level": "",
-   "reasons": [],
-   "distance_km": 3168,
-   "kind": "ow"
-  },
-  {
-   "source": "ryanair",
-   "origin": "WRO",
    "destination": "RAK",
    "price": 130.0,
    "depart": "2026-12-06T06:20",
@@ -1002,6 +866,37 @@
    "level": "",
    "reasons": [],
    "distance_km": 2976,
+   "kind": "ow"
+  },
+  {
+   "source": "ryanair",
+   "origin": "POZ",
+   "destination": "PFO",
+   "price": 102.49,
+   "depart": "2026-12-05T06:05",
+   "return_date": null,
+   "currency": "PLN",
+   "dest_name": "Pafos",
+   "dest_country": "Cypr",
+   "stops": 0,
+   "airlines": [
+    "Ryanair"
+   ],
+   "legs": [
+    {
+     "origin": "POZ",
+     "destination": "PFO",
+     "depart": "2026-12-05T06:05",
+     "arrive": "2026-12-05T10:30",
+     "carrier": "Ryanair",
+     "flight_no": "FR637"
+    }
+   ],
+   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2026-12-05&originIata=POZ&destinationIata=PFO&isReturn=false",
+   "note": "",
+   "level": "",
+   "reasons": [],
+   "distance_km": 2327,
    "kind": "ow"
   },
   {
@@ -1037,37 +932,6 @@
   },
   {
    "source": "ryanair",
-   "origin": "LUZ",
-   "destination": "LTN",
-   "price": 71.02,
-   "depart": "2026-12-17T13:40",
-   "return_date": null,
-   "currency": "PLN",
-   "dest_name": "Londyn",
-   "dest_country": "Wielka Brytania",
-   "stops": 0,
-   "airlines": [
-    "Ryanair"
-   ],
-   "legs": [
-    {
-     "origin": "LUZ",
-     "destination": "LTN",
-     "depart": "2026-12-17T13:40",
-     "arrive": "2026-12-17T15:25",
-     "carrier": "Ryanair",
-     "flight_no": "FR491"
-    }
-   ],
-   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2026-12-17&originIata=LUZ&destinationIata=LTN&isReturn=false",
-   "note": "",
-   "level": "",
-   "reasons": [],
-   "distance_km": 1590,
-   "kind": "ow"
-  },
-  {
-   "source": "ryanair",
    "origin": "GDN",
    "destination": "BCN",
    "price": 84.66,
@@ -1099,102 +963,9 @@
   },
   {
    "source": "ryanair",
-   "origin": "WMI",
-   "destination": "PFO",
-   "price": 97.85,
-   "depart": "2026-12-07T07:00",
-   "return_date": null,
-   "currency": "PLN",
-   "dest_name": "Pafos",
-   "dest_country": "Cypr",
-   "stops": 0,
-   "airlines": [
-    "Ryanair"
-   ],
-   "legs": [
-    {
-     "origin": "WMI",
-     "destination": "PFO",
-     "depart": "2026-12-07T07:00",
-     "arrive": "2026-12-07T11:25",
-     "carrier": "Ryanair",
-     "flight_no": "FR4177"
-    }
-   ],
-   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2026-12-07&originIata=WMI&destinationIata=PFO&isReturn=false",
-   "note": "",
-   "level": "",
-   "reasons": [],
-   "distance_km": 2183,
-   "kind": "ow"
-  },
-  {
-   "source": "ryanair",
-   "origin": "WRO",
-   "destination": "VLC",
-   "price": 84.66,
-   "depart": "2026-12-05T18:05",
-   "return_date": null,
-   "currency": "PLN",
-   "dest_name": "Walencja",
-   "dest_country": "Hiszpania",
-   "stops": 0,
-   "airlines": [
-    "Ryanair"
-   ],
-   "legs": [
-    {
-     "origin": "WRO",
-     "destination": "VLC",
-     "depart": "2026-12-05T18:05",
-     "arrive": "2026-12-05T21:10",
-     "carrier": "Ryanair",
-     "flight_no": "FR4307"
-    }
-   ],
-   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2026-12-05&originIata=WRO&destinationIata=VLC&isReturn=false",
-   "note": "",
-   "level": "",
-   "reasons": [],
-   "distance_km": 1865,
-   "kind": "ow"
-  },
-  {
-   "source": "ryanair",
-   "origin": "LCJ",
-   "destination": "ALC",
-   "price": 98.03,
-   "depart": "2026-12-14T19:20",
-   "return_date": null,
-   "currency": "PLN",
-   "dest_name": "Alicante",
-   "dest_country": "Hiszpania",
-   "stops": 0,
-   "airlines": [
-    "Ryanair"
-   ],
-   "legs": [
-    {
-     "origin": "LCJ",
-     "destination": "ALC",
-     "depart": "2026-12-14T19:20",
-     "arrive": "2026-12-14T22:40",
-     "carrier": "Ryanair",
-     "flight_no": "FR9982"
-    }
-   ],
-   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2026-12-14&originIata=LCJ&destinationIata=ALC&isReturn=false",
-   "note": "",
-   "level": "",
-   "reasons": [],
-   "distance_km": 2153,
-   "kind": "ow"
-  },
-  {
-   "source": "ryanair",
    "origin": "WRO",
    "destination": "AGA",
-   "price": 289.16,
+   "price": 284.7,
    "depart": "2026-12-14T14:00",
    "return_date": "2026-12-23T10:15",
    "currency": "PLN",
@@ -1231,33 +1002,126 @@
   },
   {
    "source": "ryanair",
-   "origin": "KRK",
-   "destination": "LTN",
-   "price": 65.0,
-   "depart": "2026-12-17T20:05",
+   "origin": "WRO",
+   "destination": "ALC",
+   "price": 89.12,
+   "depart": "2026-12-12T17:40",
    "return_date": null,
    "currency": "PLN",
-   "dest_name": "Londyn",
-   "dest_country": "Wielka Brytania",
+   "dest_name": "Alicante",
+   "dest_country": "Hiszpania",
    "stops": 0,
    "airlines": [
     "Ryanair"
    ],
    "legs": [
     {
-     "origin": "KRK",
-     "destination": "LTN",
-     "depart": "2026-12-17T20:05",
-     "arrive": "2026-12-17T21:40",
+     "origin": "WRO",
+     "destination": "ALC",
+     "depart": "2026-12-12T17:40",
+     "arrive": "2026-12-12T20:55",
      "carrier": "Ryanair",
-     "flight_no": "FR2350"
+     "flight_no": "FR9876"
     }
    ],
-   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2026-12-17&originIata=KRK&destinationIata=LTN&isReturn=false",
+   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2026-12-12&originIata=WRO&destinationIata=ALC&isReturn=false",
    "note": "",
    "level": "",
    "reasons": [],
-   "distance_km": 1420,
+   "distance_km": 1973,
+   "kind": "ow"
+  },
+  {
+   "source": "ryanair",
+   "origin": "WRO",
+   "destination": "VLC",
+   "price": 84.66,
+   "depart": "2026-12-05T18:05",
+   "return_date": null,
+   "currency": "PLN",
+   "dest_name": "Walencja",
+   "dest_country": "Hiszpania",
+   "stops": 0,
+   "airlines": [
+    "Ryanair"
+   ],
+   "legs": [
+    {
+     "origin": "WRO",
+     "destination": "VLC",
+     "depart": "2026-12-05T18:05",
+     "arrive": "2026-12-05T21:10",
+     "carrier": "Ryanair",
+     "flight_no": "FR4307"
+    }
+   ],
+   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2026-12-05&originIata=WRO&destinationIata=VLC&isReturn=false",
+   "note": "",
+   "level": "",
+   "reasons": [],
+   "distance_km": 1865,
+   "kind": "ow"
+  },
+  {
+   "source": "ryanair",
+   "origin": "WMI",
+   "destination": "PFO",
+   "price": 99.28,
+   "depart": "2026-12-07T07:00",
+   "return_date": null,
+   "currency": "PLN",
+   "dest_name": "Pafos",
+   "dest_country": "Cypr",
+   "stops": 0,
+   "airlines": [
+    "Ryanair"
+   ],
+   "legs": [
+    {
+     "origin": "WMI",
+     "destination": "PFO",
+     "depart": "2026-12-07T07:00",
+     "arrive": "2026-12-07T11:25",
+     "carrier": "Ryanair",
+     "flight_no": "FR4177"
+    }
+   ],
+   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2026-12-07&originIata=WMI&destinationIata=PFO&isReturn=false",
+   "note": "",
+   "level": "",
+   "reasons": [],
+   "distance_km": 2183,
+   "kind": "ow"
+  },
+  {
+   "source": "ryanair",
+   "origin": "LCJ",
+   "destination": "ALC",
+   "price": 98.03,
+   "depart": "2026-12-14T19:20",
+   "return_date": null,
+   "currency": "PLN",
+   "dest_name": "Alicante",
+   "dest_country": "Hiszpania",
+   "stops": 0,
+   "airlines": [
+    "Ryanair"
+   ],
+   "legs": [
+    {
+     "origin": "LCJ",
+     "destination": "ALC",
+     "depart": "2026-12-14T19:20",
+     "arrive": "2026-12-14T22:40",
+     "carrier": "Ryanair",
+     "flight_no": "FR9982"
+    }
+   ],
+   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2026-12-14&originIata=LCJ&destinationIata=ALC&isReturn=false",
+   "note": "",
+   "level": "",
+   "reasons": [],
+   "distance_km": 2153,
    "kind": "ow"
   },
   {
@@ -1304,7 +1168,7 @@
    "origin": "BZG",
    "destination": "BRS",
    "price": 65.0,
-   "depart": "2026-12-12T21:00",
+   "depart": "2026-12-09T16:35",
    "return_date": null,
    "currency": "PLN",
    "dest_name": "Bristol",
@@ -1317,79 +1181,17 @@
     {
      "origin": "BZG",
      "destination": "BRS",
-     "depart": "2026-12-12T21:00",
-     "arrive": "2026-12-12T22:25",
+     "depart": "2026-12-09T16:35",
+     "arrive": "2026-12-09T18:00",
      "carrier": "Ryanair",
      "flight_no": "FR9504"
     }
    ],
-   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2026-12-12&originIata=BZG&destinationIata=BRS&isReturn=false",
+   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2026-12-09&originIata=BZG&destinationIata=BRS&isReturn=false",
    "note": "",
    "level": "",
    "reasons": [],
    "distance_km": 1416,
-   "kind": "ow"
-  },
-  {
-   "source": "ryanair",
-   "origin": "POZ",
-   "destination": "PFO",
-   "price": 106.95,
-   "depart": "2026-12-05T06:05",
-   "return_date": null,
-   "currency": "PLN",
-   "dest_name": "Pafos",
-   "dest_country": "Cypr",
-   "stops": 0,
-   "airlines": [
-    "Ryanair"
-   ],
-   "legs": [
-    {
-     "origin": "POZ",
-     "destination": "PFO",
-     "depart": "2026-12-05T06:05",
-     "arrive": "2026-12-05T10:30",
-     "carrier": "Ryanair",
-     "flight_no": "FR637"
-    }
-   ],
-   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2026-12-05&originIata=POZ&destinationIata=PFO&isReturn=false",
-   "note": "",
-   "level": "",
-   "reasons": [],
-   "distance_km": 2327,
-   "kind": "ow"
-  },
-  {
-   "source": "ryanair",
-   "origin": "WMI",
-   "destination": "MAN",
-   "price": 70.75,
-   "depart": "2026-12-16T15:30",
-   "return_date": null,
-   "currency": "PLN",
-   "dest_name": "Manchester",
-   "dest_country": "Wielka Brytania",
-   "stops": 0,
-   "airlines": [
-    "Ryanair"
-   ],
-   "legs": [
-    {
-     "origin": "WMI",
-     "destination": "MAN",
-     "depart": "2026-12-16T15:30",
-     "arrive": "2026-12-16T17:05",
-     "carrier": "Ryanair",
-     "flight_no": "FR1591"
-    }
-   ],
-   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2026-12-16&originIata=WMI&destinationIata=MAN&isReturn=false",
-   "note": "",
-   "level": "",
-   "reasons": [],
-   "distance_km": 1534,
    "kind": "ow"
   },
   {
@@ -1487,9 +1289,172 @@
   },
   {
    "source": "ryanair",
+   "origin": "WRO",
+   "destination": "AGA",
+   "price": 147.07,
+   "depart": "2026-12-08T06:55",
+   "return_date": null,
+   "currency": "PLN",
+   "dest_name": "Agadir",
+   "dest_country": "Maroko",
+   "stops": 0,
+   "airlines": [
+    "Ryanair"
+   ],
+   "legs": [
+    {
+     "origin": "WRO",
+     "destination": "AGA",
+     "depart": "2026-12-08T06:55",
+     "arrive": "2026-12-08T10:40",
+     "carrier": "Ryanair",
+     "flight_no": "FR8177"
+    }
+   ],
+   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2026-12-08&originIata=WRO&destinationIata=AGA&isReturn=false",
+   "note": "",
+   "level": "",
+   "reasons": [],
+   "distance_km": 3168,
+   "kind": "ow"
+  },
+  {
+   "source": "ryanair",
+   "origin": "KRK",
+   "destination": "BHX",
+   "price": 71.29,
+   "depart": "2026-12-12T06:10",
+   "return_date": null,
+   "currency": "PLN",
+   "dest_name": "Birmingham",
+   "dest_country": "Wielka Brytania",
+   "stops": 0,
+   "airlines": [
+    "Ryanair"
+   ],
+   "legs": [
+    {
+     "origin": "KRK",
+     "destination": "BHX",
+     "depart": "2026-12-12T06:10",
+     "arrive": "2026-12-12T07:50",
+     "carrier": "Ryanair",
+     "flight_no": "FR5757"
+    }
+   ],
+   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2026-12-12&originIata=KRK&destinationIata=BHX&isReturn=false",
+   "note": "",
+   "level": "",
+   "reasons": [],
+   "distance_km": 1515,
+   "kind": "ow"
+  },
+  {
+   "source": "ryanair",
+   "origin": "KTW",
+   "destination": "AGP",
+   "price": 228.7,
+   "depart": "2026-12-05T14:10",
+   "return_date": "2026-12-12T18:35",
+   "currency": "PLN",
+   "dest_name": "Malaga",
+   "dest_country": "Hiszpania",
+   "stops": 0,
+   "airlines": [
+    "Ryanair"
+   ],
+   "legs": [
+    {
+     "origin": "KTW",
+     "destination": "AGP",
+     "depart": "2026-12-05T14:10",
+     "arrive": "2026-12-05T18:00",
+     "carrier": "Ryanair",
+     "flight_no": "FR7012"
+    },
+    {
+     "origin": "AGP",
+     "destination": "KTW",
+     "depart": "2026-12-12T18:35",
+     "arrive": "2026-12-12T22:20",
+     "carrier": "Ryanair",
+     "flight_no": "FR7011"
+    }
+   ],
+   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2026-12-05&originIata=KTW&destinationIata=AGP&dateIn=2026-12-12&isReturn=true",
+   "note": "",
+   "level": "",
+   "reasons": [],
+   "distance_km": 2423,
+   "kind": "rt"
+  },
+  {
+   "source": "ryanair",
+   "origin": "WMI",
+   "destination": "STN",
+   "price": 66.07,
+   "depart": "2026-12-17T12:55",
+   "return_date": null,
+   "currency": "PLN",
+   "dest_name": "Londyn",
+   "dest_country": "Wielka Brytania",
+   "stops": 0,
+   "airlines": [
+    "Ryanair"
+   ],
+   "legs": [
+    {
+     "origin": "WMI",
+     "destination": "STN",
+     "depart": "2026-12-17T12:55",
+     "arrive": "2026-12-17T14:25",
+     "carrier": "Ryanair",
+     "flight_no": "FR1022"
+    }
+   ],
+   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2026-12-17&originIata=WMI&destinationIata=STN&isReturn=false",
+   "note": "",
+   "level": "",
+   "reasons": [],
+   "distance_km": 1389,
+   "kind": "ow"
+  },
+  {
+   "source": "ryanair",
+   "origin": "GDN",
+   "destination": "MAD",
+   "price": 106.95,
+   "depart": "2026-12-04T05:45",
+   "return_date": null,
+   "currency": "PLN",
+   "dest_name": "Madryt",
+   "dest_country": "Hiszpania",
+   "stops": 0,
+   "airlines": [
+    "Ryanair"
+   ],
+   "legs": [
+    {
+     "origin": "GDN",
+     "destination": "MAD",
+     "depart": "2026-12-04T05:45",
+     "arrive": "2026-12-04T09:20",
+     "carrier": "Ryanair",
+     "flight_no": "FR7070"
+    }
+   ],
+   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2026-12-04&originIata=GDN&destinationIata=MAD&isReturn=false",
+   "note": "",
+   "level": "",
+   "reasons": [],
+   "distance_km": 2247,
+   "kind": "ow"
+  },
+  {
+   "source": "ryanair",
    "origin": "LCJ",
    "destination": "ALC",
-   "price": 200.52,
+   "price": 204.98,
    "depart": "2026-12-14T19:20",
    "return_date": "2026-12-24T08:15",
    "currency": "PLN",
@@ -1526,13 +1491,13 @@
   },
   {
    "source": "ryanair",
-   "origin": "KRK",
-   "destination": "BHX",
-   "price": 71.29,
-   "depart": "2026-12-12T06:10",
+   "origin": "SZY",
+   "destination": "STN",
+   "price": 66.83,
+   "depart": "2026-12-13T15:30",
    "return_date": null,
    "currency": "PLN",
-   "dest_name": "Birmingham",
+   "dest_name": "Londyn",
    "dest_country": "Wielka Brytania",
    "stops": 0,
    "airlines": [
@@ -1540,26 +1505,88 @@
    ],
    "legs": [
     {
-     "origin": "KRK",
-     "destination": "BHX",
-     "depart": "2026-12-12T06:10",
-     "arrive": "2026-12-12T07:50",
+     "origin": "SZY",
+     "destination": "STN",
+     "depart": "2026-12-13T15:30",
+     "arrive": "2026-12-13T17:00",
      "carrier": "Ryanair",
-     "flight_no": "FR5757"
+     "flight_no": "FR229"
     }
    ],
-   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2026-12-12&originIata=KRK&destinationIata=BHX&isReturn=false",
+   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2026-12-13&originIata=SZY&destinationIata=STN&isReturn=false",
    "note": "",
    "level": "",
    "reasons": [],
-   "distance_km": 1515,
+   "distance_km": 1401,
+   "kind": "ow"
+  },
+  {
+   "source": "ryanair",
+   "origin": "LCJ",
+   "destination": "AGP",
+   "price": 121.0,
+   "depart": "2026-12-06T20:20",
+   "return_date": null,
+   "currency": "PLN",
+   "dest_name": "Malaga",
+   "dest_country": "Hiszpania",
+   "stops": 0,
+   "airlines": [
+    "Ryanair"
+   ],
+   "legs": [
+    {
+     "origin": "LCJ",
+     "destination": "AGP",
+     "depart": "2026-12-06T20:20",
+     "arrive": "2026-12-07T00:10",
+     "carrier": "Ryanair",
+     "flight_no": "FR247"
+    }
+   ],
+   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2026-12-06&originIata=LCJ&destinationIata=AGP&isReturn=false",
+   "note": "",
+   "level": "",
+   "reasons": [],
+   "distance_km": 2514,
+   "kind": "ow"
+  },
+  {
+   "source": "ryanair",
+   "origin": "WMI",
+   "destination": "MAN",
+   "price": 74.0,
+   "depart": "2026-12-20T08:15",
+   "return_date": null,
+   "currency": "PLN",
+   "dest_name": "Manchester",
+   "dest_country": "Wielka Brytania",
+   "stops": 0,
+   "airlines": [
+    "Ryanair"
+   ],
+   "legs": [
+    {
+     "origin": "WMI",
+     "destination": "MAN",
+     "depart": "2026-12-20T08:15",
+     "arrive": "2026-12-20T09:50",
+     "carrier": "Ryanair",
+     "flight_no": "FR1591"
+    }
+   ],
+   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2026-12-20&originIata=WMI&destinationIata=MAN&isReturn=false",
+   "note": "",
+   "level": "",
+   "reasons": [],
+   "distance_km": 1534,
    "kind": "ow"
   },
   {
    "source": "ryanair",
    "origin": "WRO",
    "destination": "ALC",
-   "price": 187.15,
+   "price": 191.61,
    "depart": "2026-12-12T17:40",
    "return_date": "2026-12-21T10:15",
    "currency": "PLN",
@@ -1596,133 +1623,9 @@
   },
   {
    "source": "ryanair",
-   "origin": "LUZ",
-   "destination": "DUB",
-   "price": 93.58,
-   "depart": "2026-12-17T18:20",
-   "return_date": null,
-   "currency": "PLN",
-   "dest_name": "Dublin",
-   "dest_country": "Irlandia",
-   "stops": 0,
-   "airlines": [
-    "Ryanair"
-   ],
-   "legs": [
-    {
-     "origin": "LUZ",
-     "destination": "DUB",
-     "depart": "2026-12-17T18:20",
-     "arrive": "2026-12-17T20:35",
-     "carrier": "Ryanair",
-     "flight_no": "FR5218"
-    }
-   ],
-   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2026-12-17&originIata=LUZ&destinationIata=DUB&isReturn=false",
-   "note": "",
-   "level": "",
-   "reasons": [],
-   "distance_km": 1969,
-   "kind": "ow"
-  },
-  {
-   "source": "ryanair",
-   "origin": "SZY",
-   "destination": "STN",
-   "price": 66.83,
-   "depart": "2026-12-13T15:30",
-   "return_date": null,
-   "currency": "PLN",
-   "dest_name": "Londyn",
-   "dest_country": "Wielka Brytania",
-   "stops": 0,
-   "airlines": [
-    "Ryanair"
-   ],
-   "legs": [
-    {
-     "origin": "SZY",
-     "destination": "STN",
-     "depart": "2026-12-13T15:30",
-     "arrive": "2026-12-13T17:00",
-     "carrier": "Ryanair",
-     "flight_no": "FR229"
-    }
-   ],
-   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2026-12-13&originIata=SZY&destinationIata=STN&isReturn=false",
-   "note": "",
-   "level": "",
-   "reasons": [],
-   "distance_km": 1401,
-   "kind": "ow"
-  },
-  {
-   "source": "ryanair",
-   "origin": "GDN",
-   "destination": "MAN",
-   "price": 65.0,
-   "depart": "2026-12-09T20:50",
-   "return_date": null,
-   "currency": "PLN",
-   "dest_name": "Manchester",
-   "dest_country": "Wielka Brytania",
-   "stops": 0,
-   "airlines": [
-    "Ryanair"
-   ],
-   "legs": [
-    {
-     "origin": "GDN",
-     "destination": "MAN",
-     "depart": "2026-12-09T20:50",
-     "arrive": "2026-12-09T22:25",
-     "carrier": "Ryanair",
-     "flight_no": "FR4095"
-    }
-   ],
-   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2026-12-09&originIata=GDN&destinationIata=MAN&isReturn=false",
-   "note": "",
-   "level": "",
-   "reasons": [],
-   "distance_km": 1360,
-   "kind": "ow"
-  },
-  {
-   "source": "ryanair",
-   "origin": "WMI",
-   "destination": "STN",
-   "price": 66.83,
-   "depart": "2026-12-14T22:10",
-   "return_date": null,
-   "currency": "PLN",
-   "dest_name": "Londyn",
-   "dest_country": "Wielka Brytania",
-   "stops": 0,
-   "airlines": [
-    "Ryanair"
-   ],
-   "legs": [
-    {
-     "origin": "WMI",
-     "destination": "STN",
-     "depart": "2026-12-14T22:10",
-     "arrive": "2026-12-14T23:40",
-     "carrier": "Ryanair",
-     "flight_no": "FR1022"
-    }
-   ],
-   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2026-12-14&originIata=WMI&destinationIata=STN&isReturn=false",
-   "note": "",
-   "level": "",
-   "reasons": [],
-   "distance_km": 1389,
-   "kind": "ow"
-  },
-  {
-   "source": "ryanair",
    "origin": "WMI",
    "destination": "MAD",
-   "price": 108.94,
+   "price": 111.02,
    "depart": "2026-12-05T17:25",
    "return_date": null,
    "currency": "PLN",
@@ -1747,37 +1650,6 @@
    "level": "",
    "reasons": [],
    "distance_km": 2264,
-   "kind": "ow"
-  },
-  {
-   "source": "ryanair",
-   "origin": "LCJ",
-   "destination": "AGP",
-   "price": 121.0,
-   "depart": "2026-12-13T20:20",
-   "return_date": null,
-   "currency": "PLN",
-   "dest_name": "Malaga",
-   "dest_country": "Hiszpania",
-   "stops": 0,
-   "airlines": [
-    "Ryanair"
-   ],
-   "legs": [
-    {
-     "origin": "LCJ",
-     "destination": "AGP",
-     "depart": "2026-12-13T20:20",
-     "arrive": "2026-12-14T00:10",
-     "carrier": "Ryanair",
-     "flight_no": "FR247"
-    }
-   ],
-   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2026-12-13&originIata=LCJ&destinationIata=AGP&isReturn=false",
-   "note": "",
-   "level": "",
-   "reasons": [],
-   "distance_km": 2514,
    "kind": "ow"
   },
   {
@@ -1847,7 +1719,7 @@
    "origin": "KTW",
    "destination": "STN",
    "price": 65.0,
-   "depart": "2026-12-17T14:50",
+   "depart": "2026-12-21T20:25",
    "return_date": null,
    "currency": "PLN",
    "dest_name": "Londyn",
@@ -1860,13 +1732,13 @@
     {
      "origin": "KTW",
      "destination": "STN",
-     "depart": "2026-12-17T14:50",
-     "arrive": "2026-12-17T16:15",
+     "depart": "2026-12-21T20:25",
+     "arrive": "2026-12-21T21:50",
      "carrier": "Ryanair",
-     "flight_no": "FR5535"
+     "flight_no": "FR2472"
     }
    ],
-   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2026-12-17&originIata=KTW&destinationIata=STN&isReturn=false",
+   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2026-12-21&originIata=KTW&destinationIata=STN&isReturn=false",
    "note": "",
    "level": "",
    "reasons": [],
@@ -1945,73 +1817,96 @@
   },
   {
    "source": "ryanair",
-   "origin": "WAW",
-   "destination": "AGP",
-   "price": 130.0,
-   "depart": "2026-12-05T18:00",
+   "origin": "LCJ",
+   "destination": "STN",
+   "price": 65.0,
+   "depart": "2026-12-17T17:45",
    "return_date": null,
    "currency": "PLN",
-   "dest_name": "Malaga",
-   "dest_country": "Hiszpania",
+   "dest_name": "Londyn",
+   "dest_country": "Wielka Brytania",
    "stops": 0,
    "airlines": [
     "Ryanair"
    ],
    "legs": [
     {
-     "origin": "WAW",
-     "destination": "AGP",
-     "depart": "2026-12-05T18:00",
-     "arrive": "2026-12-05T22:00",
+     "origin": "LCJ",
+     "destination": "STN",
+     "depart": "2026-12-17T17:45",
+     "arrive": "2026-12-17T19:05",
      "carrier": "Ryanair",
-     "flight_no": "FR1397"
+     "flight_no": "FR1845"
     }
    ],
-   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2026-12-05&originIata=WAW&destinationIata=AGP&isReturn=false",
+   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2026-12-17&originIata=LCJ&destinationIata=STN&isReturn=false",
    "note": "",
    "level": "",
    "reasons": [],
-   "distance_km": 2631,
+   "distance_km": 1313,
    "kind": "ow"
   },
   {
    "source": "ryanair",
-   "origin": "WAW",
-   "destination": "AGP",
-   "price": 260.0,
-   "depart": "2026-12-05T18:00",
-   "return_date": "2026-12-11T06:45",
+   "origin": "KRK",
+   "destination": "EMA",
+   "price": 74.0,
+   "depart": "2026-12-17T07:45",
+   "return_date": null,
    "currency": "PLN",
-   "dest_name": "Malaga",
-   "dest_country": "Hiszpania",
+   "dest_name": "East Midlands",
+   "dest_country": "Wielka Brytania",
    "stops": 0,
    "airlines": [
     "Ryanair"
    ],
    "legs": [
     {
-     "origin": "WAW",
-     "destination": "AGP",
-     "depart": "2026-12-05T18:00",
-     "arrive": "2026-12-05T22:00",
+     "origin": "KRK",
+     "destination": "EMA",
+     "depart": "2026-12-17T07:45",
+     "arrive": "2026-12-17T09:25",
      "carrier": "Ryanair",
-     "flight_no": "FR1397"
-    },
-    {
-     "origin": "AGP",
-     "destination": "WAW",
-     "depart": "2026-12-11T06:45",
-     "arrive": "2026-12-11T10:35",
-     "carrier": "Ryanair",
-     "flight_no": "FR1396"
+     "flight_no": "FR1725"
     }
    ],
-   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2026-12-05&originIata=WAW&destinationIata=AGP&dateIn=2026-12-11&isReturn=true",
+   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2026-12-17&originIata=KRK&destinationIata=EMA&isReturn=false",
    "note": "",
    "level": "",
    "reasons": [],
-   "distance_km": 2631,
-   "kind": "rt"
+   "distance_km": 1488,
+   "kind": "ow"
+  },
+  {
+   "source": "ryanair",
+   "origin": "LUZ",
+   "destination": "DUB",
+   "price": 98.03,
+   "depart": "2026-12-17T18:20",
+   "return_date": null,
+   "currency": "PLN",
+   "dest_name": "Dublin",
+   "dest_country": "Irlandia",
+   "stops": 0,
+   "airlines": [
+    "Ryanair"
+   ],
+   "legs": [
+    {
+     "origin": "LUZ",
+     "destination": "DUB",
+     "depart": "2026-12-17T18:20",
+     "arrive": "2026-12-17T20:35",
+     "carrier": "Ryanair",
+     "flight_no": "FR5218"
+    }
+   ],
+   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2026-12-17&originIata=LUZ&destinationIata=DUB&isReturn=false",
+   "note": "",
+   "level": "",
+   "reasons": [],
+   "distance_km": 1969,
+   "kind": "ow"
   },
   {
    "source": "ryanair",
@@ -2046,73 +1941,96 @@
   },
   {
    "source": "ryanair",
-   "origin": "KTW",
-   "destination": "ALC",
-   "price": 102.49,
-   "depart": "2026-12-14T20:45",
+   "origin": "WMI",
+   "destination": "PMO",
+   "price": 84.66,
+   "depart": "2026-12-06T18:15",
    "return_date": null,
    "currency": "PLN",
-   "dest_name": "Alicante",
-   "dest_country": "Hiszpania",
+   "dest_name": "Palermo",
+   "dest_country": "Włochy",
    "stops": 0,
    "airlines": [
     "Ryanair"
    ],
    "legs": [
     {
-     "origin": "KTW",
-     "destination": "ALC",
-     "depart": "2026-12-14T20:45",
-     "arrive": "2026-12-15T00:05",
+     "origin": "WMI",
+     "destination": "PMO",
+     "depart": "2026-12-06T18:15",
+     "arrive": "2026-12-06T21:00",
      "carrier": "Ryanair",
-     "flight_no": "FR3596"
+     "flight_no": "FR4057"
     }
    ],
-   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2026-12-14&originIata=KTW&destinationIata=ALC&isReturn=false",
+   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2026-12-06&originIata=WMI&destinationIata=PMO&isReturn=false",
    "note": "",
    "level": "",
    "reasons": [],
-   "distance_km": 2056,
+   "distance_km": 1691,
    "kind": "ow"
   },
   {
    "source": "ryanair",
-   "origin": "BZG",
-   "destination": "ALC",
-   "price": 218.36,
-   "depart": "2026-12-15T19:45",
-   "return_date": "2026-12-22T16:00",
+   "origin": "WMI",
+   "destination": "BHX",
+   "price": 75.74,
+   "depart": "2026-12-05T06:25",
+   "return_date": null,
    "currency": "PLN",
-   "dest_name": "Alicante",
-   "dest_country": "Hiszpania",
+   "dest_name": "Birmingham",
+   "dest_country": "Wielka Brytania",
    "stops": 0,
    "airlines": [
     "Ryanair"
    ],
    "legs": [
     {
-     "origin": "BZG",
-     "destination": "ALC",
-     "depart": "2026-12-15T19:45",
-     "arrive": "2026-12-15T23:05",
+     "origin": "WMI",
+     "destination": "BHX",
+     "depart": "2026-12-05T06:25",
+     "arrive": "2026-12-05T08:05",
      "carrier": "Ryanair",
-     "flight_no": "FR7833"
-    },
-    {
-     "origin": "ALC",
-     "destination": "BZG",
-     "depart": "2026-12-22T16:00",
-     "arrive": "2026-12-22T19:20",
-     "carrier": "Ryanair",
-     "flight_no": "FR7832"
+     "flight_no": "FR8084"
     }
    ],
-   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2026-12-15&originIata=BZG&destinationIata=ALC&dateIn=2026-12-22&isReturn=true",
+   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2026-12-05&originIata=WMI&destinationIata=BHX&isReturn=false",
    "note": "",
    "level": "",
    "reasons": [],
-   "distance_km": 2174,
-   "kind": "rt"
+   "distance_km": 1511,
+   "kind": "ow"
+  },
+  {
+   "source": "ryanair",
+   "origin": "KRK",
+   "destination": "LTN",
+   "price": 71.29,
+   "depart": "2026-12-17T07:35",
+   "return_date": null,
+   "currency": "PLN",
+   "dest_name": "Londyn",
+   "dest_country": "Wielka Brytania",
+   "stops": 0,
+   "airlines": [
+    "Ryanair"
+   ],
+   "legs": [
+    {
+     "origin": "KRK",
+     "destination": "LTN",
+     "depart": "2026-12-17T07:35",
+     "arrive": "2026-12-17T09:10",
+     "carrier": "Ryanair",
+     "flight_no": "FR1812"
+    }
+   ],
+   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2026-12-17&originIata=KRK&destinationIata=LTN&isReturn=false",
+   "note": "",
+   "level": "",
+   "reasons": [],
+   "distance_km": 1420,
+   "kind": "ow"
   },
   {
    "source": "ryanair",
@@ -2218,37 +2136,6 @@
   {
    "source": "ryanair",
    "origin": "WRO",
-   "destination": "GLA",
-   "price": 75.74,
-   "depart": "2026-12-11T07:00",
-   "return_date": null,
-   "currency": "PLN",
-   "dest_name": "Glasgow",
-   "dest_country": "Wielka Brytania",
-   "stops": 0,
-   "airlines": [
-    "Ryanair"
-   ],
-   "legs": [
-    {
-     "origin": "WRO",
-     "destination": "GLA",
-     "depart": "2026-12-11T07:00",
-     "arrive": "2026-12-11T08:45",
-     "carrier": "Ryanair",
-     "flight_no": "FR7673"
-    }
-   ],
-   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2026-12-11&originIata=WRO&destinationIata=GLA&isReturn=false",
-   "note": "",
-   "level": "",
-   "reasons": [],
-   "distance_km": 1499,
-   "kind": "ow"
-  },
-  {
-   "source": "ryanair",
-   "origin": "WRO",
    "destination": "LPL",
    "price": 69.1,
    "depart": "2026-12-17T18:15",
@@ -2279,13 +2166,13 @@
   },
   {
    "source": "ryanair",
-   "origin": "GDN",
-   "destination": "MAD",
-   "price": 115.87,
-   "depart": "2026-12-04T05:45",
-   "return_date": null,
+   "origin": "BZG",
+   "destination": "ALC",
+   "price": 222.82,
+   "depart": "2026-12-15T19:45",
+   "return_date": "2026-12-22T16:00",
    "currency": "PLN",
-   "dest_name": "Madryt",
+   "dest_name": "Alicante",
    "dest_country": "Hiszpania",
    "stops": 0,
    "airlines": [
@@ -2293,26 +2180,34 @@
    ],
    "legs": [
     {
-     "origin": "GDN",
-     "destination": "MAD",
-     "depart": "2026-12-04T05:45",
-     "arrive": "2026-12-04T09:20",
+     "origin": "BZG",
+     "destination": "ALC",
+     "depart": "2026-12-15T19:45",
+     "arrive": "2026-12-15T23:05",
      "carrier": "Ryanair",
-     "flight_no": "FR7070"
+     "flight_no": "FR7833"
+    },
+    {
+     "origin": "ALC",
+     "destination": "BZG",
+     "depart": "2026-12-22T16:00",
+     "arrive": "2026-12-22T19:20",
+     "carrier": "Ryanair",
+     "flight_no": "FR7832"
     }
    ],
-   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2026-12-04&originIata=GDN&destinationIata=MAD&isReturn=false",
+   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2026-12-15&originIata=BZG&destinationIata=ALC&dateIn=2026-12-22&isReturn=true",
    "note": "",
    "level": "",
    "reasons": [],
-   "distance_km": 2247,
-   "kind": "ow"
+   "distance_km": 2174,
+   "kind": "rt"
   },
   {
    "source": "ryanair",
    "origin": "GDN",
    "destination": "LBA",
-   "price": 67.5,
+   "price": 67.63,
    "depart": "2026-12-10T07:20",
    "return_date": null,
    "currency": "PLN",
@@ -2341,72 +2236,10 @@
   },
   {
    "source": "ryanair",
-   "origin": "KRK",
-   "destination": "MLA",
-   "price": 84.66,
-   "depart": "2026-12-02T16:50",
-   "return_date": null,
-   "currency": "PLN",
-   "dest_name": "Malta",
-   "dest_country": "Malta",
-   "stops": 0,
-   "airlines": [
-    "Ryanair"
-   ],
-   "legs": [
-    {
-     "origin": "KRK",
-     "destination": "MLA",
-     "depart": "2026-12-02T16:50",
-     "arrive": "2026-12-02T19:30",
-     "carrier": "Ryanair",
-     "flight_no": "FR7141"
-    }
-   ],
-   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2026-12-02&originIata=KRK&destinationIata=MLA&isReturn=false",
-   "note": "",
-   "level": "",
-   "reasons": [],
-   "distance_km": 1639,
-   "kind": "ow"
-  },
-  {
-   "source": "ryanair",
-   "origin": "POZ",
-   "destination": "LIS",
-   "price": 129.24,
-   "depart": "2026-12-15T06:10",
-   "return_date": null,
-   "currency": "PLN",
-   "dest_name": "Lizbona",
-   "dest_country": "Portugalia",
-   "stops": 0,
-   "airlines": [
-    "Ryanair"
-   ],
-   "legs": [
-    {
-     "origin": "POZ",
-     "destination": "LIS",
-     "depart": "2026-12-15T06:10",
-     "arrive": "2026-12-15T09:05",
-     "carrier": "Ryanair",
-     "flight_no": "FR9575"
-    }
-   ],
-   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2026-12-15&originIata=POZ&destinationIata=LIS&isReturn=false",
-   "note": "",
-   "level": "",
-   "reasons": [],
-   "distance_km": 2502,
-   "kind": "ow"
-  },
-  {
-   "source": "ryanair",
    "origin": "POZ",
    "destination": "BHX",
    "price": 65.0,
-   "depart": "2026-12-22T10:20",
+   "depart": "2026-12-10T06:25",
    "return_date": null,
    "currency": "PLN",
    "dest_name": "Birmingham",
@@ -2419,13 +2252,13 @@
     {
      "origin": "POZ",
      "destination": "BHX",
-     "depart": "2026-12-22T10:20",
-     "arrive": "2026-12-22T11:45",
+     "depart": "2026-12-10T06:25",
+     "arrive": "2026-12-10T07:50",
      "carrier": "Ryanair",
      "flight_no": "FR5073"
     }
    ],
-   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2026-12-22&originIata=POZ&destinationIata=BHX&isReturn=false",
+   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2026-12-10&originIata=POZ&destinationIata=BHX&isReturn=false",
    "note": "",
    "level": "",
    "reasons": [],
@@ -2434,41 +2267,10 @@
   },
   {
    "source": "ryanair",
-   "origin": "GDN",
-   "destination": "MLA",
-   "price": 108.0,
-   "depart": "2026-12-14T21:35",
-   "return_date": null,
-   "currency": "PLN",
-   "dest_name": "Malta",
-   "dest_country": "Malta",
-   "stops": 0,
-   "airlines": [
-    "Ryanair"
-   ],
-   "legs": [
-    {
-     "origin": "GDN",
-     "destination": "MLA",
-     "depart": "2026-12-14T21:35",
-     "arrive": "2026-12-15T00:50",
-     "carrier": "Ryanair",
-     "flight_no": "FR5208"
-    }
-   ],
-   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2026-12-14&originIata=GDN&destinationIata=MLA&isReturn=false",
-   "note": "",
-   "level": "",
-   "reasons": [],
-   "distance_km": 2083,
-   "kind": "ow"
-  },
-  {
-   "source": "ryanair",
-   "origin": "POZ",
+   "origin": "KTW",
    "destination": "ALC",
-   "price": 108.0,
-   "depart": "2026-12-05T14:00",
+   "price": 106.95,
+   "depart": "2026-12-14T20:45",
    "return_date": null,
    "currency": "PLN",
    "dest_name": "Alicante",
@@ -2479,19 +2281,81 @@
    ],
    "legs": [
     {
-     "origin": "POZ",
+     "origin": "KTW",
      "destination": "ALC",
-     "depart": "2026-12-05T14:00",
-     "arrive": "2026-12-05T17:20",
+     "depart": "2026-12-14T20:45",
+     "arrive": "2026-12-15T00:05",
      "carrier": "Ryanair",
-     "flight_no": "FR2544"
+     "flight_no": "FR3596"
     }
    ],
-   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2026-12-05&originIata=POZ&destinationIata=ALC&isReturn=false",
+   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2026-12-14&originIata=KTW&destinationIata=ALC&isReturn=false",
    "note": "",
    "level": "",
    "reasons": [],
-   "distance_km": 2066,
+   "distance_km": 2056,
+   "kind": "ow"
+  },
+  {
+   "source": "ryanair",
+   "origin": "BZG",
+   "destination": "LTN",
+   "price": 65.0,
+   "depart": "2026-12-10T21:45",
+   "return_date": null,
+   "currency": "PLN",
+   "dest_name": "Londyn",
+   "dest_country": "Wielka Brytania",
+   "stops": 0,
+   "airlines": [
+    "Ryanair"
+   ],
+   "legs": [
+    {
+     "origin": "BZG",
+     "destination": "LTN",
+     "depart": "2026-12-10T21:45",
+     "arrive": "2026-12-10T23:00",
+     "carrier": "Ryanair",
+     "flight_no": "FR1641"
+    }
+   ],
+   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2026-12-10&originIata=BZG&destinationIata=LTN&isReturn=false",
+   "note": "",
+   "level": "",
+   "reasons": [],
+   "distance_km": 1246,
+   "kind": "ow"
+  },
+  {
+   "source": "ryanair",
+   "origin": "GDN",
+   "destination": "MAN",
+   "price": 71.11,
+   "depart": "2026-12-09T20:50",
+   "return_date": null,
+   "currency": "PLN",
+   "dest_name": "Manchester",
+   "dest_country": "Wielka Brytania",
+   "stops": 0,
+   "airlines": [
+    "Ryanair"
+   ],
+   "legs": [
+    {
+     "origin": "GDN",
+     "destination": "MAN",
+     "depart": "2026-12-09T20:50",
+     "arrive": "2026-12-09T22:25",
+     "carrier": "Ryanair",
+     "flight_no": "FR4095"
+    }
+   ],
+   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2026-12-09&originIata=GDN&destinationIata=MAN&isReturn=false",
+   "note": "",
+   "level": "",
+   "reasons": [],
+   "distance_km": 1360,
    "kind": "ow"
   },
   {
@@ -2499,7 +2363,7 @@
    "origin": "GDN",
    "destination": "STN",
    "price": 65.0,
-   "depart": "2026-12-18T19:10",
+   "depart": "2026-12-19T06:50",
    "return_date": null,
    "currency": "PLN",
    "dest_name": "Londyn",
@@ -2512,13 +2376,13 @@
     {
      "origin": "GDN",
      "destination": "STN",
-     "depart": "2026-12-18T19:10",
-     "arrive": "2026-12-18T20:30",
+     "depart": "2026-12-19T06:50",
+     "arrive": "2026-12-19T08:10",
      "carrier": "Ryanair",
-     "flight_no": "FR544"
+     "flight_no": "FR592"
     }
    ],
-   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2026-12-18&originIata=GDN&destinationIata=STN&isReturn=false",
+   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2026-12-19&originIata=GDN&destinationIata=STN&isReturn=false",
    "note": "",
    "level": "",
    "reasons": [],
@@ -2527,44 +2391,44 @@
   },
   {
    "source": "ryanair",
-   "origin": "RZE",
-   "destination": "STN",
-   "price": 80.2,
-   "depart": "2026-12-12T17:10",
+   "origin": "KRK",
+   "destination": "RAK",
+   "price": 161.43,
+   "depart": "2026-12-06T05:45",
    "return_date": null,
    "currency": "PLN",
-   "dest_name": "Londyn",
-   "dest_country": "Wielka Brytania",
+   "dest_name": "Marrakesz",
+   "dest_country": "Maroko",
    "stops": 0,
    "airlines": [
     "Ryanair"
    ],
    "legs": [
     {
-     "origin": "RZE",
-     "destination": "STN",
-     "depart": "2026-12-12T17:10",
-     "arrive": "2026-12-12T18:50",
+     "origin": "KRK",
+     "destination": "RAK",
+     "depart": "2026-12-06T05:45",
+     "arrive": "2026-12-06T09:20",
      "carrier": "Ryanair",
-     "flight_no": "FR2167"
+     "flight_no": "FR7102"
     }
    ],
-   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2026-12-12&originIata=RZE&destinationIata=STN&isReturn=false",
+   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2026-12-06&originIata=KRK&destinationIata=RAK&isReturn=false",
    "note": "",
    "level": "",
    "reasons": [],
-   "distance_km": 1531,
+   "distance_km": 3081,
    "kind": "ow"
   },
   {
    "source": "ryanair",
    "origin": "GDN",
-   "destination": "ALC",
-   "price": 120.32,
-   "depart": "2026-12-06T05:45",
+   "destination": "AGP",
+   "price": 138.16,
+   "depart": "2026-12-03T13:55",
    "return_date": null,
    "currency": "PLN",
-   "dest_name": "Alicante",
+   "dest_name": "Malaga",
    "dest_country": "Hiszpania",
    "stops": 0,
    "airlines": [
@@ -2573,18 +2437,18 @@
    "legs": [
     {
      "origin": "GDN",
-     "destination": "ALC",
-     "depart": "2026-12-06T05:45",
-     "arrive": "2026-12-06T09:25",
+     "destination": "AGP",
+     "depart": "2026-12-03T13:55",
+     "arrive": "2026-12-03T18:00",
      "carrier": "Ryanair",
-     "flight_no": "FR1425"
+     "flight_no": "FR6638"
     }
    ],
-   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2026-12-06&originIata=GDN&destinationIata=ALC&isReturn=false",
+   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2026-12-03&originIata=GDN&destinationIata=AGP&isReturn=false",
    "note": "",
    "level": "",
    "reasons": [],
-   "distance_km": 2294,
+   "distance_km": 2635,
    "kind": "ow"
   },
   {
@@ -2652,13 +2516,13 @@
   {
    "source": "ryanair",
    "origin": "WMI",
-   "destination": "CIA",
-   "price": 70.26,
-   "depart": "2026-12-22T08:50",
+   "destination": "TIA",
+   "price": 65.0,
+   "depart": "2026-12-17T17:45",
    "return_date": null,
    "currency": "PLN",
-   "dest_name": "Rzym",
-   "dest_country": "Włochy",
+   "dest_name": "Tirana",
+   "dest_country": "Albania",
    "stops": 0,
    "airlines": [
     "Ryanair"
@@ -2666,18 +2530,119 @@
    "legs": [
     {
      "origin": "WMI",
-     "destination": "CIA",
-     "depart": "2026-12-22T08:50",
-     "arrive": "2026-12-22T11:10",
+     "destination": "TIA",
+     "depart": "2026-12-17T17:45",
+     "arrive": "2026-12-17T19:55",
      "carrier": "Ryanair",
-     "flight_no": "FR7026"
+     "flight_no": "FR8414"
     }
    ],
-   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2026-12-22&originIata=WMI&destinationIata=CIA&isReturn=false",
+   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2026-12-17&originIata=WMI&destinationIata=TIA&isReturn=false",
    "note": "",
    "level": "",
    "reasons": [],
-   "distance_km": 1330,
+   "distance_km": 1229,
+   "kind": "ow"
+  },
+  {
+   "source": "ryanair",
+   "origin": "GDN",
+   "destination": "LPL",
+   "price": 74.0,
+   "depart": "2026-12-21T10:30",
+   "return_date": null,
+   "currency": "PLN",
+   "dest_name": "Liverpool",
+   "dest_country": "Wielka Brytania",
+   "stops": 0,
+   "airlines": [
+    "Ryanair"
+   ],
+   "legs": [
+    {
+     "origin": "GDN",
+     "destination": "LPL",
+     "depart": "2026-12-21T10:30",
+     "arrive": "2026-12-21T12:05",
+     "carrier": "Ryanair",
+     "flight_no": "FR968"
+    }
+   ],
+   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2026-12-21&originIata=GDN&destinationIata=LPL&isReturn=false",
+   "note": "",
+   "level": "",
+   "reasons": [],
+   "distance_km": 1397,
+   "kind": "ow"
+  },
+  {
+   "source": "ryanair",
+   "origin": "GDN",
+   "destination": "AGP",
+   "price": 281.09,
+   "depart": "2026-12-03T13:55",
+   "return_date": "2026-12-11T10:55",
+   "currency": "PLN",
+   "dest_name": "Malaga",
+   "dest_country": "Hiszpania",
+   "stops": 0,
+   "airlines": [
+    "Ryanair"
+   ],
+   "legs": [
+    {
+     "origin": "GDN",
+     "destination": "AGP",
+     "depart": "2026-12-03T13:55",
+     "arrive": "2026-12-03T18:00",
+     "carrier": "Ryanair",
+     "flight_no": "FR6638"
+    },
+    {
+     "origin": "AGP",
+     "destination": "GDN",
+     "depart": "2026-12-11T10:55",
+     "arrive": "2026-12-11T14:50",
+     "carrier": "Ryanair",
+     "flight_no": "FR6637"
+    }
+   ],
+   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2026-12-03&originIata=GDN&destinationIata=AGP&dateIn=2026-12-11&isReturn=true",
+   "note": "",
+   "level": "",
+   "reasons": [],
+   "distance_km": 2635,
+   "kind": "rt"
+  },
+  {
+   "source": "ryanair",
+   "origin": "WRO",
+   "destination": "GLA",
+   "price": 80.2,
+   "depart": "2026-12-18T07:00",
+   "return_date": null,
+   "currency": "PLN",
+   "dest_name": "Glasgow",
+   "dest_country": "Wielka Brytania",
+   "stops": 0,
+   "airlines": [
+    "Ryanair"
+   ],
+   "legs": [
+    {
+     "origin": "WRO",
+     "destination": "GLA",
+     "depart": "2026-12-18T07:00",
+     "arrive": "2026-12-18T08:45",
+     "carrier": "Ryanair",
+     "flight_no": "FR7673"
+    }
+   ],
+   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2026-12-18&originIata=WRO&destinationIata=GLA&isReturn=false",
+   "note": "",
+   "level": "",
+   "reasons": [],
+   "distance_km": 1499,
    "kind": "ow"
   },
   {
@@ -3059,45 +3024,6 @@
   {
    "source": "ryanair",
    "origin": "GDN",
-   "destination": "CTA",
-   "price": 151.49,
-   "depart": "2027-01-25T15:10",
-   "return_date": "2027-01-30T20:25",
-   "currency": "PLN",
-   "dest_name": "Katania",
-   "dest_country": "Włochy",
-   "stops": 0,
-   "airlines": [
-    "Ryanair"
-   ],
-   "legs": [
-    {
-     "origin": "GDN",
-     "destination": "CTA",
-     "depart": "2027-01-25T15:10",
-     "arrive": "2027-01-25T18:10",
-     "carrier": "Ryanair",
-     "flight_no": "FR1056"
-    },
-    {
-     "origin": "CTA",
-     "destination": "GDN",
-     "depart": "2027-01-30T20:25",
-     "arrive": "2027-01-30T23:25",
-     "carrier": "Ryanair",
-     "flight_no": "FR1055"
-    }
-   ],
-   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-01-25&originIata=GDN&destinationIata=CTA&dateIn=2027-01-30&isReturn=true",
-   "note": "",
-   "level": "",
-   "reasons": [],
-   "distance_km": 1898,
-   "kind": "rt"
-  },
-  {
-   "source": "ryanair",
-   "origin": "GDN",
    "destination": "PMO",
    "price": 74.0,
    "depart": "2027-01-25T14:30",
@@ -3256,6 +3182,45 @@
    "level": "",
    "reasons": [],
    "distance_km": 2631,
+   "kind": "rt"
+  },
+  {
+   "source": "ryanair",
+   "origin": "GDN",
+   "destination": "CTA",
+   "price": 155.95,
+   "depart": "2027-01-25T15:10",
+   "return_date": "2027-01-30T20:25",
+   "currency": "PLN",
+   "dest_name": "Katania",
+   "dest_country": "Włochy",
+   "stops": 0,
+   "airlines": [
+    "Ryanair"
+   ],
+   "legs": [
+    {
+     "origin": "GDN",
+     "destination": "CTA",
+     "depart": "2027-01-25T15:10",
+     "arrive": "2027-01-25T18:10",
+     "carrier": "Ryanair",
+     "flight_no": "FR1056"
+    },
+    {
+     "origin": "CTA",
+     "destination": "GDN",
+     "depart": "2027-01-30T20:25",
+     "arrive": "2027-01-30T23:25",
+     "carrier": "Ryanair",
+     "flight_no": "FR1055"
+    }
+   ],
+   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-01-25&originIata=GDN&destinationIata=CTA&dateIn=2027-01-30&isReturn=true",
+   "note": "",
+   "level": "",
+   "reasons": [],
+   "distance_km": 1898,
    "kind": "rt"
   },
   {
@@ -3571,37 +3536,6 @@
   },
   {
    "source": "ryanair",
-   "origin": "WAW",
-   "destination": "PFO",
-   "price": 98.03,
-   "depart": "2027-01-10T18:30",
-   "return_date": null,
-   "currency": "PLN",
-   "dest_name": "Pafos",
-   "dest_country": "Cypr",
-   "stops": 0,
-   "airlines": [
-    "Ryanair"
-   ],
-   "legs": [
-    {
-     "origin": "WAW",
-     "destination": "PFO",
-     "depart": "2027-01-10T18:30",
-     "arrive": "2027-01-10T22:45",
-     "carrier": "Ryanair",
-     "flight_no": "FR5881"
-    }
-   ],
-   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-01-10&originIata=WAW&destinationIata=PFO&isReturn=false",
-   "note": "",
-   "level": "",
-   "reasons": [],
-   "distance_km": 2145,
-   "kind": "ow"
-  },
-  {
-   "source": "ryanair",
    "origin": "WMI",
    "destination": "BRS",
    "price": 74.0,
@@ -3696,45 +3630,6 @@
   {
    "source": "ryanair",
    "origin": "GDN",
-   "destination": "AGP",
-   "price": 246.16,
-   "depart": "2027-01-24T11:50",
-   "return_date": "2027-01-31T07:30",
-   "currency": "PLN",
-   "dest_name": "Malaga",
-   "dest_country": "Hiszpania",
-   "stops": 0,
-   "airlines": [
-    "Ryanair"
-   ],
-   "legs": [
-    {
-     "origin": "GDN",
-     "destination": "AGP",
-     "depart": "2027-01-24T11:50",
-     "arrive": "2027-01-24T15:55",
-     "carrier": "Ryanair",
-     "flight_no": "FR6638"
-    },
-    {
-     "origin": "AGP",
-     "destination": "GDN",
-     "depart": "2027-01-31T07:30",
-     "arrive": "2027-01-31T11:25",
-     "carrier": "Ryanair",
-     "flight_no": "FR6637"
-    }
-   ],
-   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-01-24&originIata=GDN&destinationIata=AGP&dateIn=2027-01-31&isReturn=true",
-   "note": "",
-   "level": "",
-   "reasons": [],
-   "distance_km": 2635,
-   "kind": "rt"
-  },
-  {
-   "source": "ryanair",
-   "origin": "GDN",
    "destination": "ALC",
    "price": 108.0,
    "depart": "2027-01-15T20:25",
@@ -3799,7 +3694,7 @@
    "origin": "BZG",
    "destination": "BRS",
    "price": 66.83,
-   "depart": "2027-01-13T16:35",
+   "depart": "2027-01-16T21:00",
    "return_date": null,
    "currency": "PLN",
    "dest_name": "Bristol",
@@ -3812,13 +3707,13 @@
     {
      "origin": "BZG",
      "destination": "BRS",
-     "depart": "2027-01-13T16:35",
-     "arrive": "2027-01-13T18:00",
+     "depart": "2027-01-16T21:00",
+     "arrive": "2027-01-16T22:25",
      "carrier": "Ryanair",
      "flight_no": "FR9504"
     }
    ],
-   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-01-13&originIata=BZG&destinationIata=BRS&isReturn=false",
+   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-01-16&originIata=BZG&destinationIata=BRS&isReturn=false",
    "note": "",
    "level": "",
    "reasons": [],
@@ -3863,37 +3758,6 @@
    "reasons": [],
    "distance_km": 1698,
    "kind": "rt"
-  },
-  {
-   "source": "ryanair",
-   "origin": "WMI",
-   "destination": "MAD",
-   "price": 106.95,
-   "depart": "2027-01-15T16:25",
-   "return_date": null,
-   "currency": "PLN",
-   "dest_name": "Madryt",
-   "dest_country": "Hiszpania",
-   "stops": 0,
-   "airlines": [
-    "Ryanair"
-   ],
-   "legs": [
-    {
-     "origin": "WMI",
-     "destination": "MAD",
-     "depart": "2027-01-15T16:25",
-     "arrive": "2027-01-15T20:10",
-     "carrier": "Ryanair",
-     "flight_no": "FR1063"
-    }
-   ],
-   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-01-15&originIata=WMI&destinationIata=MAD&isReturn=false",
-   "note": "",
-   "level": "",
-   "reasons": [],
-   "distance_km": 2264,
-   "kind": "ow"
   },
   {
    "source": "ryanair",
@@ -3993,7 +3857,7 @@
    "origin": "SZY",
    "destination": "STN",
    "price": 66.83,
-   "depart": "2027-01-15T10:55",
+   "depart": "2027-01-31T15:30",
    "return_date": null,
    "currency": "PLN",
    "dest_name": "Londyn",
@@ -4006,13 +3870,13 @@
     {
      "origin": "SZY",
      "destination": "STN",
-     "depart": "2027-01-15T10:55",
-     "arrive": "2027-01-15T12:25",
+     "depart": "2027-01-31T15:30",
+     "arrive": "2027-01-31T17:00",
      "carrier": "Ryanair",
      "flight_no": "FR229"
     }
    ],
-   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-01-15&originIata=SZY&destinationIata=STN&isReturn=false",
+   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-01-31&originIata=SZY&destinationIata=STN&isReturn=false",
    "note": "",
    "level": "",
    "reasons": [],
@@ -4021,33 +3885,33 @@
   },
   {
    "source": "ryanair",
-   "origin": "WRO",
-   "destination": "AGA",
-   "price": 151.53,
-   "depart": "2027-01-05T06:55",
+   "origin": "WAW",
+   "destination": "PFO",
+   "price": 102.49,
+   "depart": "2027-01-10T18:30",
    "return_date": null,
    "currency": "PLN",
-   "dest_name": "Agadir",
-   "dest_country": "Maroko",
+   "dest_name": "Pafos",
+   "dest_country": "Cypr",
    "stops": 0,
    "airlines": [
     "Ryanair"
    ],
    "legs": [
     {
-     "origin": "WRO",
-     "destination": "AGA",
-     "depart": "2027-01-05T06:55",
-     "arrive": "2027-01-05T10:40",
+     "origin": "WAW",
+     "destination": "PFO",
+     "depart": "2027-01-10T18:30",
+     "arrive": "2027-01-10T22:45",
      "carrier": "Ryanair",
-     "flight_no": "FR8177"
+     "flight_no": "FR5881"
     }
    ],
-   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-01-05&originIata=WRO&destinationIata=AGA&isReturn=false",
+   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-01-10&originIata=WAW&destinationIata=PFO&isReturn=false",
    "note": "",
    "level": "",
    "reasons": [],
-   "distance_km": 3168,
+   "distance_km": 2145,
    "kind": "ow"
   },
   {
@@ -4083,37 +3947,6 @@
   },
   {
    "source": "ryanair",
-   "origin": "KRK",
-   "destination": "NCL",
-   "price": 74.0,
-   "depart": "2027-01-29T21:55",
-   "return_date": null,
-   "currency": "PLN",
-   "dest_name": "Newcastle",
-   "dest_country": "Wielka Brytania",
-   "stops": 0,
-   "airlines": [
-    "Ryanair"
-   ],
-   "legs": [
-    {
-     "origin": "KRK",
-     "destination": "NCL",
-     "depart": "2027-01-29T21:55",
-     "arrive": "2027-01-29T23:35",
-     "carrier": "Ryanair",
-     "flight_no": "FR451"
-    }
-   ],
-   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-01-29&originIata=KRK&destinationIata=NCL&isReturn=false",
-   "note": "",
-   "level": "",
-   "reasons": [],
-   "distance_km": 1545,
-   "kind": "ow"
-  },
-  {
-   "source": "ryanair",
    "origin": "SZZ",
    "destination": "DUB",
    "price": 66.83,
@@ -4145,45 +3978,6 @@
   },
   {
    "source": "ryanair",
-   "origin": "WAW",
-   "destination": "PFO",
-   "price": 206.03,
-   "depart": "2027-01-10T18:30",
-   "return_date": "2027-01-15T06:20",
-   "currency": "PLN",
-   "dest_name": "Pafos",
-   "dest_country": "Cypr",
-   "stops": 0,
-   "airlines": [
-    "Ryanair"
-   ],
-   "legs": [
-    {
-     "origin": "WAW",
-     "destination": "PFO",
-     "depart": "2027-01-10T18:30",
-     "arrive": "2027-01-10T22:45",
-     "carrier": "Ryanair",
-     "flight_no": "FR5881"
-    },
-    {
-     "origin": "PFO",
-     "destination": "WAW",
-     "depart": "2027-01-15T06:20",
-     "arrive": "2027-01-15T08:45",
-     "carrier": "Ryanair",
-     "flight_no": "FR5880"
-    }
-   ],
-   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-01-10&originIata=WAW&destinationIata=PFO&dateIn=2027-01-15&isReturn=true",
-   "note": "",
-   "level": "",
-   "reasons": [],
-   "distance_km": 2145,
-   "kind": "rt"
-  },
-  {
-   "source": "ryanair",
    "origin": "WMI",
    "destination": "STN",
    "price": 66.83,
@@ -4212,6 +4006,45 @@
    "reasons": [],
    "distance_km": 1389,
    "kind": "ow"
+  },
+  {
+   "source": "ryanair",
+   "origin": "RZE",
+   "destination": "BRS",
+   "price": 167.94,
+   "depart": "2027-01-29T13:30",
+   "return_date": "2027-01-31T06:00",
+   "currency": "PLN",
+   "dest_name": "Bristol",
+   "dest_country": "Wielka Brytania",
+   "stops": 0,
+   "airlines": [
+    "Ryanair"
+   ],
+   "legs": [
+    {
+     "origin": "RZE",
+     "destination": "BRS",
+     "depart": "2027-01-29T13:30",
+     "arrive": "2027-01-29T15:20",
+     "carrier": "Ryanair",
+     "flight_no": "FR8225"
+    },
+    {
+     "origin": "BRS",
+     "destination": "RZE",
+     "depart": "2027-01-31T06:00",
+     "arrive": "2027-01-31T09:40",
+     "carrier": "Ryanair",
+     "flight_no": "FR8224"
+    }
+   ],
+   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-01-29&originIata=RZE&destinationIata=BRS&dateIn=2027-01-31&isReturn=true",
+   "note": "",
+   "level": "",
+   "reasons": [],
+   "distance_km": 1738,
+   "kind": "rt"
   },
   {
    "source": "ryanair",
@@ -4285,6 +4118,45 @@
   },
   {
    "source": "ryanair",
+   "origin": "WAW",
+   "destination": "PFO",
+   "price": 210.49,
+   "depart": "2027-01-10T18:30",
+   "return_date": "2027-01-15T06:20",
+   "currency": "PLN",
+   "dest_name": "Pafos",
+   "dest_country": "Cypr",
+   "stops": 0,
+   "airlines": [
+    "Ryanair"
+   ],
+   "legs": [
+    {
+     "origin": "WAW",
+     "destination": "PFO",
+     "depart": "2027-01-10T18:30",
+     "arrive": "2027-01-10T22:45",
+     "carrier": "Ryanair",
+     "flight_no": "FR5881"
+    },
+    {
+     "origin": "PFO",
+     "destination": "WAW",
+     "depart": "2027-01-15T06:20",
+     "arrive": "2027-01-15T08:45",
+     "carrier": "Ryanair",
+     "flight_no": "FR5880"
+    }
+   ],
+   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-01-10&originIata=WAW&destinationIata=PFO&dateIn=2027-01-15&isReturn=true",
+   "note": "",
+   "level": "",
+   "reasons": [],
+   "distance_km": 2145,
+   "kind": "rt"
+  },
+  {
+   "source": "ryanair",
    "origin": "KRK",
    "destination": "FAO",
    "price": 130.0,
@@ -4312,6 +4184,68 @@
    "level": "",
    "reasons": [],
    "distance_km": 2643,
+   "kind": "ow"
+  },
+  {
+   "source": "ryanair",
+   "origin": "WMI",
+   "destination": "MAD",
+   "price": 111.41,
+   "depart": "2027-01-15T16:25",
+   "return_date": null,
+   "currency": "PLN",
+   "dest_name": "Madryt",
+   "dest_country": "Hiszpania",
+   "stops": 0,
+   "airlines": [
+    "Ryanair"
+   ],
+   "legs": [
+    {
+     "origin": "WMI",
+     "destination": "MAD",
+     "depart": "2027-01-15T16:25",
+     "arrive": "2027-01-15T20:10",
+     "carrier": "Ryanair",
+     "flight_no": "FR1063"
+    }
+   ],
+   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-01-15&originIata=WMI&destinationIata=MAD&isReturn=false",
+   "note": "",
+   "level": "",
+   "reasons": [],
+   "distance_km": 2264,
+   "kind": "ow"
+  },
+  {
+   "source": "ryanair",
+   "origin": "WRO",
+   "destination": "AGA",
+   "price": 155.99,
+   "depart": "2027-01-05T06:55",
+   "return_date": null,
+   "currency": "PLN",
+   "dest_name": "Agadir",
+   "dest_country": "Maroko",
+   "stops": 0,
+   "airlines": [
+    "Ryanair"
+   ],
+   "legs": [
+    {
+     "origin": "WRO",
+     "destination": "AGA",
+     "depart": "2027-01-05T06:55",
+     "arrive": "2027-01-05T10:40",
+     "carrier": "Ryanair",
+     "flight_no": "FR8177"
+    }
+   ],
+   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-01-05&originIata=WRO&destinationIata=AGA&isReturn=false",
+   "note": "",
+   "level": "",
+   "reasons": [],
+   "distance_km": 3168,
    "kind": "ow"
   },
   {
@@ -4378,37 +4312,6 @@
   },
   {
    "source": "ryanair",
-   "origin": "WMI",
-   "destination": "MAN",
-   "price": 76.27,
-   "depart": "2027-01-24T08:15",
-   "return_date": null,
-   "currency": "PLN",
-   "dest_name": "Manchester",
-   "dest_country": "Wielka Brytania",
-   "stops": 0,
-   "airlines": [
-    "Ryanair"
-   ],
-   "legs": [
-    {
-     "origin": "WMI",
-     "destination": "MAN",
-     "depart": "2027-01-24T08:15",
-     "arrive": "2027-01-24T09:50",
-     "carrier": "Ryanair",
-     "flight_no": "FR1591"
-    }
-   ],
-   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-01-24&originIata=WMI&destinationIata=MAN&isReturn=false",
-   "note": "",
-   "level": "",
-   "reasons": [],
-   "distance_km": 1534,
-   "kind": "ow"
-  },
-  {
-   "source": "ryanair",
    "origin": "POZ",
    "destination": "BRS",
    "price": 66.83,
@@ -4440,33 +4343,33 @@
   },
   {
    "source": "ryanair",
-   "origin": "WRO",
-   "destination": "MAD",
-   "price": 98.57,
-   "depart": "2027-01-13T17:55",
+   "origin": "KRK",
+   "destination": "NCL",
+   "price": 77.66,
+   "depart": "2027-01-29T21:55",
    "return_date": null,
    "currency": "PLN",
-   "dest_name": "Madryt",
-   "dest_country": "Hiszpania",
+   "dest_name": "Newcastle",
+   "dest_country": "Wielka Brytania",
    "stops": 0,
    "airlines": [
     "Ryanair"
    ],
    "legs": [
     {
-     "origin": "WRO",
-     "destination": "MAD",
-     "depart": "2027-01-13T17:55",
-     "arrive": "2027-01-13T21:20",
+     "origin": "KRK",
+     "destination": "NCL",
+     "depart": "2027-01-29T21:55",
+     "arrive": "2027-01-29T23:35",
      "carrier": "Ryanair",
-     "flight_no": "FR998"
+     "flight_no": "FR451"
     }
    ],
-   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-01-13&originIata=WRO&destinationIata=MAD&isReturn=false",
+   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-01-29&originIata=KRK&destinationIata=NCL&isReturn=false",
    "note": "",
    "level": "",
    "reasons": [],
-   "distance_km": 1965,
+   "distance_km": 1545,
    "kind": "ow"
   },
   {
@@ -4474,7 +4377,7 @@
    "origin": "BZG",
    "destination": "BHX",
    "price": 66.83,
-   "depart": "2027-01-24T10:25",
+   "depart": "2027-01-25T09:40",
    "return_date": null,
    "currency": "PLN",
    "dest_name": "Birmingham",
@@ -4487,13 +4390,13 @@
     {
      "origin": "BZG",
      "destination": "BHX",
-     "depart": "2027-01-24T10:25",
-     "arrive": "2027-01-24T11:50",
+     "depart": "2027-01-25T09:40",
+     "arrive": "2027-01-25T11:05",
      "carrier": "Ryanair",
      "flight_no": "FR1213"
     }
    ],
-   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-01-24&originIata=BZG&destinationIata=BHX&isReturn=false",
+   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-01-25&originIata=BZG&destinationIata=BHX&isReturn=false",
    "note": "",
    "level": "",
    "reasons": [],
@@ -4505,7 +4408,7 @@
    "origin": "POZ",
    "destination": "LPL",
    "price": 66.83,
-   "depart": "2027-01-14T16:50",
+   "depart": "2027-01-21T16:50",
    "return_date": null,
    "currency": "PLN",
    "dest_name": "Liverpool",
@@ -4518,13 +4421,13 @@
     {
      "origin": "POZ",
      "destination": "LPL",
-     "depart": "2027-01-14T16:50",
-     "arrive": "2027-01-14T18:15",
+     "depart": "2027-01-21T16:50",
+     "arrive": "2027-01-21T18:15",
      "carrier": "Ryanair",
      "flight_no": "FR7425"
     }
    ],
-   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-01-14&originIata=POZ&destinationIata=LPL&isReturn=false",
+   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-01-21&originIata=POZ&destinationIata=LPL&isReturn=false",
    "note": "",
    "level": "",
    "reasons": [],
@@ -4603,45 +4506,6 @@
   },
   {
    "source": "ryanair",
-   "origin": "KRK",
-   "destination": "ALC",
-   "price": 213.9,
-   "depart": "2027-01-12T16:50",
-   "return_date": "2027-01-17T06:05",
-   "currency": "PLN",
-   "dest_name": "Alicante",
-   "dest_country": "Hiszpania",
-   "stops": 0,
-   "airlines": [
-    "Ryanair"
-   ],
-   "legs": [
-    {
-     "origin": "KRK",
-     "destination": "ALC",
-     "depart": "2027-01-12T16:50",
-     "arrive": "2027-01-12T20:10",
-     "carrier": "Ryanair",
-     "flight_no": "FR6355"
-    },
-    {
-     "origin": "ALC",
-     "destination": "KRK",
-     "depart": "2027-01-17T06:05",
-     "arrive": "2027-01-17T09:15",
-     "carrier": "Ryanair",
-     "flight_no": "FR6356"
-    }
-   ],
-   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-01-12&originIata=KRK&destinationIata=ALC&dateIn=2027-01-17&isReturn=true",
-   "note": "",
-   "level": "",
-   "reasons": [],
-   "distance_km": 2074,
-   "kind": "rt"
-  },
-  {
-   "source": "ryanair",
    "origin": "KTW",
    "destination": "ALC",
    "price": 106.15,
@@ -4670,76 +4534,6 @@
    "reasons": [],
    "distance_km": 2056,
    "kind": "ow"
-  },
-  {
-   "source": "ryanair",
-   "origin": "POZ",
-   "destination": "AGP",
-   "price": 124.78,
-   "depart": "2027-01-10T15:40",
-   "return_date": null,
-   "currency": "PLN",
-   "dest_name": "Malaga",
-   "dest_country": "Hiszpania",
-   "stops": 0,
-   "airlines": [
-    "Ryanair"
-   ],
-   "legs": [
-    {
-     "origin": "POZ",
-     "destination": "AGP",
-     "depart": "2027-01-10T15:40",
-     "arrive": "2027-01-10T19:30",
-     "carrier": "Ryanair",
-     "flight_no": "FR6215"
-    }
-   ],
-   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-01-10&originIata=POZ&destinationIata=AGP&isReturn=false",
-   "note": "",
-   "level": "",
-   "reasons": [],
-   "distance_km": 2415,
-   "kind": "ow"
-  },
-  {
-   "source": "ryanair",
-   "origin": "BZG",
-   "destination": "BRS",
-   "price": 146.94,
-   "depart": "2027-01-13T16:35",
-   "return_date": "2027-01-16T17:15",
-   "currency": "PLN",
-   "dest_name": "Bristol",
-   "dest_country": "Wielka Brytania",
-   "stops": 0,
-   "airlines": [
-    "Ryanair"
-   ],
-   "legs": [
-    {
-     "origin": "BZG",
-     "destination": "BRS",
-     "depart": "2027-01-13T16:35",
-     "arrive": "2027-01-13T18:00",
-     "carrier": "Ryanair",
-     "flight_no": "FR9504"
-    },
-    {
-     "origin": "BRS",
-     "destination": "BZG",
-     "depart": "2027-01-16T17:15",
-     "arrive": "2027-01-16T20:35",
-     "carrier": "Ryanair",
-     "flight_no": "FR9503"
-    }
-   ],
-   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-01-13&originIata=BZG&destinationIata=BRS&dateIn=2027-01-16&isReturn=true",
-   "note": "",
-   "level": "",
-   "reasons": [],
-   "distance_km": 1416,
-   "kind": "rt"
   },
   {
    "source": "ryanair",
@@ -4782,64 +4576,33 @@
   },
   {
    "source": "ryanair",
-   "origin": "LUZ",
-   "destination": "DUB",
-   "price": 102.49,
-   "depart": "2027-01-28T18:20",
+   "origin": "WRO",
+   "destination": "MAD",
+   "price": 102.13,
+   "depart": "2027-01-13T17:55",
    "return_date": null,
    "currency": "PLN",
-   "dest_name": "Dublin",
-   "dest_country": "Irlandia",
+   "dest_name": "Madryt",
+   "dest_country": "Hiszpania",
    "stops": 0,
    "airlines": [
     "Ryanair"
    ],
    "legs": [
     {
-     "origin": "LUZ",
-     "destination": "DUB",
-     "depart": "2027-01-28T18:20",
-     "arrive": "2027-01-28T20:35",
+     "origin": "WRO",
+     "destination": "MAD",
+     "depart": "2027-01-13T17:55",
+     "arrive": "2027-01-13T21:20",
      "carrier": "Ryanair",
-     "flight_no": "FR5218"
+     "flight_no": "FR998"
     }
    ],
-   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-01-28&originIata=LUZ&destinationIata=DUB&isReturn=false",
+   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-01-13&originIata=WRO&destinationIata=MAD&isReturn=false",
    "note": "",
    "level": "",
    "reasons": [],
-   "distance_km": 1969,
-   "kind": "ow"
-  },
-  {
-   "source": "ryanair",
-   "origin": "GDN",
-   "destination": "BRS",
-   "price": 75.74,
-   "depart": "2027-01-16T10:10",
-   "return_date": null,
-   "currency": "PLN",
-   "dest_name": "Bristol",
-   "dest_country": "Wielka Brytania",
-   "stops": 0,
-   "airlines": [
-    "Ryanair"
-   ],
-   "legs": [
-    {
-     "origin": "GDN",
-     "destination": "BRS",
-     "depart": "2027-01-16T10:10",
-     "arrive": "2027-01-16T11:45",
-     "carrier": "Ryanair",
-     "flight_no": "FR8255"
-    }
-   ],
-   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-01-16&originIata=GDN&destinationIata=BRS&isReturn=false",
-   "note": "",
-   "level": "",
-   "reasons": [],
-   "distance_km": 1453,
+   "distance_km": 1965,
    "kind": "ow"
   },
   {
@@ -4847,7 +4610,7 @@
    "origin": "POZ",
    "destination": "MAN",
    "price": 66.83,
-   "depart": "2027-01-22T21:15",
+   "depart": "2027-01-15T21:15",
    "return_date": null,
    "currency": "PLN",
    "dest_name": "Manchester",
@@ -4860,13 +4623,13 @@
     {
      "origin": "POZ",
      "destination": "MAN",
-     "depart": "2027-01-22T21:15",
-     "arrive": "2027-01-22T22:40",
+     "depart": "2027-01-15T21:15",
+     "arrive": "2027-01-15T22:40",
      "carrier": "Ryanair",
      "flight_no": "FR7547"
     }
    ],
-   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-01-22&originIata=POZ&destinationIata=MAN&isReturn=false",
+   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-01-15&originIata=POZ&destinationIata=MAN&isReturn=false",
    "note": "",
    "level": "",
    "reasons": [],
@@ -4976,6 +4739,45 @@
   },
   {
    "source": "ryanair",
+   "origin": "KRK",
+   "destination": "ALC",
+   "price": 218.36,
+   "depart": "2027-01-12T16:50",
+   "return_date": "2027-01-17T06:05",
+   "currency": "PLN",
+   "dest_name": "Alicante",
+   "dest_country": "Hiszpania",
+   "stops": 0,
+   "airlines": [
+    "Ryanair"
+   ],
+   "legs": [
+    {
+     "origin": "KRK",
+     "destination": "ALC",
+     "depart": "2027-01-12T16:50",
+     "arrive": "2027-01-12T20:10",
+     "carrier": "Ryanair",
+     "flight_no": "FR6355"
+    },
+    {
+     "origin": "ALC",
+     "destination": "KRK",
+     "depart": "2027-01-17T06:05",
+     "arrive": "2027-01-17T09:15",
+     "carrier": "Ryanair",
+     "flight_no": "FR6356"
+    }
+   ],
+   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-01-12&originIata=KRK&destinationIata=ALC&dateIn=2027-01-17&isReturn=true",
+   "note": "",
+   "level": "",
+   "reasons": [],
+   "distance_km": 2074,
+   "kind": "rt"
+  },
+  {
+   "source": "ryanair",
    "origin": "POZ",
    "destination": "OPO",
    "price": 120.32,
@@ -5035,6 +4837,45 @@
    "reasons": [],
    "distance_km": 2153,
    "kind": "ow"
+  },
+  {
+   "source": "ryanair",
+   "origin": "GDN",
+   "destination": "AGP",
+   "price": 277.85,
+   "depart": "2027-01-24T11:50",
+   "return_date": "2027-01-31T07:30",
+   "currency": "PLN",
+   "dest_name": "Malaga",
+   "dest_country": "Hiszpania",
+   "stops": 0,
+   "airlines": [
+    "Ryanair"
+   ],
+   "legs": [
+    {
+     "origin": "GDN",
+     "destination": "AGP",
+     "depart": "2027-01-24T11:50",
+     "arrive": "2027-01-24T15:55",
+     "carrier": "Ryanair",
+     "flight_no": "FR6638"
+    },
+    {
+     "origin": "AGP",
+     "destination": "GDN",
+     "depart": "2027-01-31T07:30",
+     "arrive": "2027-01-31T11:25",
+     "carrier": "Ryanair",
+     "flight_no": "FR6637"
+    }
+   ],
+   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-01-24&originIata=GDN&destinationIata=AGP&dateIn=2027-01-31&isReturn=true",
+   "note": "",
+   "level": "",
+   "reasons": [],
+   "distance_km": 2635,
+   "kind": "rt"
   },
   {
    "source": "ryanair",
@@ -5108,45 +4949,6 @@
   },
   {
    "source": "ryanair",
-   "origin": "LCJ",
-   "destination": "BHX",
-   "price": 152.28,
-   "depart": "2027-01-15T10:25",
-   "return_date": "2027-01-17T15:45",
-   "currency": "PLN",
-   "dest_name": "Birmingham",
-   "dest_country": "Wielka Brytania",
-   "stops": 0,
-   "airlines": [
-    "Ryanair"
-   ],
-   "legs": [
-    {
-     "origin": "LCJ",
-     "destination": "BHX",
-     "depart": "2027-01-15T10:25",
-     "arrive": "2027-01-15T11:55",
-     "carrier": "Ryanair",
-     "flight_no": "FR9847"
-    },
-    {
-     "origin": "BHX",
-     "destination": "LCJ",
-     "depart": "2027-01-17T15:45",
-     "arrive": "2027-01-17T19:05",
-     "carrier": "Ryanair",
-     "flight_no": "FR9846"
-    }
-   ],
-   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-01-15&originIata=LCJ&destinationIata=BHX&dateIn=2027-01-17&isReturn=true",
-   "note": "",
-   "level": "",
-   "reasons": [],
-   "distance_km": 1441,
-   "kind": "rt"
-  },
-  {
-   "source": "ryanair",
    "origin": "POZ",
    "destination": "MLA",
    "price": 98.03,
@@ -5181,7 +4983,7 @@
    "origin": "GDN",
    "destination": "LPL",
    "price": 74.0,
-   "depart": "2027-01-22T09:55",
+   "depart": "2027-01-18T10:30",
    "return_date": null,
    "currency": "PLN",
    "dest_name": "Liverpool",
@@ -5194,13 +4996,13 @@
     {
      "origin": "GDN",
      "destination": "LPL",
-     "depart": "2027-01-22T09:55",
-     "arrive": "2027-01-22T11:30",
+     "depart": "2027-01-18T10:30",
+     "arrive": "2027-01-18T12:05",
      "carrier": "Ryanair",
      "flight_no": "FR968"
     }
    ],
-   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-01-22&originIata=GDN&destinationIata=LPL&isReturn=false",
+   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-01-18&originIata=GDN&destinationIata=LPL&isReturn=false",
    "note": "",
    "level": "",
    "reasons": [],
@@ -5302,6 +5104,169 @@
   },
   {
    "source": "ryanair",
+   "origin": "KRK",
+   "destination": "BRS",
+   "price": 84.66,
+   "depart": "2027-01-30T05:45",
+   "return_date": null,
+   "currency": "PLN",
+   "dest_name": "Bristol",
+   "dest_country": "Wielka Brytania",
+   "stops": 0,
+   "airlines": [
+    "Ryanair"
+   ],
+   "legs": [
+    {
+     "origin": "KRK",
+     "destination": "BRS",
+     "depart": "2027-01-30T05:45",
+     "arrive": "2027-01-30T07:25",
+     "carrier": "Ryanair",
+     "flight_no": "FR5518"
+    }
+   ],
+   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-01-30&originIata=KRK&destinationIata=BRS&isReturn=false",
+   "note": "",
+   "level": "",
+   "reasons": [],
+   "distance_km": 1584,
+   "kind": "ow"
+  },
+  {
+   "source": "ryanair",
+   "origin": "BZG",
+   "destination": "LTN",
+   "price": 66.83,
+   "depart": "2027-01-14T21:45",
+   "return_date": null,
+   "currency": "PLN",
+   "dest_name": "Londyn",
+   "dest_country": "Wielka Brytania",
+   "stops": 0,
+   "airlines": [
+    "Ryanair"
+   ],
+   "legs": [
+    {
+     "origin": "BZG",
+     "destination": "LTN",
+     "depart": "2027-01-14T21:45",
+     "arrive": "2027-01-14T23:00",
+     "carrier": "Ryanair",
+     "flight_no": "FR1641"
+    }
+   ],
+   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-01-14&originIata=BZG&destinationIata=LTN&isReturn=false",
+   "note": "",
+   "level": "",
+   "reasons": [],
+   "distance_km": 1246,
+   "kind": "ow"
+  },
+  {
+   "source": "ryanair",
+   "origin": "POZ",
+   "destination": "TIA",
+   "price": 66.83,
+   "depart": "2027-01-16T13:50",
+   "return_date": null,
+   "currency": "PLN",
+   "dest_name": "Tirana",
+   "dest_country": "Albania",
+   "stops": 0,
+   "airlines": [
+    "Ryanair"
+   ],
+   "legs": [
+    {
+     "origin": "POZ",
+     "destination": "TIA",
+     "depart": "2027-01-16T13:50",
+     "arrive": "2027-01-16T16:00",
+     "carrier": "Ryanair",
+     "flight_no": "FR6343"
+    }
+   ],
+   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-01-16&originIata=POZ&destinationIata=TIA&isReturn=false",
+   "note": "",
+   "level": "",
+   "reasons": [],
+   "distance_km": 1243,
+   "kind": "ow"
+  },
+  {
+   "source": "ryanair",
+   "origin": "BZG",
+   "destination": "BRS",
+   "price": 152.28,
+   "depart": "2027-01-13T16:35",
+   "return_date": "2027-01-16T17:15",
+   "currency": "PLN",
+   "dest_name": "Bristol",
+   "dest_country": "Wielka Brytania",
+   "stops": 0,
+   "airlines": [
+    "Ryanair"
+   ],
+   "legs": [
+    {
+     "origin": "BZG",
+     "destination": "BRS",
+     "depart": "2027-01-13T16:35",
+     "arrive": "2027-01-13T18:00",
+     "carrier": "Ryanair",
+     "flight_no": "FR9504"
+    },
+    {
+     "origin": "BRS",
+     "destination": "BZG",
+     "depart": "2027-01-16T17:15",
+     "arrive": "2027-01-16T20:35",
+     "carrier": "Ryanair",
+     "flight_no": "FR9503"
+    }
+   ],
+   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-01-13&originIata=BZG&destinationIata=BRS&dateIn=2027-01-16&isReturn=true",
+   "note": "",
+   "level": "",
+   "reasons": [],
+   "distance_km": 1416,
+   "kind": "rt"
+  },
+  {
+   "source": "ryanair",
+   "origin": "WMI",
+   "destination": "BHX",
+   "price": 81.4,
+   "depart": "2027-01-18T10:20",
+   "return_date": null,
+   "currency": "PLN",
+   "dest_name": "Birmingham",
+   "dest_country": "Wielka Brytania",
+   "stops": 0,
+   "airlines": [
+    "Ryanair"
+   ],
+   "legs": [
+    {
+     "origin": "WMI",
+     "destination": "BHX",
+     "depart": "2027-01-18T10:20",
+     "arrive": "2027-01-18T12:00",
+     "carrier": "Ryanair",
+     "flight_no": "FR8084"
+    }
+   ],
+   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-01-18&originIata=WMI&destinationIata=BHX&isReturn=false",
+   "note": "",
+   "level": "",
+   "reasons": [],
+   "distance_km": 1511,
+   "kind": "ow"
+  },
+  {
+   "source": "ryanair",
    "origin": "POZ",
    "destination": "AGP",
    "price": 75.74,
@@ -5391,37 +5356,6 @@
    "level": "",
    "reasons": [],
    "distance_km": 2183,
-   "kind": "ow"
-  },
-  {
-   "source": "ryanair",
-   "origin": "KTW",
-   "destination": "ALC",
-   "price": 80.2,
-   "depart": "2027-02-28T17:45",
-   "return_date": null,
-   "currency": "PLN",
-   "dest_name": "Alicante",
-   "dest_country": "Hiszpania",
-   "stops": 0,
-   "airlines": [
-    "Ryanair"
-   ],
-   "legs": [
-    {
-     "origin": "KTW",
-     "destination": "ALC",
-     "depart": "2027-02-28T17:45",
-     "arrive": "2027-02-28T21:05",
-     "carrier": "Ryanair",
-     "flight_no": "FR3596"
-    }
-   ],
-   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-02-28&originIata=KTW&destinationIata=ALC&isReturn=false",
-   "note": "",
-   "level": "",
-   "reasons": [],
-   "distance_km": 2056,
    "kind": "ow"
   },
   {
@@ -5643,6 +5577,37 @@
   },
   {
    "source": "ryanair",
+   "origin": "KTW",
+   "destination": "ALC",
+   "price": 89.18,
+   "depart": "2027-02-22T20:45",
+   "return_date": null,
+   "currency": "PLN",
+   "dest_name": "Alicante",
+   "dest_country": "Hiszpania",
+   "stops": 0,
+   "airlines": [
+    "Ryanair"
+   ],
+   "legs": [
+    {
+     "origin": "KTW",
+     "destination": "ALC",
+     "depart": "2027-02-22T20:45",
+     "arrive": "2027-02-23T00:05",
+     "carrier": "Ryanair",
+     "flight_no": "FR3596"
+    }
+   ],
+   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-02-22&originIata=KTW&destinationIata=ALC&isReturn=false",
+   "note": "",
+   "level": "",
+   "reasons": [],
+   "distance_km": 2056,
+   "kind": "ow"
+  },
+  {
+   "source": "ryanair",
    "origin": "RZE",
    "destination": "MAN",
    "price": 75.74,
@@ -5737,37 +5702,6 @@
   {
    "source": "ryanair",
    "origin": "RZE",
-   "destination": "DUB",
-   "price": 89.12,
-   "depart": "2027-02-05T22:20",
-   "return_date": null,
-   "currency": "PLN",
-   "dest_name": "Dublin",
-   "dest_country": "Irlandia",
-   "stops": 0,
-   "airlines": [
-    "Ryanair"
-   ],
-   "legs": [
-    {
-     "origin": "RZE",
-     "destination": "DUB",
-     "depart": "2027-02-05T22:20",
-     "arrive": "2027-02-06T00:35",
-     "carrier": "Ryanair",
-     "flight_no": "FR863"
-    }
-   ],
-   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-02-05&originIata=RZE&destinationIata=DUB&isReturn=false",
-   "note": "",
-   "level": "",
-   "reasons": [],
-   "distance_km": 1967,
-   "kind": "ow"
-  },
-  {
-   "source": "ryanair",
-   "origin": "RZE",
    "destination": "BRS",
    "price": 80.2,
    "depart": "2027-02-05T13:30",
@@ -5831,7 +5765,7 @@
    "source": "ryanair",
    "origin": "WMI",
    "destination": "MLA",
-   "price": 89.18,
+   "price": 89.12,
    "depart": "2027-02-27T17:45",
    "return_date": null,
    "currency": "PLN",
@@ -5891,6 +5825,37 @@
   },
   {
    "source": "ryanair",
+   "origin": "RZE",
+   "destination": "DUB",
+   "price": 93.58,
+   "depart": "2027-02-05T22:20",
+   "return_date": null,
+   "currency": "PLN",
+   "dest_name": "Dublin",
+   "dest_country": "Irlandia",
+   "stops": 0,
+   "airlines": [
+    "Ryanair"
+   ],
+   "legs": [
+    {
+     "origin": "RZE",
+     "destination": "DUB",
+     "depart": "2027-02-05T22:20",
+     "arrive": "2027-02-06T00:35",
+     "carrier": "Ryanair",
+     "flight_no": "FR863"
+    }
+   ],
+   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-02-05&originIata=RZE&destinationIata=DUB&isReturn=false",
+   "note": "",
+   "level": "",
+   "reasons": [],
+   "distance_km": 1967,
+   "kind": "ow"
+  },
+  {
+   "source": "ryanair",
    "origin": "LUZ",
    "destination": "LTN",
    "price": 75.74,
@@ -5918,6 +5883,37 @@
    "level": "",
    "reasons": [],
    "distance_km": 1590,
+   "kind": "ow"
+  },
+  {
+   "source": "ryanair",
+   "origin": "KRK",
+   "destination": "BRS",
+   "price": 75.74,
+   "depart": "2027-02-06T05:45",
+   "return_date": null,
+   "currency": "PLN",
+   "dest_name": "Bristol",
+   "dest_country": "Wielka Brytania",
+   "stops": 0,
+   "airlines": [
+    "Ryanair"
+   ],
+   "legs": [
+    {
+     "origin": "KRK",
+     "destination": "BRS",
+     "depart": "2027-02-06T05:45",
+     "arrive": "2027-02-06T07:25",
+     "carrier": "Ryanair",
+     "flight_no": "FR5518"
+    }
+   ],
+   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-02-06&originIata=KRK&destinationIata=BRS&isReturn=false",
+   "note": "",
+   "level": "",
+   "reasons": [],
+   "distance_km": 1584,
    "kind": "ow"
   },
   {
@@ -5989,37 +5985,6 @@
    "reasons": [],
    "distance_km": 2514,
    "kind": "rt"
-  },
-  {
-   "source": "ryanair",
-   "origin": "POZ",
-   "destination": "BCN",
-   "price": 80.2,
-   "depart": "2027-02-07T07:05",
-   "return_date": null,
-   "currency": "PLN",
-   "dest_name": "Barcelona",
-   "dest_country": "Hiszpania",
-   "stops": 0,
-   "airlines": [
-    "Ryanair"
-   ],
-   "legs": [
-    {
-     "origin": "POZ",
-     "destination": "BCN",
-     "depart": "2027-02-07T07:05",
-     "arrive": "2027-02-07T09:50",
-     "carrier": "Ryanair",
-     "flight_no": "FR4272"
-    }
-   ],
-   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-02-07&originIata=POZ&destinationIata=BCN&isReturn=false",
-   "note": "",
-   "level": "",
-   "reasons": [],
-   "distance_km": 1663,
-   "kind": "ow"
   },
   {
    "source": "ryanair",
@@ -6117,37 +6082,6 @@
   {
    "source": "ryanair",
    "origin": "KRK",
-   "destination": "BRS",
-   "price": 80.2,
-   "depart": "2027-02-06T05:45",
-   "return_date": null,
-   "currency": "PLN",
-   "dest_name": "Bristol",
-   "dest_country": "Wielka Brytania",
-   "stops": 0,
-   "airlines": [
-    "Ryanair"
-   ],
-   "legs": [
-    {
-     "origin": "KRK",
-     "destination": "BRS",
-     "depart": "2027-02-06T05:45",
-     "arrive": "2027-02-06T07:25",
-     "carrier": "Ryanair",
-     "flight_no": "FR5518"
-    }
-   ],
-   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-02-06&originIata=KRK&destinationIata=BRS&isReturn=false",
-   "note": "",
-   "level": "",
-   "reasons": [],
-   "distance_km": 1584,
-   "kind": "ow"
-  },
-  {
-   "source": "ryanair",
-   "origin": "KRK",
    "destination": "RAK",
    "price": 156.1,
    "depart": "2027-02-25T20:30",
@@ -6209,6 +6143,37 @@
   },
   {
    "source": "ryanair",
+   "origin": "POZ",
+   "destination": "BCN",
+   "price": 84.66,
+   "depart": "2027-02-07T07:05",
+   "return_date": null,
+   "currency": "PLN",
+   "dest_name": "Barcelona",
+   "dest_country": "Hiszpania",
+   "stops": 0,
+   "airlines": [
+    "Ryanair"
+   ],
+   "legs": [
+    {
+     "origin": "POZ",
+     "destination": "BCN",
+     "depart": "2027-02-07T07:05",
+     "arrive": "2027-02-07T09:50",
+     "carrier": "Ryanair",
+     "flight_no": "FR4272"
+    }
+   ],
+   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-02-07&originIata=POZ&destinationIata=BCN&isReturn=false",
+   "note": "",
+   "level": "",
+   "reasons": [],
+   "distance_km": 1663,
+   "kind": "ow"
+  },
+  {
+   "source": "ryanair",
    "origin": "KRK",
    "destination": "MAN",
    "price": 80.2,
@@ -6242,7 +6207,7 @@
    "source": "ryanair",
    "origin": "WRO",
    "destination": "PMO",
-   "price": 75.8,
+   "price": 75.74,
    "depart": "2027-02-28T17:30",
    "return_date": null,
    "currency": "PLN",
@@ -6527,37 +6492,6 @@
   },
   {
    "source": "ryanair",
-   "origin": "KRK",
-   "destination": "LPL",
-   "price": 84.66,
-   "depart": "2027-02-03T08:00",
-   "return_date": null,
-   "currency": "PLN",
-   "dest_name": "Liverpool",
-   "dest_country": "Wielka Brytania",
-   "stops": 0,
-   "airlines": [
-    "Ryanair"
-   ],
-   "legs": [
-    {
-     "origin": "KRK",
-     "destination": "LPL",
-     "depart": "2027-02-03T08:00",
-     "arrive": "2027-02-03T09:45",
-     "carrier": "Ryanair",
-     "flight_no": "FR6359"
-    }
-   ],
-   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-02-03&originIata=KRK&destinationIata=LPL&isReturn=false",
-   "note": "",
-   "level": "",
-   "reasons": [],
-   "distance_km": 1593,
-   "kind": "ow"
-  },
-  {
-   "source": "ryanair",
    "origin": "BZG",
    "destination": "BRS",
    "price": 75.8,
@@ -6655,37 +6589,6 @@
    "level": "",
    "reasons": [],
    "distance_km": 2327,
-   "kind": "ow"
-  },
-  {
-   "source": "ryanair",
-   "origin": "KTW",
-   "destination": "MAN",
-   "price": 80.2,
-   "depart": "2027-02-09T08:00",
-   "return_date": null,
-   "currency": "PLN",
-   "dest_name": "Manchester",
-   "dest_country": "Wielka Brytania",
-   "stops": 0,
-   "airlines": [
-    "Ryanair"
-   ],
-   "legs": [
-    {
-     "origin": "KTW",
-     "destination": "MAN",
-     "depart": "2027-02-09T08:00",
-     "arrive": "2027-02-09T09:40",
-     "carrier": "Ryanair",
-     "flight_no": "FR6403"
-    }
-   ],
-   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-02-09&originIata=KTW&destinationIata=MAN&isReturn=false",
-   "note": "",
-   "level": "",
-   "reasons": [],
-   "distance_km": 1493,
    "kind": "ow"
   },
   {
@@ -6845,76 +6748,6 @@
   },
   {
    "source": "ryanair",
-   "origin": "KTW",
-   "destination": "AGP",
-   "price": 132.25,
-   "depart": "2027-02-27T14:10",
-   "return_date": null,
-   "currency": "PLN",
-   "dest_name": "Malaga",
-   "dest_country": "Hiszpania",
-   "stops": 0,
-   "airlines": [
-    "Ryanair"
-   ],
-   "legs": [
-    {
-     "origin": "KTW",
-     "destination": "AGP",
-     "depart": "2027-02-27T14:10",
-     "arrive": "2027-02-27T18:00",
-     "carrier": "Ryanair",
-     "flight_no": "FR7012"
-    }
-   ],
-   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-02-27&originIata=KTW&destinationIata=AGP&isReturn=false",
-   "note": "",
-   "level": "",
-   "reasons": [],
-   "distance_km": 2423,
-   "kind": "ow"
-  },
-  {
-   "source": "ryanair",
-   "origin": "KTW",
-   "destination": "PFO",
-   "price": 226.91,
-   "depart": "2027-02-27T15:15",
-   "return_date": "2027-03-06T19:50",
-   "currency": "PLN",
-   "dest_name": "Pafos",
-   "dest_country": "Cypr",
-   "stops": 0,
-   "airlines": [
-    "Ryanair"
-   ],
-   "legs": [
-    {
-     "origin": "KTW",
-     "destination": "PFO",
-     "depart": "2027-02-27T15:15",
-     "arrive": "2027-02-27T19:25",
-     "carrier": "Ryanair",
-     "flight_no": "FR6393"
-    },
-    {
-     "origin": "PFO",
-     "destination": "KTW",
-     "depart": "2027-03-06T19:50",
-     "arrive": "2027-03-06T22:10",
-     "carrier": "Ryanair",
-     "flight_no": "FR6392"
-    }
-   ],
-   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-02-27&originIata=KTW&destinationIata=PFO&dateIn=2027-03-06&isReturn=true",
-   "note": "",
-   "level": "",
-   "reasons": [],
-   "distance_km": 2060,
-   "kind": "rt"
-  },
-  {
-   "source": "ryanair",
    "origin": "WAW",
    "destination": "CTA",
    "price": 187.28,
@@ -7016,45 +6849,6 @@
   },
   {
    "source": "ryanair",
-   "origin": "KTW",
-   "destination": "ALC",
-   "price": 228.74,
-   "depart": "2027-02-01T20:45",
-   "return_date": "2027-02-05T17:35",
-   "currency": "PLN",
-   "dest_name": "Alicante",
-   "dest_country": "Hiszpania",
-   "stops": 0,
-   "airlines": [
-    "Ryanair"
-   ],
-   "legs": [
-    {
-     "origin": "KTW",
-     "destination": "ALC",
-     "depart": "2027-02-01T20:45",
-     "arrive": "2027-02-02T00:05",
-     "carrier": "Ryanair",
-     "flight_no": "FR3596"
-    },
-    {
-     "origin": "ALC",
-     "destination": "KTW",
-     "depart": "2027-02-05T17:35",
-     "arrive": "2027-02-05T20:45",
-     "carrier": "Ryanair",
-     "flight_no": "FR3597"
-    }
-   ],
-   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-02-01&originIata=KTW&destinationIata=ALC&dateIn=2027-02-05&isReturn=true",
-   "note": "",
-   "level": "",
-   "reasons": [],
-   "distance_km": 2056,
-   "kind": "rt"
-  },
-  {
-   "source": "ryanair",
    "origin": "WRO",
    "destination": "BRS",
    "price": 75.74,
@@ -7089,7 +6883,7 @@
    "origin": "KRK",
    "destination": "RBA",
    "price": 157.0,
-   "depart": "2027-02-23T12:10",
+   "depart": "2027-02-27T16:10",
    "return_date": null,
    "currency": "PLN",
    "dest_name": "Rabat",
@@ -7102,18 +6896,57 @@
     {
      "origin": "KRK",
      "destination": "RBA",
-     "depart": "2027-02-23T12:10",
-     "arrive": "2027-02-23T15:10",
+     "depart": "2027-02-27T16:10",
+     "arrive": "2027-02-27T19:10",
      "carrier": "Ryanair",
      "flight_no": "FR6384"
     }
    ],
-   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-02-23&originIata=KRK&destinationIata=RBA&isReturn=false",
+   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-02-27&originIata=KRK&destinationIata=RBA&isReturn=false",
    "note": "",
    "level": "",
    "reasons": [],
    "distance_km": 2797,
    "kind": "ow"
+  },
+  {
+   "source": "ryanair",
+   "origin": "KTW",
+   "destination": "PFO",
+   "price": 231.37,
+   "depart": "2027-02-27T15:15",
+   "return_date": "2027-03-06T19:50",
+   "currency": "PLN",
+   "dest_name": "Pafos",
+   "dest_country": "Cypr",
+   "stops": 0,
+   "airlines": [
+    "Ryanair"
+   ],
+   "legs": [
+    {
+     "origin": "KTW",
+     "destination": "PFO",
+     "depart": "2027-02-27T15:15",
+     "arrive": "2027-02-27T19:25",
+     "carrier": "Ryanair",
+     "flight_no": "FR6393"
+    },
+    {
+     "origin": "PFO",
+     "destination": "KTW",
+     "depart": "2027-03-06T19:50",
+     "arrive": "2027-03-06T22:10",
+     "carrier": "Ryanair",
+     "flight_no": "FR6392"
+    }
+   ],
+   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-02-27&originIata=KTW&destinationIata=PFO&dateIn=2027-03-06&isReturn=true",
+   "note": "",
+   "level": "",
+   "reasons": [],
+   "distance_km": 2060,
+   "kind": "rt"
   },
   {
    "source": "ryanair",
@@ -7218,6 +7051,37 @@
   },
   {
    "source": "ryanair",
+   "origin": "KTW",
+   "destination": "AGP",
+   "price": 136.71,
+   "depart": "2027-02-27T14:10",
+   "return_date": null,
+   "currency": "PLN",
+   "dest_name": "Malaga",
+   "dest_country": "Hiszpania",
+   "stops": 0,
+   "airlines": [
+    "Ryanair"
+   ],
+   "legs": [
+    {
+     "origin": "KTW",
+     "destination": "AGP",
+     "depart": "2027-02-27T14:10",
+     "arrive": "2027-02-27T18:00",
+     "carrier": "Ryanair",
+     "flight_no": "FR7012"
+    }
+   ],
+   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-02-27&originIata=KTW&destinationIata=AGP&isReturn=false",
+   "note": "",
+   "level": "",
+   "reasons": [],
+   "distance_km": 2423,
+   "kind": "ow"
+  },
+  {
+   "source": "ryanair",
    "origin": "RZE",
    "destination": "ALC",
    "price": 125.0,
@@ -7249,11 +7113,42 @@
   },
   {
    "source": "ryanair",
-   "origin": "WRO",
+   "origin": "KTW",
+   "destination": "MAN",
+   "price": 84.66,
+   "depart": "2027-02-09T08:00",
+   "return_date": null,
+   "currency": "PLN",
+   "dest_name": "Manchester",
+   "dest_country": "Wielka Brytania",
+   "stops": 0,
+   "airlines": [
+    "Ryanair"
+   ],
+   "legs": [
+    {
+     "origin": "KTW",
+     "destination": "MAN",
+     "depart": "2027-02-09T08:00",
+     "arrive": "2027-02-09T09:40",
+     "carrier": "Ryanair",
+     "flight_no": "FR6403"
+    }
+   ],
+   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-02-09&originIata=KTW&destinationIata=MAN&isReturn=false",
+   "note": "",
+   "level": "",
+   "reasons": [],
+   "distance_km": 1493,
+   "kind": "ow"
+  },
+  {
+   "source": "ryanair",
+   "origin": "KTW",
    "destination": "ALC",
-   "price": 222.88,
-   "depart": "2027-02-08T06:25",
-   "return_date": "2027-02-17T10:45",
+   "price": 233.2,
+   "depart": "2027-02-01T20:45",
+   "return_date": "2027-02-05T17:35",
    "currency": "PLN",
    "dest_name": "Alicante",
    "dest_country": "Hiszpania",
@@ -7263,59 +7158,28 @@
    ],
    "legs": [
     {
-     "origin": "WRO",
+     "origin": "KTW",
      "destination": "ALC",
-     "depart": "2027-02-08T06:25",
-     "arrive": "2027-02-08T09:40",
+     "depart": "2027-02-01T20:45",
+     "arrive": "2027-02-02T00:05",
      "carrier": "Ryanair",
-     "flight_no": "FR9876"
+     "flight_no": "FR3596"
     },
     {
      "origin": "ALC",
-     "destination": "WRO",
-     "depart": "2027-02-17T10:45",
-     "arrive": "2027-02-17T13:55",
+     "destination": "KTW",
+     "depart": "2027-02-05T17:35",
+     "arrive": "2027-02-05T20:45",
      "carrier": "Ryanair",
-     "flight_no": "FR9877"
+     "flight_no": "FR3597"
     }
    ],
-   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-02-08&originIata=WRO&destinationIata=ALC&dateIn=2027-02-17&isReturn=true",
+   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-02-01&originIata=KTW&destinationIata=ALC&dateIn=2027-02-05&isReturn=true",
    "note": "",
    "level": "",
    "reasons": [],
-   "distance_km": 1973,
+   "distance_km": 2056,
    "kind": "rt"
-  },
-  {
-   "source": "ryanair",
-   "origin": "WAW",
-   "destination": "SVQ",
-   "price": 151.53,
-   "depart": "2027-02-28T11:10",
-   "return_date": null,
-   "currency": "PLN",
-   "dest_name": "Sewilla",
-   "dest_country": "Hiszpania",
-   "stops": 0,
-   "airlines": [
-    "Ryanair"
-   ],
-   "legs": [
-    {
-     "origin": "WAW",
-     "destination": "SVQ",
-     "depart": "2027-02-28T11:10",
-     "arrive": "2027-02-28T15:10",
-     "carrier": "Ryanair",
-     "flight_no": "FR7743"
-    }
-   ],
-   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-02-28&originIata=WAW&destinationIata=SVQ&isReturn=false",
-   "note": "",
-   "level": "",
-   "reasons": [],
-   "distance_km": 2653,
-   "kind": "ow"
   },
   {
    "source": "ryanair",
@@ -7353,7 +7217,7 @@
    "origin": "WRO",
    "destination": "MAN",
    "price": 75.8,
-   "depart": "2027-02-26T19:55",
+   "depart": "2027-02-28T06:30",
    "return_date": null,
    "currency": "PLN",
    "dest_name": "Manchester",
@@ -7366,13 +7230,13 @@
     {
      "origin": "WRO",
      "destination": "MAN",
-     "depart": "2027-02-26T19:55",
-     "arrive": "2027-02-26T21:20",
+     "depart": "2027-02-28T06:30",
+     "arrive": "2027-02-28T07:55",
      "carrier": "Ryanair",
      "flight_no": "FR8307"
     }
    ],
-   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-02-26&originIata=WRO&destinationIata=MAN&isReturn=false",
+   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-02-28&originIata=WRO&destinationIata=MAN&isReturn=false",
    "note": "",
    "level": "",
    "reasons": [],
@@ -7637,37 +7501,6 @@
   },
   {
    "source": "ryanair",
-   "origin": "GDN",
-   "destination": "MLA",
-   "price": 120.41,
-   "depart": "2027-02-26T16:40",
-   "return_date": null,
-   "currency": "PLN",
-   "dest_name": "Malta",
-   "dest_country": "Malta",
-   "stops": 0,
-   "airlines": [
-    "Ryanair"
-   ],
-   "legs": [
-    {
-     "origin": "GDN",
-     "destination": "MLA",
-     "depart": "2027-02-26T16:40",
-     "arrive": "2027-02-26T19:55",
-     "carrier": "Ryanair",
-     "flight_no": "FR5208"
-    }
-   ],
-   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-02-26&originIata=GDN&destinationIata=MLA&isReturn=false",
-   "note": "",
-   "level": "",
-   "reasons": [],
-   "distance_km": 2083,
-   "kind": "ow"
-  },
-  {
-   "source": "ryanair",
    "origin": "WRO",
    "destination": "NCL",
    "price": 75.8,
@@ -7765,6 +7598,37 @@
    "level": "",
    "reasons": [],
    "distance_km": 2976,
+   "kind": "ow"
+  },
+  {
+   "source": "ryanair",
+   "origin": "GDN",
+   "destination": "LBA",
+   "price": 75.74,
+   "depart": "2027-02-06T15:55",
+   "return_date": null,
+   "currency": "PLN",
+   "dest_name": "Leeds",
+   "dest_country": "Wielka Brytania",
+   "stops": 0,
+   "airlines": [
+    "Ryanair"
+   ],
+   "legs": [
+    {
+     "origin": "GDN",
+     "destination": "LBA",
+     "depart": "2027-02-06T15:55",
+     "arrive": "2027-02-06T17:20",
+     "carrier": "Ryanair",
+     "flight_no": "FR1504"
+    }
+   ],
+   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-02-06&originIata=GDN&destinationIata=LBA&isReturn=false",
+   "note": "",
+   "level": "",
+   "reasons": [],
+   "distance_km": 1308,
    "kind": "ow"
   },
   {
@@ -7870,6 +7734,99 @@
   },
   {
    "source": "ryanair",
+   "origin": "WMI",
+   "destination": "PMO",
+   "price": 99.0,
+   "depart": "2027-02-22T18:20",
+   "return_date": null,
+   "currency": "PLN",
+   "dest_name": "Palermo",
+   "dest_country": "Włochy",
+   "stops": 0,
+   "airlines": [
+    "Ryanair"
+   ],
+   "legs": [
+    {
+     "origin": "WMI",
+     "destination": "PMO",
+     "depart": "2027-02-22T18:20",
+     "arrive": "2027-02-22T21:05",
+     "carrier": "Ryanair",
+     "flight_no": "FR4057"
+    }
+   ],
+   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-02-22&originIata=WMI&destinationIata=PMO&isReturn=false",
+   "note": "",
+   "level": "",
+   "reasons": [],
+   "distance_km": 1691,
+   "kind": "ow"
+  },
+  {
+   "source": "ryanair",
+   "origin": "GDN",
+   "destination": "NCL",
+   "price": 75.74,
+   "depart": "2027-02-12T13:55",
+   "return_date": null,
+   "currency": "PLN",
+   "dest_name": "Newcastle",
+   "dest_country": "Wielka Brytania",
+   "stops": 0,
+   "airlines": [
+    "Ryanair"
+   ],
+   "legs": [
+    {
+     "origin": "GDN",
+     "destination": "NCL",
+     "depart": "2027-02-12T13:55",
+     "arrive": "2027-02-12T15:15",
+     "carrier": "Ryanair",
+     "flight_no": "FR6103"
+    }
+   ],
+   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-02-12&originIata=GDN&destinationIata=NCL&isReturn=false",
+   "note": "",
+   "level": "",
+   "reasons": [],
+   "distance_km": 1292,
+   "kind": "ow"
+  },
+  {
+   "source": "ryanair",
+   "origin": "WMI",
+   "destination": "MAN",
+   "price": 90.0,
+   "depart": "2027-02-03T15:30",
+   "return_date": null,
+   "currency": "PLN",
+   "dest_name": "Manchester",
+   "dest_country": "Wielka Brytania",
+   "stops": 0,
+   "airlines": [
+    "Ryanair"
+   ],
+   "legs": [
+    {
+     "origin": "WMI",
+     "destination": "MAN",
+     "depart": "2027-02-03T15:30",
+     "arrive": "2027-02-03T17:05",
+     "carrier": "Ryanair",
+     "flight_no": "FR1591"
+    }
+   ],
+   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-02-03&originIata=WMI&destinationIata=MAN&isReturn=false",
+   "note": "",
+   "level": "",
+   "reasons": [],
+   "distance_km": 1534,
+   "kind": "ow"
+  },
+  {
+   "source": "ryanair",
    "origin": "GDN",
    "destination": "AGA",
    "price": 142.71,
@@ -7934,7 +7891,7 @@
    "source": "ryanair",
    "origin": "GDN",
    "destination": "PFO",
-   "price": 107.61,
+   "price": 103.15,
    "depart": "2027-03-01T05:45",
    "return_date": null,
    "currency": "PLN",
@@ -8059,7 +8016,7 @@
    "origin": "KTW",
    "destination": "PFO",
    "price": 102.56,
-   "depart": "2027-03-01T06:20",
+   "depart": "2027-03-08T06:20",
    "return_date": null,
    "currency": "PLN",
    "dest_name": "Pafos",
@@ -8072,48 +8029,17 @@
     {
      "origin": "KTW",
      "destination": "PFO",
-     "depart": "2027-03-01T06:20",
-     "arrive": "2027-03-01T10:30",
+     "depart": "2027-03-08T06:20",
+     "arrive": "2027-03-08T10:30",
      "carrier": "Ryanair",
      "flight_no": "FR6393"
     }
    ],
-   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-03-01&originIata=KTW&destinationIata=PFO&isReturn=false",
+   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-03-08&originIata=KTW&destinationIata=PFO&isReturn=false",
    "note": "",
    "level": "",
    "reasons": [],
    "distance_km": 2060,
-   "kind": "ow"
-  },
-  {
-   "source": "ryanair",
-   "origin": "WAW",
-   "destination": "LPL",
-   "price": 80.63,
-   "depart": "2027-03-13T20:25",
-   "return_date": null,
-   "currency": "PLN",
-   "dest_name": "Liverpool",
-   "dest_country": "Wielka Brytania",
-   "stops": 0,
-   "airlines": [
-    "Ryanair"
-   ],
-   "legs": [
-    {
-     "origin": "WAW",
-     "destination": "LPL",
-     "depart": "2027-03-13T20:25",
-     "arrive": "2027-03-13T22:05",
-     "carrier": "Ryanair",
-     "flight_no": "FR1108"
-    }
-   ],
-   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-03-13&originIata=WAW&destinationIata=LPL&isReturn=false",
-   "note": "",
-   "level": "",
-   "reasons": [],
-   "distance_km": 1600,
    "kind": "ow"
   },
   {
@@ -8149,6 +8075,37 @@
   },
   {
    "source": "ryanair",
+   "origin": "KTW",
+   "destination": "AGP",
+   "price": 126.05,
+   "depart": "2027-03-01T07:15",
+   "return_date": null,
+   "currency": "PLN",
+   "dest_name": "Malaga",
+   "dest_country": "Hiszpania",
+   "stops": 0,
+   "airlines": [
+    "Ryanair"
+   ],
+   "legs": [
+    {
+     "origin": "KTW",
+     "destination": "AGP",
+     "depart": "2027-03-01T07:15",
+     "arrive": "2027-03-01T11:05",
+     "carrier": "Ryanair",
+     "flight_no": "FR7012"
+    }
+   ],
+   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-03-01&originIata=KTW&destinationIata=AGP&isReturn=false",
+   "note": "",
+   "level": "",
+   "reasons": [],
+   "distance_km": 2423,
+   "kind": "ow"
+  },
+  {
+   "source": "ryanair",
    "origin": "WMI",
    "destination": "PFO",
    "price": 113.81,
@@ -8176,6 +8133,37 @@
    "level": "",
    "reasons": [],
    "distance_km": 2183,
+   "kind": "ow"
+  },
+  {
+   "source": "ryanair",
+   "origin": "WAW",
+   "destination": "LPL",
+   "price": 83.75,
+   "depart": "2027-03-06T20:25",
+   "return_date": null,
+   "currency": "PLN",
+   "dest_name": "Liverpool",
+   "dest_country": "Wielka Brytania",
+   "stops": 0,
+   "airlines": [
+    "Ryanair"
+   ],
+   "legs": [
+    {
+     "origin": "WAW",
+     "destination": "LPL",
+     "depart": "2027-03-06T20:25",
+     "arrive": "2027-03-06T22:05",
+     "carrier": "Ryanair",
+     "flight_no": "FR1108"
+    }
+   ],
+   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-03-06&originIata=WAW&destinationIata=LPL&isReturn=false",
+   "note": "",
+   "level": "",
+   "reasons": [],
+   "distance_km": 1600,
    "kind": "ow"
   },
   {
@@ -8335,40 +8323,9 @@
   },
   {
    "source": "ryanair",
-   "origin": "KTW",
-   "destination": "AGP",
-   "price": 130.51,
-   "depart": "2027-03-01T07:15",
-   "return_date": null,
-   "currency": "PLN",
-   "dest_name": "Malaga",
-   "dest_country": "Hiszpania",
-   "stops": 0,
-   "airlines": [
-    "Ryanair"
-   ],
-   "legs": [
-    {
-     "origin": "KTW",
-     "destination": "AGP",
-     "depart": "2027-03-01T07:15",
-     "arrive": "2027-03-01T11:05",
-     "carrier": "Ryanair",
-     "flight_no": "FR7012"
-    }
-   ],
-   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-03-01&originIata=KTW&destinationIata=AGP&isReturn=false",
-   "note": "",
-   "level": "",
-   "reasons": [],
-   "distance_km": 2423,
-   "kind": "ow"
-  },
-  {
-   "source": "ryanair",
    "origin": "KRK",
    "destination": "FAO",
-   "price": 142.71,
+   "price": 142.61,
    "depart": "2027-03-13T20:05",
    "return_date": null,
    "currency": "PLN",
@@ -8599,6 +8556,37 @@
   },
   {
    "source": "ryanair",
+   "origin": "WMI",
+   "destination": "VLC",
+   "price": 120.91,
+   "depart": "2027-03-28T17:30",
+   "return_date": null,
+   "currency": "PLN",
+   "dest_name": "Walencja",
+   "dest_country": "Hiszpania",
+   "stops": 0,
+   "airlines": [
+    "Ryanair"
+   ],
+   "legs": [
+    {
+     "origin": "WMI",
+     "destination": "VLC",
+     "depart": "2027-03-28T17:30",
+     "arrive": "2027-03-28T20:55",
+     "carrier": "Ryanair",
+     "flight_no": "FR6322"
+    }
+   ],
+   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-03-28&originIata=WMI&destinationIata=VLC&isReturn=false",
+   "note": "",
+   "level": "",
+   "reasons": [],
+   "distance_km": 2163,
+   "kind": "ow"
+  },
+  {
+   "source": "ryanair",
    "origin": "KRK",
    "destination": "PFO",
    "price": 111.49,
@@ -8785,37 +8773,6 @@
   },
   {
    "source": "ryanair",
-   "origin": "WMI",
-   "destination": "VLC",
-   "price": 125.37,
-   "depart": "2027-03-28T17:30",
-   "return_date": null,
-   "currency": "PLN",
-   "dest_name": "Walencja",
-   "dest_country": "Hiszpania",
-   "stops": 0,
-   "airlines": [
-    "Ryanair"
-   ],
-   "legs": [
-    {
-     "origin": "WMI",
-     "destination": "VLC",
-     "depart": "2027-03-28T17:30",
-     "arrive": "2027-03-28T20:55",
-     "carrier": "Ryanair",
-     "flight_no": "FR6322"
-    }
-   ],
-   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-03-28&originIata=WMI&destinationIata=VLC&isReturn=false",
-   "note": "",
-   "level": "",
-   "reasons": [],
-   "distance_km": 2163,
-   "kind": "ow"
-  },
-  {
-   "source": "ryanair",
    "origin": "BZG",
    "destination": "ALC",
    "price": 126.05,
@@ -8971,6 +8928,68 @@
   },
   {
    "source": "ryanair",
+   "origin": "SZY",
+   "destination": "STN",
+   "price": 82.19,
+   "depart": "2027-03-12T10:55",
+   "return_date": null,
+   "currency": "PLN",
+   "dest_name": "Londyn",
+   "dest_country": "Wielka Brytania",
+   "stops": 0,
+   "airlines": [
+    "Ryanair"
+   ],
+   "legs": [
+    {
+     "origin": "SZY",
+     "destination": "STN",
+     "depart": "2027-03-12T10:55",
+     "arrive": "2027-03-12T12:25",
+     "carrier": "Ryanair",
+     "flight_no": "FR229"
+    }
+   ],
+   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-03-12&originIata=SZY&destinationIata=STN&isReturn=false",
+   "note": "",
+   "level": "",
+   "reasons": [],
+   "distance_km": 1401,
+   "kind": "ow"
+  },
+  {
+   "source": "ryanair",
+   "origin": "KTW",
+   "destination": "ALC",
+   "price": 121.01,
+   "depart": "2027-03-01T20:45",
+   "return_date": null,
+   "currency": "PLN",
+   "dest_name": "Alicante",
+   "dest_country": "Hiszpania",
+   "stops": 0,
+   "airlines": [
+    "Ryanair"
+   ],
+   "legs": [
+    {
+     "origin": "KTW",
+     "destination": "ALC",
+     "depart": "2027-03-01T20:45",
+     "arrive": "2027-03-02T00:05",
+     "carrier": "Ryanair",
+     "flight_no": "FR3596"
+    }
+   ],
+   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-03-01&originIata=KTW&destinationIata=ALC&isReturn=false",
+   "note": "",
+   "level": "",
+   "reasons": [],
+   "distance_km": 2056,
+   "kind": "ow"
+  },
+  {
+   "source": "ryanair",
    "origin": "WRO",
    "destination": "LPL",
    "price": 80.26,
@@ -8998,37 +9017,6 @@
    "level": "",
    "reasons": [],
    "distance_km": 1362,
-   "kind": "ow"
-  },
-  {
-   "source": "ryanair",
-   "origin": "WAW",
-   "destination": "ALC",
-   "price": 133.79,
-   "depart": "2027-03-06T18:40",
-   "return_date": null,
-   "currency": "PLN",
-   "dest_name": "Alicante",
-   "dest_country": "Hiszpania",
-   "stops": 0,
-   "airlines": [
-    "Ryanair"
-   ],
-   "legs": [
-    {
-     "origin": "WAW",
-     "destination": "ALC",
-     "depart": "2027-03-06T18:40",
-     "arrive": "2027-03-06T22:10",
-     "carrier": "Ryanair",
-     "flight_no": "FR6108"
-    }
-   ],
-   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-03-06&originIata=WAW&destinationIata=ALC&isReturn=false",
-   "note": "",
-   "level": "",
-   "reasons": [],
-   "distance_km": 2269,
    "kind": "ow"
   },
   {
@@ -9126,41 +9114,41 @@
   },
   {
    "source": "ryanair",
-   "origin": "KTW",
-   "destination": "PFO",
-   "price": 244.75,
-   "depart": "2027-03-01T06:20",
-   "return_date": "2027-03-06T19:50",
+   "origin": "LCJ",
+   "destination": "ALC",
+   "price": 255.76,
+   "depart": "2027-03-01T19:20",
+   "return_date": "2027-03-04T08:15",
    "currency": "PLN",
-   "dest_name": "Pafos",
-   "dest_country": "Cypr",
+   "dest_name": "Alicante",
+   "dest_country": "Hiszpania",
    "stops": 0,
    "airlines": [
     "Ryanair"
    ],
    "legs": [
     {
-     "origin": "KTW",
-     "destination": "PFO",
-     "depart": "2027-03-01T06:20",
-     "arrive": "2027-03-01T10:30",
+     "origin": "LCJ",
+     "destination": "ALC",
+     "depart": "2027-03-01T19:20",
+     "arrive": "2027-03-01T22:40",
      "carrier": "Ryanair",
-     "flight_no": "FR6393"
+     "flight_no": "FR9982"
     },
     {
-     "origin": "PFO",
-     "destination": "KTW",
-     "depart": "2027-03-06T19:50",
-     "arrive": "2027-03-06T22:10",
+     "origin": "ALC",
+     "destination": "LCJ",
+     "depart": "2027-03-04T08:15",
+     "arrive": "2027-03-04T11:30",
      "carrier": "Ryanair",
-     "flight_no": "FR6392"
+     "flight_no": "FR9983"
     }
    ],
-   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-03-01&originIata=KTW&destinationIata=PFO&dateIn=2027-03-06&isReturn=true",
+   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-03-01&originIata=LCJ&destinationIata=ALC&dateIn=2027-03-04&isReturn=true",
    "note": "",
    "level": "",
    "reasons": [],
-   "distance_km": 2060,
+   "distance_km": 2153,
    "kind": "rt"
   },
   {
@@ -9344,6 +9332,45 @@
   },
   {
    "source": "ryanair",
+   "origin": "KTW",
+   "destination": "PFO",
+   "price": 249.21,
+   "depart": "2027-03-01T06:20",
+   "return_date": "2027-03-06T19:50",
+   "currency": "PLN",
+   "dest_name": "Pafos",
+   "dest_country": "Cypr",
+   "stops": 0,
+   "airlines": [
+    "Ryanair"
+   ],
+   "legs": [
+    {
+     "origin": "KTW",
+     "destination": "PFO",
+     "depart": "2027-03-01T06:20",
+     "arrive": "2027-03-01T10:30",
+     "carrier": "Ryanair",
+     "flight_no": "FR6393"
+    },
+    {
+     "origin": "PFO",
+     "destination": "KTW",
+     "depart": "2027-03-06T19:50",
+     "arrive": "2027-03-06T22:10",
+     "carrier": "Ryanair",
+     "flight_no": "FR6392"
+    }
+   ],
+   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-03-01&originIata=KTW&destinationIata=PFO&dateIn=2027-03-06&isReturn=true",
+   "note": "",
+   "level": "",
+   "reasons": [],
+   "distance_km": 2060,
+   "kind": "rt"
+  },
+  {
+   "source": "ryanair",
    "origin": "GDN",
    "destination": "STN",
    "price": 75.29,
@@ -9409,7 +9436,7 @@
    "origin": "RZE",
    "destination": "MAN",
    "price": 206.77,
-   "depart": "2027-03-11T12:35",
+   "depart": "2027-03-08T13:20",
    "return_date": "2027-03-18T08:30",
    "currency": "PLN",
    "dest_name": "Manchester",
@@ -9422,8 +9449,8 @@
     {
      "origin": "RZE",
      "destination": "MAN",
-     "depart": "2027-03-11T12:35",
-     "arrive": "2027-03-11T14:30",
+     "depart": "2027-03-08T13:20",
+     "arrive": "2027-03-08T15:15",
      "carrier": "Ryanair",
      "flight_no": "FR3203"
     },
@@ -9436,43 +9463,12 @@
      "flight_no": "FR3202"
     }
    ],
-   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-03-11&originIata=RZE&destinationIata=MAN&dateIn=2027-03-18&isReturn=true",
+   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-03-08&originIata=RZE&destinationIata=MAN&dateIn=2027-03-18&isReturn=true",
    "note": "",
    "level": "",
    "reasons": [],
    "distance_km": 1703,
    "kind": "rt"
-  },
-  {
-   "source": "ryanair",
-   "origin": "SZY",
-   "destination": "STN",
-   "price": 85.09,
-   "depart": "2027-03-07T15:30",
-   "return_date": null,
-   "currency": "PLN",
-   "dest_name": "Londyn",
-   "dest_country": "Wielka Brytania",
-   "stops": 0,
-   "airlines": [
-    "Ryanair"
-   ],
-   "legs": [
-    {
-     "origin": "SZY",
-     "destination": "STN",
-     "depart": "2027-03-07T15:30",
-     "arrive": "2027-03-07T17:00",
-     "carrier": "Ryanair",
-     "flight_no": "FR229"
-    }
-   ],
-   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-03-07&originIata=SZY&destinationIata=STN&isReturn=false",
-   "note": "",
-   "level": "",
-   "reasons": [],
-   "distance_km": 1401,
-   "kind": "ow"
   },
   {
    "source": "ryanair",
@@ -9538,10 +9534,10 @@
   },
   {
    "source": "ryanair",
-   "origin": "KTW",
+   "origin": "GDN",
    "destination": "ALC",
-   "price": 125.47,
-   "depart": "2027-03-01T20:45",
+   "price": 139.84,
+   "depart": "2027-03-01T17:30",
    "return_date": null,
    "currency": "PLN",
    "dest_name": "Alicante",
@@ -9552,19 +9548,19 @@
    ],
    "legs": [
     {
-     "origin": "KTW",
+     "origin": "GDN",
      "destination": "ALC",
-     "depart": "2027-03-01T20:45",
-     "arrive": "2027-03-02T00:05",
+     "depart": "2027-03-01T17:30",
+     "arrive": "2027-03-01T21:10",
      "carrier": "Ryanair",
-     "flight_no": "FR3596"
+     "flight_no": "FR1425"
     }
    ],
-   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-03-01&originIata=KTW&destinationIata=ALC&isReturn=false",
+   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-03-01&originIata=GDN&destinationIata=ALC&isReturn=false",
    "note": "",
    "level": "",
    "reasons": [],
-   "distance_km": 2056,
+   "distance_km": 2294,
    "kind": "ow"
   },
   {
@@ -9633,7 +9629,7 @@
    "source": "ryanair",
    "origin": "WRO",
    "destination": "AGP",
-   "price": 142.71,
+   "price": 142.61,
    "depart": "2027-03-14T16:00",
    "return_date": null,
    "currency": "PLN",
@@ -9820,7 +9816,7 @@
    "origin": "SZZ",
    "destination": "LPL",
    "price": 72.43,
-   "depart": "2027-03-05T21:20",
+   "depart": "2027-03-19T21:20",
    "return_date": null,
    "currency": "PLN",
    "dest_name": "Liverpool",
@@ -9833,57 +9829,18 @@
     {
      "origin": "SZZ",
      "destination": "LPL",
-     "depart": "2027-03-05T21:20",
-     "arrive": "2027-03-05T22:25",
+     "depart": "2027-03-19T21:20",
+     "arrive": "2027-03-19T22:25",
      "carrier": "Ryanair",
      "flight_no": "FR9677"
     }
    ],
-   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-03-05&originIata=SZZ&destinationIata=LPL&isReturn=false",
+   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-03-19&originIata=SZZ&destinationIata=LPL&isReturn=false",
    "note": "",
    "level": "",
    "reasons": [],
    "distance_km": 1172,
    "kind": "ow"
-  },
-  {
-   "source": "ryanair",
-   "origin": "LCJ",
-   "destination": "ALC",
-   "price": 266.76,
-   "depart": "2027-03-08T19:20",
-   "return_date": "2027-03-11T08:15",
-   "currency": "PLN",
-   "dest_name": "Alicante",
-   "dest_country": "Hiszpania",
-   "stops": 0,
-   "airlines": [
-    "Ryanair"
-   ],
-   "legs": [
-    {
-     "origin": "LCJ",
-     "destination": "ALC",
-     "depart": "2027-03-08T19:20",
-     "arrive": "2027-03-08T22:40",
-     "carrier": "Ryanair",
-     "flight_no": "FR9982"
-    },
-    {
-     "origin": "ALC",
-     "destination": "LCJ",
-     "depart": "2027-03-11T08:15",
-     "arrive": "2027-03-11T11:30",
-     "carrier": "Ryanair",
-     "flight_no": "FR9983"
-    }
-   ],
-   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-03-08&originIata=LCJ&destinationIata=ALC&dateIn=2027-03-11&isReturn=true",
-   "note": "",
-   "level": "",
-   "reasons": [],
-   "distance_km": 2153,
-   "kind": "rt"
   },
   {
    "source": "ryanair",
@@ -9914,107 +9871,6 @@
    "level": "",
    "reasons": [],
    "distance_km": 2153,
-   "kind": "ow"
-  },
-  {
-   "source": "ryanair",
-   "origin": "GDN",
-   "destination": "ALC",
-   "price": 142.71,
-   "depart": "2027-03-21T05:45",
-   "return_date": null,
-   "currency": "PLN",
-   "dest_name": "Alicante",
-   "dest_country": "Hiszpania",
-   "stops": 0,
-   "airlines": [
-    "Ryanair"
-   ],
-   "legs": [
-    {
-     "origin": "GDN",
-     "destination": "ALC",
-     "depart": "2027-03-21T05:45",
-     "arrive": "2027-03-21T09:25",
-     "carrier": "Ryanair",
-     "flight_no": "FR1425"
-    }
-   ],
-   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-03-21&originIata=GDN&destinationIata=ALC&isReturn=false",
-   "note": "",
-   "level": "",
-   "reasons": [],
-   "distance_km": 2294,
-   "kind": "ow"
-  },
-  {
-   "source": "ryanair",
-   "origin": "WMI",
-   "destination": "AGP",
-   "price": 327.67,
-   "depart": "2027-03-29T13:15",
-   "return_date": "2027-04-07T20:10",
-   "currency": "PLN",
-   "dest_name": "Malaga",
-   "dest_country": "Hiszpania",
-   "stops": 0,
-   "airlines": [
-    "Ryanair"
-   ],
-   "legs": [
-    {
-     "origin": "WMI",
-     "destination": "AGP",
-     "depart": "2027-03-29T13:15",
-     "arrive": "2027-03-29T17:15",
-     "carrier": "Ryanair",
-     "flight_no": "FR4060"
-    },
-    {
-     "origin": "AGP",
-     "destination": "WMI",
-     "depart": "2027-04-07T20:10",
-     "arrive": "2027-04-07T23:59",
-     "carrier": "Ryanair",
-     "flight_no": "FR4059"
-    }
-   ],
-   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-03-29&originIata=WMI&destinationIata=AGP&dateIn=2027-04-07&isReturn=true",
-   "note": "",
-   "level": "",
-   "reasons": [],
-   "distance_km": 2629,
-   "kind": "rt"
-  },
-  {
-   "source": "ryanair",
-   "origin": "RZE",
-   "destination": "ALC",
-   "price": 138.25,
-   "depart": "2027-03-10T19:20",
-   "return_date": null,
-   "currency": "PLN",
-   "dest_name": "Alicante",
-   "dest_country": "Hiszpania",
-   "stops": 0,
-   "airlines": [
-    "Ryanair"
-   ],
-   "legs": [
-    {
-     "origin": "RZE",
-     "destination": "ALC",
-     "depart": "2027-03-10T19:20",
-     "arrive": "2027-03-10T22:50",
-     "carrier": "Ryanair",
-     "flight_no": "FR4163"
-    }
-   ],
-   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-03-10&originIata=RZE&destinationIata=ALC&isReturn=false",
-   "note": "",
-   "level": "",
-   "reasons": [],
-   "distance_km": 2214,
    "kind": "ow"
   },
   {
@@ -10112,45 +9968,6 @@
   },
   {
    "source": "ryanair",
-   "origin": "WAW",
-   "destination": "ALC",
-   "price": 285.43,
-   "depart": "2027-03-06T18:40",
-   "return_date": "2027-03-11T07:15",
-   "currency": "PLN",
-   "dest_name": "Alicante",
-   "dest_country": "Hiszpania",
-   "stops": 0,
-   "airlines": [
-    "Ryanair"
-   ],
-   "legs": [
-    {
-     "origin": "WAW",
-     "destination": "ALC",
-     "depart": "2027-03-06T18:40",
-     "arrive": "2027-03-06T22:10",
-     "carrier": "Ryanair",
-     "flight_no": "FR6108"
-    },
-    {
-     "origin": "ALC",
-     "destination": "WAW",
-     "depart": "2027-03-11T07:15",
-     "arrive": "2027-03-11T10:35",
-     "carrier": "Ryanair",
-     "flight_no": "FR6072"
-    }
-   ],
-   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-03-06&originIata=WAW&destinationIata=ALC&dateIn=2027-03-11&isReturn=true",
-   "note": "",
-   "level": "",
-   "reasons": [],
-   "distance_km": 2269,
-   "kind": "rt"
-  },
-  {
-   "source": "ryanair",
    "origin": "BZG",
    "destination": "BRS",
    "price": 89.18,
@@ -10182,41 +9999,72 @@
   },
   {
    "source": "ryanair",
-   "origin": "RZE",
-   "destination": "BRS",
-   "price": 220.7,
-   "depart": "2027-03-05T13:30",
-   "return_date": "2027-03-07T06:00",
+   "origin": "WMI",
+   "destination": "FAO",
+   "price": 177.0,
+   "depart": "2027-03-28T19:45",
+   "return_date": null,
    "currency": "PLN",
-   "dest_name": "Bristol",
-   "dest_country": "Wielka Brytania",
+   "dest_name": "Faro",
+   "dest_country": "Portugalia",
    "stops": 0,
    "airlines": [
     "Ryanair"
    ],
    "legs": [
     {
-     "origin": "RZE",
-     "destination": "BRS",
-     "depart": "2027-03-05T13:30",
-     "arrive": "2027-03-05T15:20",
+     "origin": "WMI",
+     "destination": "FAO",
+     "depart": "2027-03-28T19:45",
+     "arrive": "2027-03-28T22:50",
      "carrier": "Ryanair",
-     "flight_no": "FR8225"
-    },
-    {
-     "origin": "BRS",
-     "destination": "RZE",
-     "depart": "2027-03-07T06:00",
-     "arrive": "2027-03-07T09:40",
-     "carrier": "Ryanair",
-     "flight_no": "FR8224"
+     "flight_no": "FR6247"
     }
    ],
-   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-03-05&originIata=RZE&destinationIata=BRS&dateIn=2027-03-07&isReturn=true",
+   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-03-28&originIata=WMI&destinationIata=FAO&isReturn=false",
    "note": "",
    "level": "",
    "reasons": [],
-   "distance_km": 1738,
+   "distance_km": 2807,
+   "kind": "ow"
+  },
+  {
+   "source": "ryanair",
+   "origin": "WMI",
+   "destination": "AGP",
+   "price": 332.13,
+   "depart": "2027-03-29T13:15",
+   "return_date": "2027-04-07T20:10",
+   "currency": "PLN",
+   "dest_name": "Malaga",
+   "dest_country": "Hiszpania",
+   "stops": 0,
+   "airlines": [
+    "Ryanair"
+   ],
+   "legs": [
+    {
+     "origin": "WMI",
+     "destination": "AGP",
+     "depart": "2027-03-29T13:15",
+     "arrive": "2027-03-29T17:15",
+     "carrier": "Ryanair",
+     "flight_no": "FR4060"
+    },
+    {
+     "origin": "AGP",
+     "destination": "WMI",
+     "depart": "2027-04-07T20:10",
+     "arrive": "2027-04-07T23:59",
+     "carrier": "Ryanair",
+     "flight_no": "FR4059"
+    }
+   ],
+   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-03-29&originIata=WMI&destinationIata=AGP&dateIn=2027-04-07&isReturn=true",
+   "note": "",
+   "level": "",
+   "reasons": [],
+   "distance_km": 2629,
    "kind": "rt"
   },
   {
@@ -10407,14 +10255,84 @@
   },
   {
    "source": "ryanair",
-   "origin": "WMI",
-   "destination": "FAO",
-   "price": 181.46,
-   "depart": "2027-03-28T19:45",
+   "origin": "KRK",
+   "destination": "SNN",
+   "price": 129.33,
+   "depart": "2027-03-19T06:05",
    "return_date": null,
    "currency": "PLN",
-   "dest_name": "Faro",
-   "dest_country": "Portugalia",
+   "dest_name": "Shannon",
+   "dest_country": "Irlandia",
+   "stops": 0,
+   "airlines": [
+    "Ryanair"
+   ],
+   "legs": [
+    {
+     "origin": "KRK",
+     "destination": "SNN",
+     "depart": "2027-03-19T06:05",
+     "arrive": "2027-03-19T08:20",
+     "carrier": "Ryanair",
+     "flight_no": "FR3356"
+    }
+   ],
+   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-03-19&originIata=KRK&destinationIata=SNN&isReturn=false",
+   "note": "",
+   "level": "",
+   "reasons": [],
+   "distance_km": 1999,
+   "kind": "ow"
+  },
+  {
+   "source": "ryanair",
+   "origin": "RZE",
+   "destination": "BRS",
+   "price": 225.16,
+   "depart": "2027-03-05T13:30",
+   "return_date": "2027-03-07T06:00",
+   "currency": "PLN",
+   "dest_name": "Bristol",
+   "dest_country": "Wielka Brytania",
+   "stops": 0,
+   "airlines": [
+    "Ryanair"
+   ],
+   "legs": [
+    {
+     "origin": "RZE",
+     "destination": "BRS",
+     "depart": "2027-03-05T13:30",
+     "arrive": "2027-03-05T15:20",
+     "carrier": "Ryanair",
+     "flight_no": "FR8225"
+    },
+    {
+     "origin": "BRS",
+     "destination": "RZE",
+     "depart": "2027-03-07T06:00",
+     "arrive": "2027-03-07T09:40",
+     "carrier": "Ryanair",
+     "flight_no": "FR8224"
+    }
+   ],
+   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-03-05&originIata=RZE&destinationIata=BRS&dateIn=2027-03-07&isReturn=true",
+   "note": "",
+   "level": "",
+   "reasons": [],
+   "distance_km": 1738,
+   "kind": "rt"
+  },
+  {
+   "source": "ryanair",
+   "origin": "WMI",
+   "destination": "BHX",
+   "price": 196.07,
+   "depart": "2027-03-12T17:05",
+   "return_date": "2027-03-15T06:30",
+   "currency": "PLN",
+   "dest_name": "Birmingham",
+   "dest_country": "Wielka Brytania",
    "stops": 0,
    "airlines": [
     "Ryanair"
@@ -10422,19 +10340,66 @@
    "legs": [
     {
      "origin": "WMI",
-     "destination": "FAO",
-     "depart": "2027-03-28T19:45",
-     "arrive": "2027-03-28T22:50",
+     "destination": "BHX",
+     "depart": "2027-03-12T17:05",
+     "arrive": "2027-03-12T18:45",
      "carrier": "Ryanair",
-     "flight_no": "FR6247"
+     "flight_no": "FR8084"
+    },
+    {
+     "origin": "BHX",
+     "destination": "WMI",
+     "depart": "2027-03-15T06:30",
+     "arrive": "2027-03-15T09:55",
+     "carrier": "Ryanair",
+     "flight_no": "FR8083"
     }
    ],
-   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-03-28&originIata=WMI&destinationIata=FAO&isReturn=false",
+   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-03-12&originIata=WMI&destinationIata=BHX&dateIn=2027-03-15&isReturn=true",
    "note": "",
    "level": "",
    "reasons": [],
-   "distance_km": 2807,
-   "kind": "ow"
+   "distance_km": 1511,
+   "kind": "rt"
+  },
+  {
+   "source": "ryanair",
+   "origin": "WAW",
+   "destination": "PFO",
+   "price": 279.27,
+   "depart": "2027-03-21T18:30",
+   "return_date": "2027-03-26T06:20",
+   "currency": "PLN",
+   "dest_name": "Pafos",
+   "dest_country": "Cypr",
+   "stops": 0,
+   "airlines": [
+    "Ryanair"
+   ],
+   "legs": [
+    {
+     "origin": "WAW",
+     "destination": "PFO",
+     "depart": "2027-03-21T18:30",
+     "arrive": "2027-03-21T22:45",
+     "carrier": "Ryanair",
+     "flight_no": "FR5881"
+    },
+    {
+     "origin": "PFO",
+     "destination": "WAW",
+     "depart": "2027-03-26T06:20",
+     "arrive": "2027-03-26T08:45",
+     "carrier": "Ryanair",
+     "flight_no": "FR5880"
+    }
+   ],
+   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-03-21&originIata=WAW&destinationIata=PFO&dateIn=2027-03-26&isReturn=true",
+   "note": "",
+   "level": "",
+   "reasons": [],
+   "distance_km": 2145,
+   "kind": "rt"
   },
   {
    "source": "ryanair",
@@ -10694,45 +10659,6 @@
   },
   {
    "source": "ryanair",
-   "origin": "WMI",
-   "destination": "AGP",
-   "price": 362.0,
-   "depart": "2027-04-05T13:15",
-   "return_date": "2027-04-07T20:10",
-   "currency": "PLN",
-   "dest_name": "Malaga",
-   "dest_country": "Hiszpania",
-   "stops": 0,
-   "airlines": [
-    "Ryanair"
-   ],
-   "legs": [
-    {
-     "origin": "WMI",
-     "destination": "AGP",
-     "depart": "2027-04-05T13:15",
-     "arrive": "2027-04-05T17:15",
-     "carrier": "Ryanair",
-     "flight_no": "FR4060"
-    },
-    {
-     "origin": "AGP",
-     "destination": "WMI",
-     "depart": "2027-04-07T20:10",
-     "arrive": "2027-04-07T23:59",
-     "carrier": "Ryanair",
-     "flight_no": "FR4059"
-    }
-   ],
-   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-04-05&originIata=WMI&destinationIata=AGP&dateIn=2027-04-07&isReturn=true",
-   "note": "",
-   "level": "",
-   "reasons": [],
-   "distance_km": 2629,
-   "kind": "rt"
-  },
-  {
-   "source": "ryanair",
    "origin": "KTW",
    "destination": "MLA",
    "price": 115.95,
@@ -10799,6 +10725,45 @@
    "level": "",
    "reasons": [],
    "distance_km": 2145,
+   "kind": "rt"
+  },
+  {
+   "source": "ryanair",
+   "origin": "WMI",
+   "destination": "AGP",
+   "price": 366.46,
+   "depart": "2027-04-05T13:15",
+   "return_date": "2027-04-07T20:10",
+   "currency": "PLN",
+   "dest_name": "Malaga",
+   "dest_country": "Hiszpania",
+   "stops": 0,
+   "airlines": [
+    "Ryanair"
+   ],
+   "legs": [
+    {
+     "origin": "WMI",
+     "destination": "AGP",
+     "depart": "2027-04-05T13:15",
+     "arrive": "2027-04-05T17:15",
+     "carrier": "Ryanair",
+     "flight_no": "FR4060"
+    },
+    {
+     "origin": "AGP",
+     "destination": "WMI",
+     "depart": "2027-04-07T20:10",
+     "arrive": "2027-04-07T23:59",
+     "carrier": "Ryanair",
+     "flight_no": "FR4059"
+    }
+   ],
+   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-04-05&originIata=WMI&destinationIata=AGP&dateIn=2027-04-07&isReturn=true",
+   "note": "",
+   "level": "",
+   "reasons": [],
+   "distance_km": 2629,
    "kind": "rt"
   },
   {
@@ -10904,6 +10869,45 @@
   },
   {
    "source": "ryanair",
+   "origin": "WAW",
+   "destination": "LPL",
+   "price": 228.25,
+   "depart": "2027-04-01T11:35",
+   "return_date": "2027-04-09T14:20",
+   "currency": "PLN",
+   "dest_name": "Liverpool",
+   "dest_country": "Wielka Brytania",
+   "stops": 0,
+   "airlines": [
+    "Ryanair"
+   ],
+   "legs": [
+    {
+     "origin": "WAW",
+     "destination": "LPL",
+     "depart": "2027-04-01T11:35",
+     "arrive": "2027-04-01T13:15",
+     "carrier": "Ryanair",
+     "flight_no": "FR1108"
+    },
+    {
+     "origin": "LPL",
+     "destination": "WAW",
+     "depart": "2027-04-09T14:20",
+     "arrive": "2027-04-09T18:00",
+     "carrier": "Ryanair",
+     "flight_no": "FR1107"
+    }
+   ],
+   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-04-01&originIata=WAW&destinationIata=LPL&dateIn=2027-04-09&isReturn=true",
+   "note": "",
+   "level": "",
+   "reasons": [],
+   "distance_km": 1600,
+   "kind": "rt"
+  },
+  {
+   "source": "ryanair",
    "origin": "WMI",
    "destination": "PFO",
    "price": 156.1,
@@ -10963,45 +10967,6 @@
    "reasons": [],
    "distance_km": 2247,
    "kind": "ow"
-  },
-  {
-   "source": "ryanair",
-   "origin": "WAW",
-   "destination": "LPL",
-   "price": 232.71,
-   "depart": "2027-04-01T11:35",
-   "return_date": "2027-04-09T14:20",
-   "currency": "PLN",
-   "dest_name": "Liverpool",
-   "dest_country": "Wielka Brytania",
-   "stops": 0,
-   "airlines": [
-    "Ryanair"
-   ],
-   "legs": [
-    {
-     "origin": "WAW",
-     "destination": "LPL",
-     "depart": "2027-04-01T11:35",
-     "arrive": "2027-04-01T13:15",
-     "carrier": "Ryanair",
-     "flight_no": "FR1108"
-    },
-    {
-     "origin": "LPL",
-     "destination": "WAW",
-     "depart": "2027-04-09T14:20",
-     "arrive": "2027-04-09T18:00",
-     "carrier": "Ryanair",
-     "flight_no": "FR1107"
-    }
-   ],
-   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-04-01&originIata=WAW&destinationIata=LPL&dateIn=2027-04-09&isReturn=true",
-   "note": "",
-   "level": "",
-   "reasons": [],
-   "distance_km": 1600,
-   "kind": "rt"
   },
   {
    "source": "ryanair",
@@ -11192,37 +11157,6 @@
   {
    "source": "ryanair",
    "origin": "KRK",
-   "destination": "FAO",
-   "price": 200.71,
-   "depart": "2027-04-21T19:55",
-   "return_date": null,
-   "currency": "PLN",
-   "dest_name": "Faro",
-   "dest_country": "Portugalia",
-   "stops": 0,
-   "airlines": [
-    "Ryanair"
-   ],
-   "legs": [
-    {
-     "origin": "KRK",
-     "destination": "FAO",
-     "depart": "2027-04-21T19:55",
-     "arrive": "2027-04-21T22:55",
-     "carrier": "Ryanair",
-     "flight_no": "FR2839"
-    }
-   ],
-   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-04-21&originIata=KRK&destinationIata=FAO&isReturn=false",
-   "note": "",
-   "level": "",
-   "reasons": [],
-   "distance_km": 2643,
-   "kind": "ow"
-  },
-  {
-   "source": "ryanair",
-   "origin": "KRK",
    "destination": "PFO",
    "price": 151.64,
    "depart": "2027-04-02T17:45",
@@ -11256,7 +11190,7 @@
    "origin": "WAW",
    "destination": "ALC",
    "price": 346.5,
-   "depart": "2027-04-07T18:40",
+   "depart": "2027-04-06T21:05",
    "return_date": "2027-04-15T07:45",
    "currency": "PLN",
    "dest_name": "Alicante",
@@ -11269,8 +11203,8 @@
     {
      "origin": "WAW",
      "destination": "ALC",
-     "depart": "2027-04-07T18:40",
-     "arrive": "2027-04-07T22:10",
+     "depart": "2027-04-06T21:05",
+     "arrive": "2027-04-07T00:35",
      "carrier": "Ryanair",
      "flight_no": "FR6073"
     },
@@ -11283,43 +11217,12 @@
      "flight_no": "FR6107"
     }
    ],
-   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-04-07&originIata=WAW&destinationIata=ALC&dateIn=2027-04-15&isReturn=true",
+   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-04-06&originIata=WAW&destinationIata=ALC&dateIn=2027-04-15&isReturn=true",
    "note": "",
    "level": "",
    "reasons": [],
    "distance_km": 2269,
    "kind": "rt"
-  },
-  {
-   "source": "ryanair",
-   "origin": "GDN",
-   "destination": "ZAD",
-   "price": 89.18,
-   "depart": "2027-04-13T14:35",
-   "return_date": null,
-   "currency": "PLN",
-   "dest_name": "Zadar",
-   "dest_country": "Chorwacja",
-   "stops": 0,
-   "airlines": [
-    "Ryanair"
-   ],
-   "legs": [
-    {
-     "origin": "GDN",
-     "destination": "ZAD",
-     "depart": "2027-04-13T14:35",
-     "arrive": "2027-04-13T16:35",
-     "carrier": "Ryanair",
-     "flight_no": "FR8273"
-    }
-   ],
-   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-04-13&originIata=GDN&destinationIata=ZAD&isReturn=false",
-   "note": "",
-   "level": "",
-   "reasons": [],
-   "distance_km": 1165,
-   "kind": "ow"
   },
   {
    "source": "ryanair",
@@ -11517,41 +11420,10 @@
   },
   {
    "source": "ryanair",
-   "origin": "WRO",
-   "destination": "MAD",
-   "price": 156.1,
-   "depart": "2027-04-07T19:15",
-   "return_date": null,
-   "currency": "PLN",
-   "dest_name": "Madryt",
-   "dest_country": "Hiszpania",
-   "stops": 0,
-   "airlines": [
-    "Ryanair"
-   ],
-   "legs": [
-    {
-     "origin": "WRO",
-     "destination": "MAD",
-     "depart": "2027-04-07T19:15",
-     "arrive": "2027-04-07T22:40",
-     "carrier": "Ryanair",
-     "flight_no": "FR998"
-    }
-   ],
-   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-04-07&originIata=WRO&destinationIata=MAD&isReturn=false",
-   "note": "",
-   "level": "",
-   "reasons": [],
-   "distance_km": 1965,
-   "kind": "ow"
-  },
-  {
-   "source": "ryanair",
    "origin": "WAW",
    "destination": "ALC",
    "price": 180.5,
-   "depart": "2027-04-07T18:40",
+   "depart": "2027-04-06T21:05",
    "return_date": null,
    "currency": "PLN",
    "dest_name": "Alicante",
@@ -11564,13 +11436,13 @@
     {
      "origin": "WAW",
      "destination": "ALC",
-     "depart": "2027-04-07T18:40",
-     "arrive": "2027-04-07T22:10",
+     "depart": "2027-04-06T21:05",
+     "arrive": "2027-04-07T00:35",
      "carrier": "Ryanair",
      "flight_no": "FR6073"
     }
    ],
-   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-04-07&originIata=WAW&destinationIata=ALC&isReturn=false",
+   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-04-06&originIata=WAW&destinationIata=ALC&isReturn=false",
    "note": "",
    "level": "",
    "reasons": [],
@@ -11714,7 +11586,7 @@
    "origin": "KRK",
    "destination": "GRO",
    "price": 128.0,
-   "depart": "2027-04-19T17:45",
+   "depart": "2027-04-26T17:45",
    "return_date": null,
    "currency": "PLN",
    "dest_name": "Girona",
@@ -11727,13 +11599,13 @@
     {
      "origin": "KRK",
      "destination": "GRO",
-     "depart": "2027-04-19T17:45",
-     "arrive": "2027-04-19T20:20",
+     "depart": "2027-04-26T17:45",
+     "arrive": "2027-04-26T20:20",
      "carrier": "Ryanair",
      "flight_no": "FR8672"
     }
    ],
-   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-04-19&originIata=KRK&destinationIata=GRO&isReturn=false",
+   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-04-26&originIata=KRK&destinationIata=GRO&isReturn=false",
    "note": "",
    "level": "",
    "reasons": [],
@@ -11777,6 +11649,45 @@
    "level": "",
    "reasons": [],
    "distance_km": 1491,
+   "kind": "rt"
+  },
+  {
+   "source": "ryanair",
+   "origin": "KTW",
+   "destination": "ALC",
+   "price": 332.25,
+   "depart": "2027-04-07T16:25",
+   "return_date": "2027-04-09T10:10",
+   "currency": "PLN",
+   "dest_name": "Alicante",
+   "dest_country": "Hiszpania",
+   "stops": 0,
+   "airlines": [
+    "Ryanair"
+   ],
+   "legs": [
+    {
+     "origin": "KTW",
+     "destination": "ALC",
+     "depart": "2027-04-07T16:25",
+     "arrive": "2027-04-07T19:40",
+     "carrier": "Ryanair",
+     "flight_no": "FR3596"
+    },
+    {
+     "origin": "ALC",
+     "destination": "KTW",
+     "depart": "2027-04-09T10:10",
+     "arrive": "2027-04-09T13:15",
+     "carrier": "Ryanair",
+     "flight_no": "FR3597"
+    }
+   ],
+   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-04-07&originIata=KTW&destinationIata=ALC&dateIn=2027-04-09&isReturn=true",
+   "note": "",
+   "level": "",
+   "reasons": [],
+   "distance_km": 2056,
    "kind": "rt"
   },
   {
@@ -12003,45 +11914,6 @@
    "reasons": [],
    "distance_km": 2609,
    "kind": "ow"
-  },
-  {
-   "source": "ryanair",
-   "origin": "KTW",
-   "destination": "ALC",
-   "price": 336.71,
-   "depart": "2027-04-07T16:25",
-   "return_date": "2027-04-09T10:10",
-   "currency": "PLN",
-   "dest_name": "Alicante",
-   "dest_country": "Hiszpania",
-   "stops": 0,
-   "airlines": [
-    "Ryanair"
-   ],
-   "legs": [
-    {
-     "origin": "KTW",
-     "destination": "ALC",
-     "depart": "2027-04-07T16:25",
-     "arrive": "2027-04-07T19:40",
-     "carrier": "Ryanair",
-     "flight_no": "FR3596"
-    },
-    {
-     "origin": "ALC",
-     "destination": "KTW",
-     "depart": "2027-04-09T10:10",
-     "arrive": "2027-04-09T13:15",
-     "carrier": "Ryanair",
-     "flight_no": "FR3597"
-    }
-   ],
-   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-04-07&originIata=KTW&destinationIata=ALC&dateIn=2027-04-09&isReturn=true",
-   "note": "",
-   "level": "",
-   "reasons": [],
-   "distance_km": 2056,
-   "kind": "rt"
   },
   {
    "source": "ryanair",
@@ -12348,37 +12220,6 @@
   },
   {
    "source": "ryanair",
-   "origin": "SZZ",
-   "destination": "LPL",
-   "price": 98.0,
-   "depart": "2027-04-22T16:25",
-   "return_date": null,
-   "currency": "PLN",
-   "dest_name": "Liverpool",
-   "dest_country": "Wielka Brytania",
-   "stops": 0,
-   "airlines": [
-    "Ryanair"
-   ],
-   "legs": [
-    {
-     "origin": "SZZ",
-     "destination": "LPL",
-     "depart": "2027-04-22T16:25",
-     "arrive": "2027-04-22T17:30",
-     "carrier": "Ryanair",
-     "flight_no": "FR9677"
-    }
-   ],
-   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-04-22&originIata=SZZ&destinationIata=LPL&isReturn=false",
-   "note": "",
-   "level": "",
-   "reasons": [],
-   "distance_km": 1172,
-   "kind": "ow"
-  },
-  {
-   "source": "ryanair",
    "origin": "WMI",
    "destination": "SNN",
    "price": 166.0,
@@ -12581,37 +12422,6 @@
   },
   {
    "source": "ryanair",
-   "origin": "GDN",
-   "destination": "ALC",
-   "price": 194.17,
-   "depart": "2027-04-07T17:10",
-   "return_date": null,
-   "currency": "PLN",
-   "dest_name": "Alicante",
-   "dest_country": "Hiszpania",
-   "stops": 0,
-   "airlines": [
-    "Ryanair"
-   ],
-   "legs": [
-    {
-     "origin": "GDN",
-     "destination": "ALC",
-     "depart": "2027-04-07T17:10",
-     "arrive": "2027-04-07T20:45",
-     "carrier": "Ryanair",
-     "flight_no": "FR1425"
-    }
-   ],
-   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-04-07&originIata=GDN&destinationIata=ALC&isReturn=false",
-   "note": "",
-   "level": "",
-   "reasons": [],
-   "distance_km": 2294,
-   "kind": "ow"
-  },
-  {
-   "source": "ryanair",
    "origin": "LCJ",
    "destination": "AGP",
    "price": 213.0,
@@ -12640,45 +12450,6 @@
    "reasons": [],
    "distance_km": 2514,
    "kind": "ow"
-  },
-  {
-   "source": "ryanair",
-   "origin": "KTW",
-   "destination": "MAN",
-   "price": 255.49,
-   "depart": "2027-04-15T16:35",
-   "return_date": "2027-04-22T12:45",
-   "currency": "PLN",
-   "dest_name": "Manchester",
-   "dest_country": "Wielka Brytania",
-   "stops": 0,
-   "airlines": [
-    "Ryanair"
-   ],
-   "legs": [
-    {
-     "origin": "KTW",
-     "destination": "MAN",
-     "depart": "2027-04-15T16:35",
-     "arrive": "2027-04-15T18:10",
-     "carrier": "Ryanair",
-     "flight_no": "FR6403"
-    },
-    {
-     "origin": "MAN",
-     "destination": "KTW",
-     "depart": "2027-04-22T12:45",
-     "arrive": "2027-04-22T16:10",
-     "carrier": "Ryanair",
-     "flight_no": "FR6404"
-    }
-   ],
-   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-04-15&originIata=KTW&destinationIata=MAN&dateIn=2027-04-22&isReturn=true",
-   "note": "",
-   "level": "",
-   "reasons": [],
-   "distance_km": 1493,
-   "kind": "rt"
   },
   {
    "source": "ryanair",
@@ -12806,6 +12577,37 @@
   },
   {
    "source": "ryanair",
+   "origin": "GDN",
+   "destination": "ALC",
+   "price": 198.63,
+   "depart": "2027-04-07T17:10",
+   "return_date": null,
+   "currency": "PLN",
+   "dest_name": "Alicante",
+   "dest_country": "Hiszpania",
+   "stops": 0,
+   "airlines": [
+    "Ryanair"
+   ],
+   "legs": [
+    {
+     "origin": "GDN",
+     "destination": "ALC",
+     "depart": "2027-04-07T17:10",
+     "arrive": "2027-04-07T20:45",
+     "carrier": "Ryanair",
+     "flight_no": "FR1425"
+    }
+   ],
+   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-04-07&originIata=GDN&destinationIata=ALC&isReturn=false",
+   "note": "",
+   "level": "",
+   "reasons": [],
+   "distance_km": 2294,
+   "kind": "ow"
+  },
+  {
+   "source": "ryanair",
    "origin": "KRK",
    "destination": "TLS",
    "price": 136.0,
@@ -12907,6 +12709,45 @@
   },
   {
    "source": "ryanair",
+   "origin": "KTW",
+   "destination": "MAN",
+   "price": 259.95,
+   "depart": "2027-04-15T16:35",
+   "return_date": "2027-04-22T12:45",
+   "currency": "PLN",
+   "dest_name": "Manchester",
+   "dest_country": "Wielka Brytania",
+   "stops": 0,
+   "airlines": [
+    "Ryanair"
+   ],
+   "legs": [
+    {
+     "origin": "KTW",
+     "destination": "MAN",
+     "depart": "2027-04-15T16:35",
+     "arrive": "2027-04-15T18:10",
+     "carrier": "Ryanair",
+     "flight_no": "FR6403"
+    },
+    {
+     "origin": "MAN",
+     "destination": "KTW",
+     "depart": "2027-04-22T12:45",
+     "arrive": "2027-04-22T16:10",
+     "carrier": "Ryanair",
+     "flight_no": "FR6404"
+    }
+   ],
+   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-04-15&originIata=KTW&destinationIata=MAN&dateIn=2027-04-22&isReturn=true",
+   "note": "",
+   "level": "",
+   "reasons": [],
+   "distance_km": 1493,
+   "kind": "rt"
+  },
+  {
+   "source": "ryanair",
    "origin": "KRK",
    "destination": "MLA",
    "price": 142.71,
@@ -12977,6 +12818,45 @@
   },
   {
    "source": "ryanair",
+   "origin": "GDN",
+   "destination": "ALC",
+   "price": 400.33,
+   "depart": "2027-04-13T16:15",
+   "return_date": "2027-04-21T21:20",
+   "currency": "PLN",
+   "dest_name": "Alicante",
+   "dest_country": "Hiszpania",
+   "stops": 0,
+   "airlines": [
+    "Ryanair"
+   ],
+   "legs": [
+    {
+     "origin": "GDN",
+     "destination": "ALC",
+     "depart": "2027-04-13T16:15",
+     "arrive": "2027-04-13T19:50",
+     "carrier": "Ryanair",
+     "flight_no": "FR1425"
+    },
+    {
+     "origin": "ALC",
+     "destination": "GDN",
+     "depart": "2027-04-21T21:20",
+     "arrive": "2027-04-22T00:50",
+     "carrier": "Ryanair",
+     "flight_no": "FR1426"
+    }
+   ],
+   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-04-13&originIata=GDN&destinationIata=ALC&dateIn=2027-04-21&isReturn=true",
+   "note": "",
+   "level": "",
+   "reasons": [],
+   "distance_km": 2294,
+   "kind": "rt"
+  },
+  {
+   "source": "ryanair",
    "origin": "WMI",
    "destination": "BGY",
    "price": 191.18,
@@ -13013,6 +12893,37 @@
    "reasons": [],
    "distance_km": 1095,
    "kind": "rt"
+  },
+  {
+   "source": "ryanair",
+   "origin": "SZZ",
+   "destination": "LPL",
+   "price": 102.46,
+   "depart": "2027-04-22T16:25",
+   "return_date": null,
+   "currency": "PLN",
+   "dest_name": "Liverpool",
+   "dest_country": "Wielka Brytania",
+   "stops": 0,
+   "airlines": [
+    "Ryanair"
+   ],
+   "legs": [
+    {
+     "origin": "SZZ",
+     "destination": "LPL",
+     "depart": "2027-04-22T16:25",
+     "arrive": "2027-04-22T17:30",
+     "carrier": "Ryanair",
+     "flight_no": "FR9677"
+    }
+   ],
+   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-04-22&originIata=SZZ&destinationIata=LPL&isReturn=false",
+   "note": "",
+   "level": "",
+   "reasons": [],
+   "distance_km": 1172,
+   "kind": "ow"
   },
   {
    "source": "ryanair",
@@ -13083,6 +12994,68 @@
    "reasons": [],
    "distance_km": 1020,
    "kind": "rt"
+  },
+  {
+   "source": "ryanair",
+   "origin": "KRK",
+   "destination": "CDT",
+   "price": 165.02,
+   "depart": "2027-04-14T05:55",
+   "return_date": null,
+   "currency": "PLN",
+   "dest_name": "Castellon",
+   "dest_country": "Hiszpania",
+   "stops": 0,
+   "airlines": [
+    "Ryanair"
+   ],
+   "legs": [
+    {
+     "origin": "KRK",
+     "destination": "CDT",
+     "depart": "2027-04-14T05:55",
+     "arrive": "2027-04-14T09:00",
+     "carrier": "Ryanair",
+     "flight_no": "FR9017"
+    }
+   ],
+   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-04-14&originIata=KRK&destinationIata=CDT&isReturn=false",
+   "note": "",
+   "level": "",
+   "reasons": [],
+   "distance_km": 1886,
+   "kind": "ow"
+  },
+  {
+   "source": "ryanair",
+   "origin": "POZ",
+   "destination": "SNN",
+   "price": 151.64,
+   "depart": "2027-04-08T16:00",
+   "return_date": null,
+   "currency": "PLN",
+   "dest_name": "Shannon",
+   "dest_country": "Irlandia",
+   "stops": 0,
+   "airlines": [
+    "Ryanair"
+   ],
+   "legs": [
+    {
+     "origin": "POZ",
+     "destination": "SNN",
+     "depart": "2027-04-08T16:00",
+     "arrive": "2027-04-08T17:50",
+     "carrier": "Ryanair",
+     "flight_no": "FR4984"
+    }
+   ],
+   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-04-08&originIata=POZ&destinationIata=SNN&isReturn=false",
+   "note": "",
+   "level": "",
+   "reasons": [],
+   "distance_km": 1731,
+   "kind": "ow"
   },
   {
    "source": "ryanair",
@@ -13179,6 +13152,37 @@
   },
   {
    "source": "ryanair",
+   "origin": "WMI",
+   "destination": "MAD",
+   "price": 162.0,
+   "depart": "2027-05-19T13:30",
+   "return_date": null,
+   "currency": "PLN",
+   "dest_name": "Madryt",
+   "dest_country": "Hiszpania",
+   "stops": 0,
+   "airlines": [
+    "Ryanair"
+   ],
+   "legs": [
+    {
+     "origin": "WMI",
+     "destination": "MAD",
+     "depart": "2027-05-19T13:30",
+     "arrive": "2027-05-19T17:10",
+     "carrier": "Ryanair",
+     "flight_no": "FR1063"
+    }
+   ],
+   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-05-19&originIata=WMI&destinationIata=MAD&isReturn=false",
+   "note": "",
+   "level": "",
+   "reasons": [],
+   "distance_km": 2264,
+   "kind": "ow"
+  },
+  {
+   "source": "ryanair",
    "origin": "WAW",
    "destination": "SVQ",
    "price": 382.48,
@@ -13245,37 +13249,6 @@
    "level": "",
    "reasons": [],
    "distance_km": 3476,
-   "kind": "ow"
-  },
-  {
-   "source": "ryanair",
-   "origin": "WMI",
-   "destination": "MAD",
-   "price": 166.46,
-   "depart": "2027-05-19T13:30",
-   "return_date": null,
-   "currency": "PLN",
-   "dest_name": "Madryt",
-   "dest_country": "Hiszpania",
-   "stops": 0,
-   "airlines": [
-    "Ryanair"
-   ],
-   "legs": [
-    {
-     "origin": "WMI",
-     "destination": "MAD",
-     "depart": "2027-05-19T13:30",
-     "arrive": "2027-05-19T17:10",
-     "carrier": "Ryanair",
-     "flight_no": "FR1063"
-    }
-   ],
-   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-05-19&originIata=WMI&destinationIata=MAD&isReturn=false",
-   "note": "",
-   "level": "",
-   "reasons": [],
-   "distance_km": 2264,
    "kind": "ow"
   },
   {
@@ -13369,37 +13342,6 @@
    "level": "",
    "reasons": [],
    "distance_km": 1600,
-   "kind": "ow"
-  },
-  {
-   "source": "ryanair",
-   "origin": "GDN",
-   "destination": "BGY",
-   "price": 90.0,
-   "depart": "2027-05-08T23:00",
-   "return_date": null,
-   "currency": "PLN",
-   "dest_name": "Bergamo",
-   "dest_country": "Włochy",
-   "stops": 0,
-   "airlines": [
-    "Ryanair"
-   ],
-   "legs": [
-    {
-     "origin": "GDN",
-     "destination": "BGY",
-     "depart": "2027-05-08T23:00",
-     "arrive": "2027-05-09T01:05",
-     "carrier": "Ryanair",
-     "flight_no": "FR3279"
-    }
-   ],
-   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-05-08&originIata=GDN&destinationIata=BGY&isReturn=false",
-   "note": "",
-   "level": "",
-   "reasons": [],
-   "distance_km": 1150,
    "kind": "ow"
   },
   {
@@ -13499,7 +13441,7 @@
    "source": "ryanair",
    "origin": "KTW",
    "destination": "STN",
-   "price": 111.46,
+   "price": 107.0,
    "depart": "2027-05-14T23:50",
    "return_date": null,
    "currency": "PLN",
@@ -13621,6 +13563,76 @@
   },
   {
    "source": "ryanair",
+   "origin": "WMI",
+   "destination": "AGP",
+   "price": 226.0,
+   "depart": "2027-05-16T12:45",
+   "return_date": null,
+   "currency": "PLN",
+   "dest_name": "Malaga",
+   "dest_country": "Hiszpania",
+   "stops": 0,
+   "airlines": [
+    "Ryanair"
+   ],
+   "legs": [
+    {
+     "origin": "WMI",
+     "destination": "AGP",
+     "depart": "2027-05-16T12:45",
+     "arrive": "2027-05-16T16:45",
+     "carrier": "Ryanair",
+     "flight_no": "FR4060"
+    }
+   ],
+   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-05-16&originIata=WMI&destinationIata=AGP&isReturn=false",
+   "note": "",
+   "level": "",
+   "reasons": [],
+   "distance_km": 2629,
+   "kind": "ow"
+  },
+  {
+   "source": "ryanair",
+   "origin": "WMI",
+   "destination": "AGP",
+   "price": 452.0,
+   "depart": "2027-05-18T12:55",
+   "return_date": "2027-05-25T17:30",
+   "currency": "PLN",
+   "dest_name": "Malaga",
+   "dest_country": "Hiszpania",
+   "stops": 0,
+   "airlines": [
+    "Ryanair"
+   ],
+   "legs": [
+    {
+     "origin": "WMI",
+     "destination": "AGP",
+     "depart": "2027-05-18T12:55",
+     "arrive": "2027-05-18T16:55",
+     "carrier": "Ryanair",
+     "flight_no": "FR4060"
+    },
+    {
+     "origin": "AGP",
+     "destination": "WMI",
+     "depart": "2027-05-25T17:30",
+     "arrive": "2027-05-25T21:20",
+     "carrier": "Ryanair",
+     "flight_no": "FR4059"
+    }
+   ],
+   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-05-18&originIata=WMI&destinationIata=AGP&dateIn=2027-05-25&isReturn=true",
+   "note": "",
+   "level": "",
+   "reasons": [],
+   "distance_km": 2629,
+   "kind": "rt"
+  },
+  {
+   "source": "ryanair",
    "origin": "KRK",
    "destination": "AGP",
    "price": 422.0,
@@ -13688,76 +13700,6 @@
    "reasons": [],
    "distance_km": 2477,
    "kind": "ow"
-  },
-  {
-   "source": "ryanair",
-   "origin": "WMI",
-   "destination": "AGP",
-   "price": 227.48,
-   "depart": "2027-05-24T13:15",
-   "return_date": null,
-   "currency": "PLN",
-   "dest_name": "Malaga",
-   "dest_country": "Hiszpania",
-   "stops": 0,
-   "airlines": [
-    "Ryanair"
-   ],
-   "legs": [
-    {
-     "origin": "WMI",
-     "destination": "AGP",
-     "depart": "2027-05-24T13:15",
-     "arrive": "2027-05-24T17:15",
-     "carrier": "Ryanair",
-     "flight_no": "FR4060"
-    }
-   ],
-   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-05-24&originIata=WMI&destinationIata=AGP&isReturn=false",
-   "note": "",
-   "level": "",
-   "reasons": [],
-   "distance_km": 2629,
-   "kind": "ow"
-  },
-  {
-   "source": "ryanair",
-   "origin": "WMI",
-   "destination": "AGP",
-   "price": 456.46,
-   "depart": "2027-05-18T12:55",
-   "return_date": "2027-05-25T17:30",
-   "currency": "PLN",
-   "dest_name": "Malaga",
-   "dest_country": "Hiszpania",
-   "stops": 0,
-   "airlines": [
-    "Ryanair"
-   ],
-   "legs": [
-    {
-     "origin": "WMI",
-     "destination": "AGP",
-     "depart": "2027-05-18T12:55",
-     "arrive": "2027-05-18T16:55",
-     "carrier": "Ryanair",
-     "flight_no": "FR4060"
-    },
-    {
-     "origin": "AGP",
-     "destination": "WMI",
-     "depart": "2027-05-25T17:30",
-     "arrive": "2027-05-25T21:20",
-     "carrier": "Ryanair",
-     "flight_no": "FR4059"
-    }
-   ],
-   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-05-18&originIata=WMI&destinationIata=AGP&dateIn=2027-05-25&isReturn=true",
-   "note": "",
-   "level": "",
-   "reasons": [],
-   "distance_km": 2629,
-   "kind": "rt"
   },
   {
    "source": "ryanair",
@@ -14235,6 +14177,37 @@
   {
    "source": "ryanair",
    "origin": "GDN",
+   "destination": "BGY",
+   "price": 107.0,
+   "depart": "2027-05-16T22:45",
+   "return_date": null,
+   "currency": "PLN",
+   "dest_name": "Bergamo",
+   "dest_country": "Włochy",
+   "stops": 0,
+   "airlines": [
+    "Ryanair"
+   ],
+   "legs": [
+    {
+     "origin": "GDN",
+     "destination": "BGY",
+     "depart": "2027-05-16T22:45",
+     "arrive": "2027-05-17T00:50",
+     "carrier": "Ryanair",
+     "flight_no": "FR3279"
+    }
+   ],
+   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-05-16&originIata=GDN&destinationIata=BGY&isReturn=false",
+   "note": "",
+   "level": "",
+   "reasons": [],
+   "distance_km": 1150,
+   "kind": "ow"
+  },
+  {
+   "source": "ryanair",
+   "origin": "GDN",
    "destination": "PFO",
    "price": 227.32,
    "depart": "2027-05-25T15:20",
@@ -14268,7 +14241,7 @@
    "origin": "WMI",
    "destination": "BGY",
    "price": 102.0,
-   "depart": "2027-05-11T18:40",
+   "depart": "2027-05-15T17:25",
    "return_date": null,
    "currency": "PLN",
    "dest_name": "Bergamo",
@@ -14281,13 +14254,13 @@
     {
      "origin": "WMI",
      "destination": "BGY",
-     "depart": "2027-05-11T18:40",
-     "arrive": "2027-05-11T20:40",
+     "depart": "2027-05-15T17:25",
+     "arrive": "2027-05-15T19:25",
      "carrier": "Ryanair",
      "flight_no": "FR3340"
     }
    ],
-   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-05-11&originIata=WMI&destinationIata=BGY&isReturn=false",
+   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-05-15&originIata=WMI&destinationIata=BGY&isReturn=false",
    "note": "",
    "level": "",
    "reasons": [],
@@ -14664,7 +14637,7 @@
    "origin": "GDN",
    "destination": "STN",
    "price": 119.0,
-   "depart": "2027-05-06T20:00",
+   "depart": "2027-05-12T20:45",
    "return_date": null,
    "currency": "PLN",
    "dest_name": "Londyn",
@@ -14677,13 +14650,13 @@
     {
      "origin": "GDN",
      "destination": "STN",
-     "depart": "2027-05-06T20:00",
-     "arrive": "2027-05-06T21:15",
+     "depart": "2027-05-12T20:45",
+     "arrive": "2027-05-12T22:00",
      "carrier": "Ryanair",
-     "flight_no": "FR532"
+     "flight_no": "FR592"
     }
    ],
-   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-05-06&originIata=GDN&destinationIata=STN&isReturn=false",
+   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-05-12&originIata=GDN&destinationIata=STN&isReturn=false",
    "note": "",
    "level": "",
    "reasons": [],
@@ -14820,37 +14793,6 @@
    "level": "",
    "reasons": [],
    "distance_km": 1288,
-   "kind": "ow"
-  },
-  {
-   "source": "ryanair",
-   "origin": "KRK",
-   "destination": "MLA",
-   "price": 160.56,
-   "depart": "2027-05-11T16:10",
-   "return_date": null,
-   "currency": "PLN",
-   "dest_name": "Malta",
-   "dest_country": "Malta",
-   "stops": 0,
-   "airlines": [
-    "Ryanair"
-   ],
-   "legs": [
-    {
-     "origin": "KRK",
-     "destination": "MLA",
-     "depart": "2027-05-11T16:10",
-     "arrive": "2027-05-11T18:45",
-     "carrier": "Ryanair",
-     "flight_no": "FR7115"
-    }
-   ],
-   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-05-11&originIata=KRK&destinationIata=MLA&isReturn=false",
-   "note": "",
-   "level": "",
-   "reasons": [],
-   "distance_km": 1639,
    "kind": "ow"
   },
   {
@@ -15015,45 +14957,6 @@
    "reasons": [],
    "distance_km": 1286,
    "kind": "ow"
-  },
-  {
-   "source": "ryanair",
-   "origin": "KTW",
-   "destination": "TPS",
-   "price": 300.17,
-   "depart": "2027-05-18T09:10",
-   "return_date": "2027-05-25T06:20",
-   "currency": "PLN",
-   "dest_name": "Trapani",
-   "dest_country": "Włochy",
-   "stops": 0,
-   "airlines": [
-    "Ryanair"
-   ],
-   "legs": [
-    {
-     "origin": "KTW",
-     "destination": "TPS",
-     "depart": "2027-05-18T09:10",
-     "arrive": "2027-05-18T11:40",
-     "carrier": "Ryanair",
-     "flight_no": "FR3647"
-    },
-    {
-     "origin": "TPS",
-     "destination": "KTW",
-     "depart": "2027-05-25T06:20",
-     "arrive": "2027-05-25T08:45",
-     "carrier": "Ryanair",
-     "flight_no": "FR3648"
-    }
-   ],
-   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-05-18&originIata=KTW&destinationIata=TPS&dateIn=2027-05-25&isReturn=true",
-   "note": "",
-   "level": "",
-   "reasons": [],
-   "distance_km": 1491,
-   "kind": "rt"
   },
   {
    "source": "ryanair",
@@ -15330,6 +15233,37 @@
   {
    "source": "ryanair",
    "origin": "KRK",
+   "destination": "MLA",
+   "price": 166.83,
+   "depart": "2027-05-05T17:55",
+   "return_date": null,
+   "currency": "PLN",
+   "dest_name": "Malta",
+   "dest_country": "Malta",
+   "stops": 0,
+   "airlines": [
+    "Ryanair"
+   ],
+   "legs": [
+    {
+     "origin": "KRK",
+     "destination": "MLA",
+     "depart": "2027-05-05T17:55",
+     "arrive": "2027-05-05T20:30",
+     "carrier": "Ryanair",
+     "flight_no": "FR7115"
+    }
+   ],
+   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-05-05&originIata=KRK&destinationIata=MLA&isReturn=false",
+   "note": "",
+   "level": "",
+   "reasons": [],
+   "distance_km": 1639,
+   "kind": "ow"
+  },
+  {
+   "source": "ryanair",
+   "origin": "KRK",
    "destination": "EMA",
    "price": 151.64,
    "depart": "2027-05-23T23:35",
@@ -15425,7 +15359,7 @@
    "origin": "KTW",
    "destination": "TPS",
    "price": 153.0,
-   "depart": "2027-05-15T12:55",
+   "depart": "2027-05-18T09:10",
    "return_date": null,
    "currency": "PLN",
    "dest_name": "Trapani",
@@ -15438,13 +15372,13 @@
     {
      "origin": "KTW",
      "destination": "TPS",
-     "depart": "2027-05-15T12:55",
-     "arrive": "2027-05-15T15:25",
+     "depart": "2027-05-18T09:10",
+     "arrive": "2027-05-18T11:40",
      "carrier": "Ryanair",
      "flight_no": "FR3647"
     }
    ],
-   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-05-15&originIata=KTW&destinationIata=TPS&isReturn=false",
+   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-05-18&originIata=KTW&destinationIata=TPS&isReturn=false",
    "note": "",
    "level": "",
    "reasons": [],
@@ -15488,6 +15422,45 @@
    "level": "",
    "reasons": [],
    "distance_km": 2514,
+   "kind": "rt"
+  },
+  {
+   "source": "ryanair",
+   "origin": "KTW",
+   "destination": "TPS",
+   "price": 308.99,
+   "depart": "2027-05-18T09:10",
+   "return_date": "2027-05-25T06:20",
+   "currency": "PLN",
+   "dest_name": "Trapani",
+   "dest_country": "Włochy",
+   "stops": 0,
+   "airlines": [
+    "Ryanair"
+   ],
+   "legs": [
+    {
+     "origin": "KTW",
+     "destination": "TPS",
+     "depart": "2027-05-18T09:10",
+     "arrive": "2027-05-18T11:40",
+     "carrier": "Ryanair",
+     "flight_no": "FR3647"
+    },
+    {
+     "origin": "TPS",
+     "destination": "KTW",
+     "depart": "2027-05-25T06:20",
+     "arrive": "2027-05-25T08:45",
+     "carrier": "Ryanair",
+     "flight_no": "FR3648"
+    }
+   ],
+   "url": "https://www.ryanair.com/pl/pl/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-05-18&originIata=KTW&destinationIata=TPS&dateIn=2027-05-25&isReturn=true",
+   "note": "",
+   "level": "",
+   "reasons": [],
+   "distance_km": 1491,
    "kind": "rt"
   },
   {
