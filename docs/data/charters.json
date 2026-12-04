@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T11:56:07+01:00",
+ "updated": "2026-12-04T12:54:46+01:00",
  "items": [
   {
    "source": "rainbow",
@@ -18,10 +18,10 @@
    "name": "Antalya",
    "country": "Turcja",
    "type": "w obie strony za osobę",
-   "price": 549.0,
+   "price": 499.0,
    "url": "https://r.pl/bilety-czarterowe/turcja/antalya",
    "prev_price": 549.0,
-   "drop": 0.0
+   "drop": 0.091
   },
   {
    "source": "rainbow",
@@ -43,17 +43,6 @@
    "price": 650.0,
    "url": "https://r.pl/bilety-czarterowe/tunezja/djerba",
    "prev_price": 650.0,
-   "drop": 0.0
-  },
-  {
-   "source": "rainbow",
-   "slug": "turcja/istambul",
-   "name": "Stambuł",
-   "country": "Turcja",
-   "type": "w obie strony za osobę",
-   "price": 707.0,
-   "url": "https://r.pl/bilety-czarterowe/turcja/istambul",
-   "prev_price": 707.0,
    "drop": 0.0
   },
   {
@@ -86,8 +75,8 @@
    "type": "w obie strony za osobę",
    "price": 949.0,
    "url": "https://r.pl/bilety-czarterowe/wyspy-zielonego-przyladka/espargos",
-   "prev_price": 999.0,
-   "drop": 0.05
+   "prev_price": 949.0,
+   "drop": 0.0
   },
   {
    "source": "rainbow",
@@ -99,6 +88,17 @@
    "url": "https://r.pl/bilety-czarterowe/hiszpania/puerto-del-rosario",
    "prev_price": 949.0,
    "drop": 0.0
+  },
+  {
+   "source": "rainbow",
+   "slug": "turcja/istambul",
+   "name": "Stambuł",
+   "country": "Turcja",
+   "type": "w obie strony za osobę",
+   "price": 999.0,
+   "url": "https://r.pl/bilety-czarterowe/turcja/istambul",
+   "prev_price": 707.0,
+   "drop": -0.413
   },
   {
    "source": "rainbow",
@@ -130,18 +130,7 @@
    "type": "w obie strony za osobę",
    "price": 1170.0,
    "url": "https://r.pl/bilety-czarterowe/hiszpania/teneryfa",
-   "prev_price": 1199.0,
-   "drop": 0.024
-  },
-  {
-   "source": "rainbow",
-   "slug": "wlochy/werona",
-   "name": "Werona",
-   "country": "Włochy",
-   "type": "w obie strony za osobę",
-   "price": 1299.0,
-   "url": "https://r.pl/bilety-czarterowe/wlochy/werona",
-   "prev_price": 1299.0,
+   "prev_price": 1170.0,
    "drop": 0.0
   },
   {
@@ -179,13 +168,13 @@
   },
   {
    "source": "rainbow",
-   "slug": "portugalia/faro",
-   "name": "Faro",
-   "country": "Portugalia",
+   "slug": "wlochy/werona",
+   "name": "Werona",
+   "country": "Włochy",
    "type": "w obie strony za osobę",
-   "price": 1399.0,
-   "url": "https://r.pl/bilety-czarterowe/portugalia/faro",
-   "prev_price": 1399.0,
+   "price": 1299.0,
+   "url": "https://r.pl/bilety-czarterowe/wlochy/werona",
+   "prev_price": 1299.0,
    "drop": 0.0
   },
   {
@@ -207,6 +196,17 @@
    "type": "w obie strony za osobę",
    "price": 1399.0,
    "url": "https://r.pl/bilety-czarterowe/hiszpania/almeria",
+   "prev_price": 1399.0,
+   "drop": 0.0
+  },
+  {
+   "source": "rainbow",
+   "slug": "maroko/wadzda",
+   "name": "Wadżda",
+   "country": "Maroko",
+   "type": "w obie strony za osobę",
+   "price": 1399.0,
+   "url": "https://r.pl/bilety-czarterowe/maroko/wadzda",
    "prev_price": 1399.0,
    "drop": 0.0
   },
@@ -234,17 +234,6 @@
   },
   {
    "source": "rainbow",
-   "slug": "grecja/heraklion",
-   "name": "Kreta - Heraklion",
-   "country": "Grecja",
-   "type": "w obie strony za osobę",
-   "price": 1399.0,
-   "url": "https://r.pl/bilety-czarterowe/grecja/heraklion",
-   "prev_price": 1399.0,
-   "drop": 0.0
-  },
-  {
-   "source": "rainbow",
    "slug": "grecja/chania",
    "name": "Kreta - Chania",
    "country": "Grecja",
@@ -256,12 +245,23 @@
   },
   {
    "source": "rainbow",
-   "slug": "maroko/wadzda",
-   "name": "Wadżda",
-   "country": "Maroko",
+   "slug": "grecja/heraklion",
+   "name": "Kreta - Heraklion",
+   "country": "Grecja",
    "type": "w obie strony za osobę",
    "price": 1399.0,
-   "url": "https://r.pl/bilety-czarterowe/maroko/wadzda",
+   "url": "https://r.pl/bilety-czarterowe/grecja/heraklion",
+   "prev_price": 1399.0,
+   "drop": 0.0
+  },
+  {
+   "source": "rainbow",
+   "slug": "portugalia/faro",
+   "name": "Faro",
+   "country": "Portugalia",
+   "type": "w obie strony za osobę",
+   "price": 1399.0,
+   "url": "https://r.pl/bilety-czarterowe/portugalia/faro",
    "prev_price": 1399.0,
    "drop": 0.0
   }
