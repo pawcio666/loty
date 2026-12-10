@@ -1,38 +1,16 @@
 {
- "updated": "2026-12-10T19:49:19+01:00",
+ "updated": "2026-12-10T21:18:26+01:00",
  "items": [
-  {
-   "source": "rainbow",
-   "slug": "portugalia/funchal",
-   "name": "Madera",
-   "country": "Portugalia",
-   "type": "w obie strony za osobę",
-   "price": 299.0,
-   "url": "https://r.pl/bilety-czarterowe/portugalia/funchal",
-   "prev_price": 299.0,
-   "drop": 0.0
-  },
   {
    "source": "rainbow",
    "slug": "maroko/agadir",
    "name": "Agadir",
    "country": "Maroko",
    "type": "w obie strony za osobę",
-   "price": 349.0,
+   "price": 299.0,
    "url": "https://r.pl/bilety-czarterowe/maroko/agadir",
-   "prev_price": 299.0,
-   "drop": -0.167
-  },
-  {
-   "source": "rainbow",
-   "slug": "turcja/istambul",
-   "name": "Stambuł",
-   "country": "Turcja",
-   "type": "w obie strony za osobę",
-   "price": 499.0,
-   "url": "https://r.pl/bilety-czarterowe/turcja/istambul",
-   "prev_price": 499.0,
-   "drop": 0.0
+   "prev_price": 349.0,
+   "drop": 0.143
   },
   {
    "source": "rainbow",
@@ -47,6 +25,17 @@
   },
   {
    "source": "rainbow",
+   "slug": "turcja/istambul",
+   "name": "Stambuł",
+   "country": "Turcja",
+   "type": "w obie strony za osobę",
+   "price": 499.0,
+   "url": "https://r.pl/bilety-czarterowe/turcja/istambul",
+   "prev_price": 499.0,
+   "drop": 0.0
+  },
+  {
+   "source": "rainbow",
    "slug": "turcja/antalya",
    "name": "Antalya",
    "country": "Turcja",
@@ -55,6 +44,17 @@
    "url": "https://r.pl/bilety-czarterowe/turcja/antalya",
    "prev_price": 530.0,
    "drop": 0.0
+  },
+  {
+   "source": "rainbow",
+   "slug": "portugalia/funchal",
+   "name": "Madera",
+   "country": "Portugalia",
+   "type": "w obie strony za osobę",
+   "price": 749.0,
+   "url": "https://r.pl/bilety-czarterowe/portugalia/funchal",
+   "prev_price": 299.0,
+   "drop": -1.505
   },
   {
    "source": "rainbow",
@@ -146,12 +146,12 @@
   },
   {
    "source": "rainbow",
-   "slug": "bulgaria/burgas",
-   "name": "Burgas",
-   "country": "Bułgaria",
+   "slug": "wlochy/werona",
+   "name": "Werona",
+   "country": "Włochy",
    "type": "w obie strony za osobę",
    "price": 1299.0,
-   "url": "https://r.pl/bilety-czarterowe/bulgaria/burgas",
+   "url": "https://r.pl/bilety-czarterowe/wlochy/werona",
    "prev_price": 1299.0,
    "drop": 0.0
   },
@@ -168,46 +168,13 @@
   },
   {
    "source": "rainbow",
-   "slug": "wlochy/werona",
-   "name": "Werona",
-   "country": "Włochy",
+   "slug": "bulgaria/burgas",
+   "name": "Burgas",
+   "country": "Bułgaria",
    "type": "w obie strony za osobę",
    "price": 1299.0,
-   "url": "https://r.pl/bilety-czarterowe/wlochy/werona",
+   "url": "https://r.pl/bilety-czarterowe/bulgaria/burgas",
    "prev_price": 1299.0,
-   "drop": 0.0
-  },
-  {
-   "source": "rainbow",
-   "slug": "maroko/wadzda",
-   "name": "Wadżda",
-   "country": "Maroko",
-   "type": "w obie strony za osobę",
-   "price": 1399.0,
-   "url": "https://r.pl/bilety-czarterowe/maroko/wadzda",
-   "prev_price": 1399.0,
-   "drop": 0.0
-  },
-  {
-   "source": "rainbow",
-   "slug": "hiszpania/almeria",
-   "name": "Almeria",
-   "country": "Hiszpania",
-   "type": "w obie strony za osobę",
-   "price": 1399.0,
-   "url": "https://r.pl/bilety-czarterowe/hiszpania/almeria",
-   "prev_price": 1399.0,
-   "drop": 0.0
-  },
-  {
-   "source": "rainbow",
-   "slug": "hiszpania/malaga",
-   "name": "Malaga",
-   "country": "Hiszpania",
-   "type": "w obie strony za osobę",
-   "price": 1399.0,
-   "url": "https://r.pl/bilety-czarterowe/hiszpania/malaga",
-   "prev_price": 1399.0,
    "drop": 0.0
   },
   {
@@ -218,17 +185,6 @@
    "type": "w obie strony za osobę",
    "price": 1399.0,
    "url": "https://r.pl/bilety-czarterowe/portugalia/faro",
-   "prev_price": 1399.0,
-   "drop": 0.0
-  },
-  {
-   "source": "rainbow",
-   "slug": "wlochy/rzym",
-   "name": "Rzym",
-   "country": "Włochy",
-   "type": "w obie strony za osobę",
-   "price": 1399.0,
-   "url": "https://r.pl/bilety-czarterowe/wlochy/rzym",
    "prev_price": 1399.0,
    "drop": 0.0
   },
@@ -245,14 +201,58 @@
   },
   {
    "source": "rainbow",
-   "slug": "wyspy-zielonego-przyladka/espargos",
-   "name": "Espargos",
-   "country": "Wyspy Zielonego Przylądka",
+   "slug": "wlochy/rzym",
+   "name": "Rzym",
+   "country": "Włochy",
    "type": "w obie strony za osobę",
    "price": 1399.0,
-   "url": "https://r.pl/bilety-czarterowe/wyspy-zielonego-przyladka/espargos",
-   "prev_price": 1299.0,
-   "drop": -0.077
+   "url": "https://r.pl/bilety-czarterowe/wlochy/rzym",
+   "prev_price": 1399.0,
+   "drop": 0.0
+  },
+  {
+   "source": "rainbow",
+   "slug": "grecja/chania",
+   "name": "Kreta - Chania",
+   "country": "Grecja",
+   "type": "w obie strony za osobę",
+   "price": 1399.0,
+   "url": "https://r.pl/bilety-czarterowe/grecja/chania",
+   "prev_price": 1399.0,
+   "drop": 0.0
+  },
+  {
+   "source": "rainbow",
+   "slug": "hiszpania/malaga",
+   "name": "Malaga",
+   "country": "Hiszpania",
+   "type": "w obie strony za osobę",
+   "price": 1399.0,
+   "url": "https://r.pl/bilety-czarterowe/hiszpania/malaga",
+   "prev_price": 1399.0,
+   "drop": 0.0
+  },
+  {
+   "source": "rainbow",
+   "slug": "hiszpania/almeria",
+   "name": "Almeria",
+   "country": "Hiszpania",
+   "type": "w obie strony za osobę",
+   "price": 1399.0,
+   "url": "https://r.pl/bilety-czarterowe/hiszpania/almeria",
+   "prev_price": 1399.0,
+   "drop": 0.0
+  },
+  {
+   "source": "rainbow",
+   "slug": "maroko/wadzda",
+   "name": "Wadżda",
+   "country": "Maroko",
+   "type": "w obie strony za osobę",
+   "price": 1399.0,
+   "url": "https://r.pl/bilety-czarterowe/maroko/wadzda",
+   "prev_price": 1399.0,
+   "drop": 0.0
   },
   {
    "source": "rainbow",
