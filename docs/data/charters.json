@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T15:42:55+01:00",
+ "updated": "2026-12-12T16:52:11+01:00",
  "items": [
   {
    "source": "rainbow",
@@ -10,28 +10,6 @@
    "price": 449.0,
    "url": "https://r.pl/bilety-czarterowe/maroko/agadir",
    "prev_price": 449.0,
-   "drop": 0.0
-  },
-  {
-   "source": "rainbow",
-   "slug": "tunezja/djerba",
-   "name": "Djerba",
-   "country": "Tunezja",
-   "type": "w obie strony za osobę",
-   "price": 450.0,
-   "url": "https://r.pl/bilety-czarterowe/tunezja/djerba",
-   "prev_price": 450.0,
-   "drop": 0.0
-  },
-  {
-   "source": "rainbow",
-   "slug": "wlochy/rzym",
-   "name": "Rzym",
-   "country": "Włochy",
-   "type": "w obie strony za osobę",
-   "price": 499.0,
-   "url": "https://r.pl/bilety-czarterowe/wlochy/rzym",
-   "prev_price": 499.0,
    "drop": 0.0
   },
   {
@@ -47,6 +25,28 @@
   },
   {
    "source": "rainbow",
+   "slug": "wlochy/rzym",
+   "name": "Rzym",
+   "country": "Włochy",
+   "type": "w obie strony za osobę",
+   "price": 499.0,
+   "url": "https://r.pl/bilety-czarterowe/wlochy/rzym",
+   "prev_price": 499.0,
+   "drop": 0.0
+  },
+  {
+   "source": "rainbow",
+   "slug": "tunezja/djerba",
+   "name": "Djerba",
+   "country": "Tunezja",
+   "type": "w obie strony za osobę",
+   "price": 500.0,
+   "url": "https://r.pl/bilety-czarterowe/tunezja/djerba",
+   "prev_price": 450.0,
+   "drop": -0.111
+  },
+  {
+   "source": "rainbow",
    "slug": "malta/luqa",
    "name": "Luqa",
    "country": "Malta",
@@ -55,6 +55,17 @@
    "url": "https://r.pl/bilety-czarterowe/malta/luqa",
    "prev_price": 549.0,
    "drop": 0.0
+  },
+  {
+   "source": "rainbow",
+   "slug": "hiszpania/teneryfa",
+   "name": "Teneryfa - Południe",
+   "country": "Hiszpania",
+   "type": "w obie strony za osobę",
+   "price": 599.0,
+   "url": "https://r.pl/bilety-czarterowe/hiszpania/teneryfa",
+   "prev_price": 699.0,
+   "drop": 0.143
   },
   {
    "source": "rainbow",
@@ -69,35 +80,13 @@
   },
   {
    "source": "rainbow",
-   "slug": "hiszpania/teneryfa",
-   "name": "Teneryfa - Południe",
-   "country": "Hiszpania",
-   "type": "w obie strony za osobę",
-   "price": 699.0,
-   "url": "https://r.pl/bilety-czarterowe/hiszpania/teneryfa",
-   "prev_price": 699.0,
-   "drop": 0.0
-  },
-  {
-   "source": "rainbow",
    "slug": "portugalia/funchal",
    "name": "Madera",
    "country": "Portugalia",
    "type": "w obie strony za osobę",
    "price": 749.0,
    "url": "https://r.pl/bilety-czarterowe/portugalia/funchal",
-   "prev_price": 849.0,
-   "drop": 0.118
-  },
-  {
-   "source": "rainbow",
-   "slug": "hiszpania/las-palmas",
-   "name": "Gran Canaria",
-   "country": "Hiszpania",
-   "type": "w obie strony za osobę",
-   "price": 899.0,
-   "url": "https://r.pl/bilety-czarterowe/hiszpania/las-palmas",
-   "prev_price": 899.0,
+   "prev_price": 749.0,
    "drop": 0.0
   },
   {
@@ -113,12 +102,12 @@
   },
   {
    "source": "rainbow",
-   "slug": "wyspy-zielonego-przyladka/espargos",
-   "name": "Espargos",
-   "country": "Wyspy Zielonego Przylądka",
+   "slug": "hiszpania/las-palmas",
+   "name": "Gran Canaria",
+   "country": "Hiszpania",
    "type": "w obie strony za osobę",
    "price": 899.0,
-   "url": "https://r.pl/bilety-czarterowe/wyspy-zielonego-przyladka/espargos",
+   "url": "https://r.pl/bilety-czarterowe/hiszpania/las-palmas",
    "prev_price": 899.0,
    "drop": 0.0
   },
@@ -130,8 +119,8 @@
    "type": "w obie strony za osobę",
    "price": 919.0,
    "url": "https://r.pl/bilety-czarterowe/turcja/istambul",
-   "prev_price": 529.0,
-   "drop": -0.737
+   "prev_price": 919.0,
+   "drop": 0.0
   },
   {
    "source": "rainbow",
@@ -143,6 +132,17 @@
    "url": "https://r.pl/bilety-czarterowe/hiszpania/puerto-del-rosario",
    "prev_price": 949.0,
    "drop": 0.0
+  },
+  {
+   "source": "rainbow",
+   "slug": "wyspy-zielonego-przyladka/espargos",
+   "name": "Espargos",
+   "country": "Wyspy Zielonego Przylądka",
+   "type": "w obie strony za osobę",
+   "price": 999.0,
+   "url": "https://r.pl/bilety-czarterowe/wyspy-zielonego-przyladka/espargos",
+   "prev_price": 899.0,
+   "drop": -0.111
   },
   {
    "source": "rainbow",
@@ -179,23 +179,23 @@
   },
   {
    "source": "rainbow",
-   "slug": "wlochy/werona",
-   "name": "Werona",
-   "country": "Włochy",
-   "type": "w obie strony za osobę",
-   "price": 1299.0,
-   "url": "https://r.pl/bilety-czarterowe/wlochy/werona",
-   "prev_price": 1299.0,
-   "drop": 0.0
-  },
-  {
-   "source": "rainbow",
    "slug": "egipt/marsa-alam",
    "name": "Marsa Alam",
    "country": "Egipt",
    "type": "w obie strony za osobę",
    "price": 1299.0,
    "url": "https://r.pl/bilety-czarterowe/egipt/marsa-alam",
+   "prev_price": 1299.0,
+   "drop": 0.0
+  },
+  {
+   "source": "rainbow",
+   "slug": "wlochy/werona",
+   "name": "Werona",
+   "country": "Włochy",
+   "type": "w obie strony za osobę",
+   "price": 1299.0,
+   "url": "https://r.pl/bilety-czarterowe/wlochy/werona",
    "prev_price": 1299.0,
    "drop": 0.0
   },
