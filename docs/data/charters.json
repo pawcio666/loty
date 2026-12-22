@@ -1,17 +1,6 @@
 {
- "updated": "2026-12-22T11:38:29+01:00",
+ "updated": "2026-12-22T12:32:05+01:00",
  "items": [
-  {
-   "source": "rainbow",
-   "slug": "turcja/istambul",
-   "name": "Stambuł",
-   "country": "Turcja",
-   "type": "w obie strony za osobę",
-   "price": 549.0,
-   "url": "https://r.pl/bilety-czarterowe/turcja/istambul",
-   "prev_price": 699.0,
-   "drop": 0.215
-  },
   {
    "source": "rainbow",
    "slug": "turcja/antalya",
@@ -20,18 +9,7 @@
    "type": "w obie strony za osobę",
    "price": 599.0,
    "url": "https://r.pl/bilety-czarterowe/turcja/antalya",
-   "prev_price": 749.0,
-   "drop": 0.2
-  },
-  {
-   "source": "rainbow",
-   "slug": "kenia/mombasa",
-   "name": "Mombasa",
-   "country": "Kenia",
-   "type": "w obie strony za osobę",
-   "price": 899.0,
-   "url": "https://r.pl/bilety-czarterowe/kenia/mombasa",
-   "prev_price": 899.0,
+   "prev_price": 599.0,
    "drop": 0.0
   },
   {
@@ -42,6 +20,17 @@
    "type": "w obie strony za osobę",
    "price": 899.0,
    "url": "https://r.pl/bilety-czarterowe/hiszpania/las-palmas",
+   "prev_price": 899.0,
+   "drop": 0.0
+  },
+  {
+   "source": "rainbow",
+   "slug": "kenia/mombasa",
+   "name": "Mombasa",
+   "country": "Kenia",
+   "type": "w obie strony za osobę",
+   "price": 899.0,
+   "url": "https://r.pl/bilety-czarterowe/kenia/mombasa",
    "prev_price": 899.0,
    "drop": 0.0
   },
@@ -66,6 +55,17 @@
    "url": "https://r.pl/bilety-czarterowe/tunezja/monastyr",
    "prev_price": 1049.0,
    "drop": 0.0
+  },
+  {
+   "source": "rainbow",
+   "slug": "turcja/istambul",
+   "name": "Stambuł",
+   "country": "Turcja",
+   "type": "w obie strony za osobę",
+   "price": 1099.0,
+   "url": "https://r.pl/bilety-czarterowe/turcja/istambul",
+   "prev_price": 549.0,
+   "drop": -1.002
   },
   {
    "source": "rainbow",
@@ -102,17 +102,6 @@
   },
   {
    "source": "rainbow",
-   "slug": "wlochy/werona",
-   "name": "Werona",
-   "country": "Włochy",
-   "type": "w obie strony za osobę",
-   "price": 1299.0,
-   "url": "https://r.pl/bilety-czarterowe/wlochy/werona",
-   "prev_price": 1299.0,
-   "drop": 0.0
-  },
-  {
-   "source": "rainbow",
    "slug": "bulgaria/burgas",
    "name": "Burgas",
    "country": "Bułgaria",
@@ -135,6 +124,17 @@
   },
   {
    "source": "rainbow",
+   "slug": "wlochy/werona",
+   "name": "Werona",
+   "country": "Włochy",
+   "type": "w obie strony za osobę",
+   "price": 1299.0,
+   "url": "https://r.pl/bilety-czarterowe/wlochy/werona",
+   "prev_price": 1299.0,
+   "drop": 0.0
+  },
+  {
+   "source": "rainbow",
    "slug": "grecja/heraklion",
    "name": "Kreta - Heraklion",
    "country": "Grecja",
@@ -152,6 +152,28 @@
    "type": "w obie strony za osobę",
    "price": 1399.0,
    "url": "https://r.pl/bilety-czarterowe/portugalia/faro",
+   "prev_price": 1399.0,
+   "drop": 0.0
+  },
+  {
+   "source": "rainbow",
+   "slug": "hiszpania/malaga",
+   "name": "Malaga",
+   "country": "Hiszpania",
+   "type": "w obie strony za osobę",
+   "price": 1399.0,
+   "url": "https://r.pl/bilety-czarterowe/hiszpania/malaga",
+   "prev_price": 1399.0,
+   "drop": 0.0
+  },
+  {
+   "source": "rainbow",
+   "slug": "hiszpania/almeria",
+   "name": "Almeria",
+   "country": "Hiszpania",
+   "type": "w obie strony za osobę",
+   "price": 1399.0,
+   "url": "https://r.pl/bilety-czarterowe/hiszpania/almeria",
    "prev_price": 1399.0,
    "drop": 0.0
   },
@@ -201,28 +223,6 @@
   },
   {
    "source": "rainbow",
-   "slug": "hiszpania/almeria",
-   "name": "Almeria",
-   "country": "Hiszpania",
-   "type": "w obie strony za osobę",
-   "price": 1399.0,
-   "url": "https://r.pl/bilety-czarterowe/hiszpania/almeria",
-   "prev_price": 1399.0,
-   "drop": 0.0
-  },
-  {
-   "source": "rainbow",
-   "slug": "hiszpania/malaga",
-   "name": "Malaga",
-   "country": "Hiszpania",
-   "type": "w obie strony za osobę",
-   "price": 1399.0,
-   "url": "https://r.pl/bilety-czarterowe/hiszpania/malaga",
-   "prev_price": 1399.0,
-   "drop": 0.0
-  },
-  {
-   "source": "rainbow",
    "slug": "czarnogora/tivat",
    "name": "Tivat",
    "country": "Czarnogóra",
@@ -234,23 +234,23 @@
   },
   {
    "source": "rainbow",
-   "slug": "czarnogora/podgorica",
-   "name": "Podgorica",
-   "country": "Czarnogóra",
-   "type": "w obie strony za osobę",
-   "price": 1500.0,
-   "url": "https://r.pl/bilety-czarterowe/czarnogora/podgorica",
-   "prev_price": 1500.0,
-   "drop": 0.0
-  },
-  {
-   "source": "rainbow",
    "slug": "chorwacja/split",
    "name": "Split",
    "country": "Chorwacja",
    "type": "w obie strony za osobę",
    "price": 1500.0,
    "url": "https://r.pl/bilety-czarterowe/chorwacja/split",
+   "prev_price": 1500.0,
+   "drop": 0.0
+  },
+  {
+   "source": "rainbow",
+   "slug": "czarnogora/podgorica",
+   "name": "Podgorica",
+   "country": "Czarnogóra",
+   "type": "w obie strony za osobę",
+   "price": 1500.0,
+   "url": "https://r.pl/bilety-czarterowe/czarnogora/podgorica",
    "prev_price": 1500.0,
    "drop": 0.0
   },
