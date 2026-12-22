@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T16:37:37+01:00",
+ "updated": "2026-12-22T17:38:45+01:00",
  "items": [
   {
    "source": "rainbow",
@@ -10,17 +10,6 @@
    "price": 599.0,
    "url": "https://r.pl/bilety-czarterowe/turcja/antalya",
    "prev_price": 599.0,
-   "drop": 0.0
-  },
-  {
-   "source": "rainbow",
-   "slug": "kenia/mombasa",
-   "name": "Mombasa",
-   "country": "Kenia",
-   "type": "w obie strony za osobę",
-   "price": 899.0,
-   "url": "https://r.pl/bilety-czarterowe/kenia/mombasa",
-   "prev_price": 899.0,
    "drop": 0.0
   },
   {
@@ -47,25 +36,25 @@
   },
   {
    "source": "rainbow",
+   "slug": "kenia/mombasa",
+   "name": "Mombasa",
+   "country": "Kenia",
+   "type": "w obie strony za osobę",
+   "price": 899.0,
+   "url": "https://r.pl/bilety-czarterowe/kenia/mombasa",
+   "prev_price": 899.0,
+   "drop": 0.0
+  },
+  {
+   "source": "rainbow",
    "slug": "tunezja/monastyr",
    "name": "Monastyr",
    "country": "Tunezja",
    "type": "w obie strony za osobę",
    "price": 999.0,
    "url": "https://r.pl/bilety-czarterowe/tunezja/monastyr",
-   "prev_price": 1049.0,
-   "drop": 0.048
-  },
-  {
-   "source": "rainbow",
-   "slug": "maroko/agadir",
-   "name": "Agadir",
-   "country": "Maroko",
-   "type": "w obie strony za osobę",
-   "price": 1099.0,
-   "url": "https://r.pl/bilety-czarterowe/maroko/agadir",
-   "prev_price": 1049.0,
-   "drop": -0.048
+   "prev_price": 999.0,
+   "drop": 0.0
   },
   {
    "source": "rainbow",
@@ -75,6 +64,17 @@
    "type": "w obie strony za osobę",
    "price": 1099.0,
    "url": "https://r.pl/bilety-czarterowe/turcja/istambul",
+   "prev_price": 1099.0,
+   "drop": 0.0
+  },
+  {
+   "source": "rainbow",
+   "slug": "maroko/agadir",
+   "name": "Agadir",
+   "country": "Maroko",
+   "type": "w obie strony za osobę",
+   "price": 1099.0,
+   "url": "https://r.pl/bilety-czarterowe/maroko/agadir",
    "prev_price": 1099.0,
    "drop": 0.0
   },
@@ -157,61 +157,6 @@
   },
   {
    "source": "rainbow",
-   "slug": "portugalia/faro",
-   "name": "Faro",
-   "country": "Portugalia",
-   "type": "w obie strony za osobę",
-   "price": 1399.0,
-   "url": "https://r.pl/bilety-czarterowe/portugalia/faro",
-   "prev_price": 1399.0,
-   "drop": 0.0
-  },
-  {
-   "source": "rainbow",
-   "slug": "hiszpania/malaga",
-   "name": "Malaga",
-   "country": "Hiszpania",
-   "type": "w obie strony za osobę",
-   "price": 1399.0,
-   "url": "https://r.pl/bilety-czarterowe/hiszpania/malaga",
-   "prev_price": 1399.0,
-   "drop": 0.0
-  },
-  {
-   "source": "rainbow",
-   "slug": "hiszpania/almeria",
-   "name": "Almeria",
-   "country": "Hiszpania",
-   "type": "w obie strony za osobę",
-   "price": 1399.0,
-   "url": "https://r.pl/bilety-czarterowe/hiszpania/almeria",
-   "prev_price": 1399.0,
-   "drop": 0.0
-  },
-  {
-   "source": "rainbow",
-   "slug": "grecja/kos",
-   "name": "Kos",
-   "country": "Grecja",
-   "type": "w obie strony za osobę",
-   "price": 1399.0,
-   "url": "https://r.pl/bilety-czarterowe/grecja/kos",
-   "prev_price": 1399.0,
-   "drop": 0.0
-  },
-  {
-   "source": "rainbow",
-   "slug": "grecja/rodos",
-   "name": "Rodos",
-   "country": "Grecja",
-   "type": "w obie strony za osobę",
-   "price": 1399.0,
-   "url": "https://r.pl/bilety-czarterowe/grecja/rodos",
-   "prev_price": 1399.0,
-   "drop": 0.0
-  },
-  {
-   "source": "rainbow",
    "slug": "maroko/wadzda",
    "name": "Wadżda",
    "country": "Maroko",
@@ -234,6 +179,61 @@
   },
   {
    "source": "rainbow",
+   "slug": "grecja/rodos",
+   "name": "Rodos",
+   "country": "Grecja",
+   "type": "w obie strony za osobę",
+   "price": 1399.0,
+   "url": "https://r.pl/bilety-czarterowe/grecja/rodos",
+   "prev_price": 1399.0,
+   "drop": 0.0
+  },
+  {
+   "source": "rainbow",
+   "slug": "grecja/kos",
+   "name": "Kos",
+   "country": "Grecja",
+   "type": "w obie strony za osobę",
+   "price": 1399.0,
+   "url": "https://r.pl/bilety-czarterowe/grecja/kos",
+   "prev_price": 1399.0,
+   "drop": 0.0
+  },
+  {
+   "source": "rainbow",
+   "slug": "hiszpania/almeria",
+   "name": "Almeria",
+   "country": "Hiszpania",
+   "type": "w obie strony za osobę",
+   "price": 1399.0,
+   "url": "https://r.pl/bilety-czarterowe/hiszpania/almeria",
+   "prev_price": 1399.0,
+   "drop": 0.0
+  },
+  {
+   "source": "rainbow",
+   "slug": "hiszpania/malaga",
+   "name": "Malaga",
+   "country": "Hiszpania",
+   "type": "w obie strony za osobę",
+   "price": 1399.0,
+   "url": "https://r.pl/bilety-czarterowe/hiszpania/malaga",
+   "prev_price": 1399.0,
+   "drop": 0.0
+  },
+  {
+   "source": "rainbow",
+   "slug": "portugalia/faro",
+   "name": "Faro",
+   "country": "Portugalia",
+   "type": "w obie strony za osobę",
+   "price": 1399.0,
+   "url": "https://r.pl/bilety-czarterowe/portugalia/faro",
+   "prev_price": 1399.0,
+   "drop": 0.0
+  },
+  {
+   "source": "rainbow",
    "slug": "czarnogora/tivat",
    "name": "Tivat",
    "country": "Czarnogóra",
@@ -245,23 +245,23 @@
   },
   {
    "source": "rainbow",
-   "slug": "czarnogora/podgorica",
-   "name": "Podgorica",
-   "country": "Czarnogóra",
-   "type": "w obie strony za osobę",
-   "price": 1500.0,
-   "url": "https://r.pl/bilety-czarterowe/czarnogora/podgorica",
-   "prev_price": 1500.0,
-   "drop": 0.0
-  },
-  {
-   "source": "rainbow",
    "slug": "chorwacja/split",
    "name": "Split",
    "country": "Chorwacja",
    "type": "w obie strony za osobę",
    "price": 1500.0,
    "url": "https://r.pl/bilety-czarterowe/chorwacja/split",
+   "prev_price": 1500.0,
+   "drop": 0.0
+  },
+  {
+   "source": "rainbow",
+   "slug": "czarnogora/podgorica",
+   "name": "Podgorica",
+   "country": "Czarnogóra",
+   "type": "w obie strony za osobę",
+   "price": 1500.0,
+   "url": "https://r.pl/bilety-czarterowe/czarnogora/podgorica",
    "prev_price": 1500.0,
    "drop": 0.0
   }
