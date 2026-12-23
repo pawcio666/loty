@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T16:38:01+01:00",
+ "updated": "2026-12-23T17:38:32+01:00",
  "items": [
   {
    "source": "rainbow",
@@ -33,6 +33,17 @@
    "url": "https://r.pl/bilety-czarterowe/hiszpania/las-palmas",
    "prev_price": 899.0,
    "drop": 0.0
+  },
+  {
+   "source": "rainbow",
+   "slug": "egipt/hurghada",
+   "name": "Hurghada",
+   "country": "Egipt",
+   "type": "w obie strony za osobę",
+   "price": 999.0,
+   "url": "https://r.pl/bilety-czarterowe/egipt/hurghada",
+   "prev_price": 1599.0,
+   "drop": 0.375
   },
   {
    "source": "rainbow",
@@ -124,39 +135,6 @@
   },
   {
    "source": "rainbow",
-   "slug": "hiszpania/malaga",
-   "name": "Malaga",
-   "country": "Hiszpania",
-   "type": "w obie strony za osobę",
-   "price": 1399.0,
-   "url": "https://r.pl/bilety-czarterowe/hiszpania/malaga",
-   "prev_price": 1399.0,
-   "drop": 0.0
-  },
-  {
-   "source": "rainbow",
-   "slug": "hiszpania/almeria",
-   "name": "Almeria",
-   "country": "Hiszpania",
-   "type": "w obie strony za osobę",
-   "price": 1399.0,
-   "url": "https://r.pl/bilety-czarterowe/hiszpania/almeria",
-   "prev_price": 1399.0,
-   "drop": 0.0
-  },
-  {
-   "source": "rainbow",
-   "slug": "maroko/wadzda",
-   "name": "Wadżda",
-   "country": "Maroko",
-   "type": "w obie strony za osobę",
-   "price": 1399.0,
-   "url": "https://r.pl/bilety-czarterowe/maroko/wadzda",
-   "prev_price": 1399.0,
-   "drop": 0.0
-  },
-  {
-   "source": "rainbow",
    "slug": "portugalia/faro",
    "name": "Faro",
    "country": "Portugalia",
@@ -179,12 +157,23 @@
   },
   {
    "source": "rainbow",
-   "slug": "grecja/kos",
-   "name": "Kos",
-   "country": "Grecja",
+   "slug": "hiszpania/malaga",
+   "name": "Malaga",
+   "country": "Hiszpania",
    "type": "w obie strony za osobę",
    "price": 1399.0,
-   "url": "https://r.pl/bilety-czarterowe/grecja/kos",
+   "url": "https://r.pl/bilety-czarterowe/hiszpania/malaga",
+   "prev_price": 1399.0,
+   "drop": 0.0
+  },
+  {
+   "source": "rainbow",
+   "slug": "hiszpania/almeria",
+   "name": "Almeria",
+   "country": "Hiszpania",
+   "type": "w obie strony za osobę",
+   "price": 1399.0,
+   "url": "https://r.pl/bilety-czarterowe/hiszpania/almeria",
    "prev_price": 1399.0,
    "drop": 0.0
   },
@@ -212,6 +201,28 @@
   },
   {
    "source": "rainbow",
+   "slug": "grecja/kos",
+   "name": "Kos",
+   "country": "Grecja",
+   "type": "w obie strony za osobę",
+   "price": 1399.0,
+   "url": "https://r.pl/bilety-czarterowe/grecja/kos",
+   "prev_price": 1399.0,
+   "drop": 0.0
+  },
+  {
+   "source": "rainbow",
+   "slug": "maroko/wadzda",
+   "name": "Wadżda",
+   "country": "Maroko",
+   "type": "w obie strony za osobę",
+   "price": 1399.0,
+   "url": "https://r.pl/bilety-czarterowe/maroko/wadzda",
+   "prev_price": 1399.0,
+   "drop": 0.0
+  },
+  {
+   "source": "rainbow",
    "slug": "czarnogora/tivat",
    "name": "Tivat",
    "country": "Czarnogóra",
@@ -219,17 +230,6 @@
    "price": 1400.0,
    "url": "https://r.pl/bilety-czarterowe/czarnogora/tivat",
    "prev_price": 1400.0,
-   "drop": 0.0
-  },
-  {
-   "source": "rainbow",
-   "slug": "czarnogora/podgorica",
-   "name": "Podgorica",
-   "country": "Czarnogóra",
-   "type": "w obie strony za osobę",
-   "price": 1500.0,
-   "url": "https://r.pl/bilety-czarterowe/czarnogora/podgorica",
-   "prev_price": 1500.0,
    "drop": 0.0
   },
   {
@@ -245,23 +245,23 @@
   },
   {
    "source": "rainbow",
+   "slug": "czarnogora/podgorica",
+   "name": "Podgorica",
+   "country": "Czarnogóra",
+   "type": "w obie strony za osobę",
+   "price": 1500.0,
+   "url": "https://r.pl/bilety-czarterowe/czarnogora/podgorica",
+   "prev_price": 1500.0,
+   "drop": 0.0
+  },
+  {
+   "source": "rainbow",
    "slug": "tunezja/enfidha",
    "name": "Enfidha",
    "country": "Tunezja",
    "type": "w obie strony za osobę",
    "price": 1599.0,
    "url": "https://r.pl/bilety-czarterowe/tunezja/enfidha",
-   "prev_price": 1599.0,
-   "drop": 0.0
-  },
-  {
-   "source": "rainbow",
-   "slug": "egipt/hurghada",
-   "name": "Hurghada",
-   "country": "Egipt",
-   "type": "w obie strony za osobę",
-   "price": 1599.0,
-   "url": "https://r.pl/bilety-czarterowe/egipt/hurghada",
    "prev_price": 1599.0,
    "drop": 0.0
   }
